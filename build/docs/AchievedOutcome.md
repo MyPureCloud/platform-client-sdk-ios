@@ -7,8 +7,8 @@
 |Name | Type | Description | Notes|
 |------------ | ------------- | ------------- | -------------|
 | **_id** | **String** | The ID of the outcome achieved. | |
-| **selfUri** | **String** | The URI for this object | [optional] |
+| **selfUri** | **String** |  | [optional] |
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

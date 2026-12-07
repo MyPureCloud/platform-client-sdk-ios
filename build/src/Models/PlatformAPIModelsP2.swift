@@ -3006,7 +3006,7 @@ public class AppEventRequest: Codable {
 
 
 
-    /** Represents the action the customer performed. Event types are created for each unique event name and can be faceted on in segment and outcome conditions. A valid event name must only contain alphanumeric characters and underscores. A good event name is typically an object followed by the action performed in past tense, e.g. screen_viewed, search_performed, user_registered. */
+    /** Represents the action the customer performed. Event types are created for each unique event name and can be faceted on in segment conditions. A valid event name must only contain alphanumeric characters and underscores. A good event name is typically an object followed by the action performed in past tense, e.g. screen_viewed, search_performed, user_registered. */
     public var eventName: String?
     /** The name of the screen, view, or fragment in the app where the event took place. */
     public var screenName: String?
@@ -6642,6 +6642,26 @@ public class CallbackIdentifier: Codable {
 
 
 
+public class CampaignDiagnosticCurrentStateEntityListing: Codable {
+
+
+
+
+
+    public var entities: [CampaignDiagnosticCurrentState]?
+    public var total: Int64?
+
+    public init(entities: [CampaignDiagnosticCurrentState]?, total: Int64?) {
+        self.entities = entities
+        self.total = total
+    }
+
+
+}
+
+
+
+
 public class CampaignDivisionView: Codable {
 
 
@@ -7471,42 +7491,6 @@ public class CapabilitiesLanguageContextsModel: Codable {
 
 
 
-public class CapabilitiesNluSettings: Codable {
-
-
-
-
-
-    public var supportedLanguages: [CapabilitiesNluSupportedLanguage]?
-    public var limits: [String:Int]?
-
-    public init(supportedLanguages: [CapabilitiesNluSupportedLanguage]?, limits: [String:Int]?) {
-        self.supportedLanguages = supportedLanguages
-        self.limits = limits
-    }
-
-
-}
-
-
-
-
-public class CapabilitiesSTTLanguageOverride: Codable {
-
-
-
-    public var engine: String?
-
-    public init(engine: String?) {
-        self.engine = engine
-    }
-
-
-}
-
-
-
-
 public class Card: Codable {
 
 
@@ -7544,6 +7528,42 @@ public class Card: Codable {
         case url
         case defaultAction
         case actions
+    }
+
+
+}
+
+
+
+
+public class CapabilitiesNluSettings: Codable {
+
+
+
+
+
+    public var supportedLanguages: [CapabilitiesNluSupportedLanguage]?
+    public var limits: [String:Int]?
+
+    public init(supportedLanguages: [CapabilitiesNluSupportedLanguage]?, limits: [String:Int]?) {
+        self.supportedLanguages = supportedLanguages
+        self.limits = limits
+    }
+
+
+}
+
+
+
+
+public class CapabilitiesSTTLanguageOverride: Codable {
+
+
+
+    public var engine: String?
+
+    public init(engine: String?) {
+        self.engine = engine
     }
 
 
@@ -8135,6 +8155,8 @@ public class CaseQueryJobCreate: Codable {
         case customerintent = "customerIntent"
         case division = "division"
         case datedue = "dateDue"
+        case datedueplanned = "dateDuePlanned"
+        case datedueplanneddeviationseconds = "dateDuePlannedDeviationSeconds"
         case datestarted = "dateStarted"
         case dateclosed = "dateClosed"
         case datecreated = "dateCreated"
@@ -20994,6 +21016,29 @@ public class EdgeVersionInformation: Codable {
 
 
 
+/** Limits applied to an effort score top flows ranking */
+
+public class EffortScoreTopFlowsMeta: Codable {
+
+
+
+
+
+    /** Maximum number of flows returned per panel */
+    public var limit: Int?
+    /** True when any panel in this ranking had more flows than the limit */
+    public var truncated: Bool?
+
+    public init(limit: Int?, truncated: Bool?) {
+        self.limit = limit
+        self.truncated = truncated
+    }
+
+
+}
+
+
+
 
 public class Email: Codable {
 
@@ -21671,6 +21716,60 @@ public class EmailSettingReference: Codable {
 
 
 
+public class EmailSummaryCustomLabel: Codable {
+
+
+
+
+
+    /** Label name */
+    public var label: String?
+    /** Describe the information to label */
+    public var _description: String?
+
+    public init(label: String?, _description: String?) {
+        self.label = label
+        self._description = _description
+    }
+
+    public enum CodingKeys: String, CodingKey { 
+        case label
+        case _description = "description"
+    }
+
+
+}
+
+
+
+
+public class EmailSummarySettingParticipantLabels: Codable {
+
+
+
+
+
+    /** Specify how to refer the internal participant of the interaction. */
+    public var _internal: String?
+    /** Specify how to refer the external participant of the interaction. */
+    public var external: String?
+
+    public init(_internal: String?, external: String?) {
+        self._internal = _internal
+        self.external = external
+    }
+
+    public enum CodingKeys: String, CodingKey { 
+        case _internal = "internal"
+        case external
+    }
+
+
+}
+
+
+
+
 public class Endpoint: Codable {
 
 
@@ -22158,6 +22257,8 @@ public class Evaluation: Codable {
 
 
 
+
+
     /** The globally unique identifier for the object. */
     public var _id: String?
     public var name: String?
@@ -22231,10 +22332,12 @@ public class Evaluation: Codable {
     public var retractedEvaluation: EvaluationReference?
     /** AI scoring details for the evaluation. */
     public var aiScoring: AiScoring?
+    /** Indicates whether the evaluation was submitted by a system */
+    public var systemSubmitted: Bool?
     /** The URI for this object */
     public var selfUri: String?
 
-    public init(_id: String?, name: String?, conversation: ConversationReference?, evaluationForm: EvaluationForm?, evaluator: User?, agent: User?, calibration: Calibration?, status: Status?, answers: EvaluationScoringSet?, agentHasRead: Bool?, assignee: User?, assigneeApplicable: Bool?, releaseDate: Date?, assignedDate: Date?, createdDate: Date?, changedDate: Date?, submittedDate: Date?, revisionCreatedDate: Date?, queue: Queue?, mediaType: [MediaType]?, divisionIds: [String]?, rescore: Bool?, conversationDate: Date?, conversationEndDate: Date?, neverRelease: Bool?, assigned: Bool?, dateAssigneeChanged: Date?, resourceId: String?, resourceType: ResourceType?, redacted: Bool?, agentTeam: Team?, isScoringIndex: Bool?, authorizedActions: [String]?, hasAssistanceFailed: Bool?, evaluationSource: EvaluationSource?, disputeCount: Int?, version: Int?, versionHistory: PagelessDomainEntityListingEvaluationVersion?, declinedReview: Bool?, evaluationContextId: String?, retractedEvaluation: EvaluationReference?, aiScoring: AiScoring?, selfUri: String?) {
+    public init(_id: String?, name: String?, conversation: ConversationReference?, evaluationForm: EvaluationForm?, evaluator: User?, agent: User?, calibration: Calibration?, status: Status?, answers: EvaluationScoringSet?, agentHasRead: Bool?, assignee: User?, assigneeApplicable: Bool?, releaseDate: Date?, assignedDate: Date?, createdDate: Date?, changedDate: Date?, submittedDate: Date?, revisionCreatedDate: Date?, queue: Queue?, mediaType: [MediaType]?, divisionIds: [String]?, rescore: Bool?, conversationDate: Date?, conversationEndDate: Date?, neverRelease: Bool?, assigned: Bool?, dateAssigneeChanged: Date?, resourceId: String?, resourceType: ResourceType?, redacted: Bool?, agentTeam: Team?, isScoringIndex: Bool?, authorizedActions: [String]?, hasAssistanceFailed: Bool?, evaluationSource: EvaluationSource?, disputeCount: Int?, version: Int?, versionHistory: PagelessDomainEntityListingEvaluationVersion?, declinedReview: Bool?, evaluationContextId: String?, retractedEvaluation: EvaluationReference?, aiScoring: AiScoring?, systemSubmitted: Bool?, selfUri: String?) {
         self._id = _id
         self.name = name
         self.conversation = conversation
@@ -22277,6 +22380,7 @@ public class Evaluation: Codable {
         self.evaluationContextId = evaluationContextId
         self.retractedEvaluation = retractedEvaluation
         self.aiScoring = aiScoring
+        self.systemSubmitted = systemSubmitted
         self.selfUri = selfUri
     }
 
@@ -22323,6 +22427,7 @@ public class Evaluation: Codable {
         case evaluationContextId
         case retractedEvaluation
         case aiScoring
+        case systemSubmitted
         case selfUri
     }
 
@@ -27726,13 +27831,13 @@ public class IVREntityListing: Codable {
 
 
 
-/** The icon for the launcher button */
+/** An icon used in messenger configuration */
 
 public class Icon: Codable {
 
 
 
-    /** Icon URL for the launcher button */
+    /** URL for the icon image */
     public var url: String?
 
     public init(url: String?) {
@@ -28927,6 +29032,8 @@ public class IpAddressRange: Codable {
         case botConnector = "bot-connector"
         case byoSmpp = "byo-smpp"
         case encryption = "encryption"
+        case mcpIntegrations = "mcp-integrations"
+        case a2aIntegrations = "a2a-integrations"
     }
 
 
@@ -36305,26 +36412,6 @@ public class OutboundPreviewCampaignPreContactOutboundPreviewCampaignPreContactE
 
 
 
-public class QueueConversationCallbackEventTopicPhoneNumberColumn: Codable {
-
-
-
-
-
-    public var columnName: String?
-    public var type: String?
-
-    public init(columnName: String?, type: String?) {
-        self.columnName = columnName
-        self.type = type
-    }
-
-
-}
-
-
-
-
 public class QueueConversationCallbackEventTopicUriReference: Codable {
 
 
@@ -36977,274 +37064,6 @@ public class QueueConversationEventTopicCallback: Codable {
 
 
 
-public class QueueConversationEventTopicCobrowse: Codable {
-
-    public enum State: String, Codable { 
-        case alerting = "alerting"
-        case dialing = "dialing"
-        case contacting = "contacting"
-        case offering = "offering"
-        case connected = "connected"
-        case disconnected = "disconnected"
-        case terminated = "terminated"
-        case _none = "none"
-    }
-
-    public enum InitialState: String, Codable { 
-        case alerting = "alerting"
-        case dialing = "dialing"
-        case contacting = "contacting"
-        case offering = "offering"
-        case connected = "connected"
-        case disconnected = "disconnected"
-        case terminated = "terminated"
-        case _none = "none"
-    }
-
-    public enum DisconnectType: String, Codable { 
-        case endpoint = "endpoint"
-        case endpointDnd = "endpoint.dnd"
-        case client = "client"
-        case system = "system"
-        case timeout = "timeout"
-        case transfer = "transfer"
-        case transferConference = "transfer.conference"
-        case transferConsult = "transfer.consult"
-        case transferForward = "transfer.forward"
-        case transferNoanswer = "transfer.noanswer"
-        case transferNotavailable = "transfer.notavailable"
-        case transferDnd = "transfer.dnd"
-        case transportFailure = "transport.failure"
-        case error = "error"
-        case peer = "peer"
-        case other = "other"
-        case spam = "spam"
-        case uncallable = "uncallable"
-    }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    public var state: State?
-    public var initialState: InitialState?
-    /** System defined string indicating what caused the communication to disconnect. Will be null until the communication disconnects. */
-    public var disconnectType: DisconnectType?
-    /** A globally unique identifier for this communication. */
-    public var _id: String?
-    /** Address and name data for a call endpoint. */
-    public var _self: QueueConversationEventTopicAddress?
-    /** The room id for the chat. */
-    public var roomId: String?
-    /** The co-browse session ID. */
-    public var cobrowseSessionId: String?
-    /** This value identifies the role of the co-browse client within the co-browse session (a client is a sharer or a viewer). */
-    public var cobrowseRole: String?
-    /** ID of co-browse participants for which this client has been granted control (list is empty if this client cannot control any shared pages). */
-    public var controlling: [String]?
-    /** The URL that can be used to open co-browse session in web browser. */
-    public var viewerUrl: String?
-    /** The source provider of the co-browse communication. */
-    public var provider: String?
-    /** The UUID of the script to use. */
-    public var scriptId: String?
-    /** The id of the peer communication corresponding to a matching leg for this communication. */
-    public var peerId: String?
-    /** The time when the provider event which triggered this conversation update happened in the corrected provider clock (milliseconds since 1970-01-01 00:00:00 UTC). */
-    public var providerEventTime: Date?
-    /** The timestamp when this communication was connected in the cloud clock. */
-    public var connectedTime: Date?
-    /** The timestamp when this communication disconnected from the conversation in the provider clock. */
-    public var disconnectedTime: Date?
-    /** Call wrap up or disposition data. */
-    public var wrapup: QueueConversationEventTopicWrapup?
-    /** A communication's after-call work data. */
-    public var afterCallWork: QueueConversationEventTopicAfterCallWork?
-    /** Indicates if after-call is required for a communication. Only used when the ACW Setting is Agent Requested. */
-    public var afterCallWorkRequired: Bool?
-    /** Represents the queue setting for this media. */
-    public var queueMediaSettings: QueueConversationEventTopicQueueMediaSettings?
-
-    public init(state: State?, initialState: InitialState?, disconnectType: DisconnectType?, _id: String?, _self: QueueConversationEventTopicAddress?, roomId: String?, cobrowseSessionId: String?, cobrowseRole: String?, controlling: [String]?, viewerUrl: String?, provider: String?, scriptId: String?, peerId: String?, providerEventTime: Date?, connectedTime: Date?, disconnectedTime: Date?, wrapup: QueueConversationEventTopicWrapup?, afterCallWork: QueueConversationEventTopicAfterCallWork?, afterCallWorkRequired: Bool?, queueMediaSettings: QueueConversationEventTopicQueueMediaSettings?) {
-        self.state = state
-        self.initialState = initialState
-        self.disconnectType = disconnectType
-        self._id = _id
-        self._self = _self
-        self.roomId = roomId
-        self.cobrowseSessionId = cobrowseSessionId
-        self.cobrowseRole = cobrowseRole
-        self.controlling = controlling
-        self.viewerUrl = viewerUrl
-        self.provider = provider
-        self.scriptId = scriptId
-        self.peerId = peerId
-        self.providerEventTime = providerEventTime
-        self.connectedTime = connectedTime
-        self.disconnectedTime = disconnectedTime
-        self.wrapup = wrapup
-        self.afterCallWork = afterCallWork
-        self.afterCallWorkRequired = afterCallWorkRequired
-        self.queueMediaSettings = queueMediaSettings
-    }
-
-    public enum CodingKeys: String, CodingKey { 
-        case state
-        case initialState
-        case disconnectType
-        case _id = "id"
-        case _self = "self"
-        case roomId
-        case cobrowseSessionId
-        case cobrowseRole
-        case controlling
-        case viewerUrl
-        case provider
-        case scriptId
-        case peerId
-        case providerEventTime
-        case connectedTime
-        case disconnectedTime
-        case wrapup
-        case afterCallWork
-        case afterCallWorkRequired
-        case queueMediaSettings
-    }
-
-
-}
-
-
-
-/** The preview data to be used when this callback is a Preview. */
-
-public class QueueConversationEventTopicDialerPreview: Codable {
-
-
-
-
-
-
-
-
-
-
-
-    public var _id: String?
-    /** The contact associated with this preview data pop */
-    public var contactId: String?
-    /** The contactList associated with this preview data pop. */
-    public var contactListId: String?
-    /** The campaignId associated with this preview data pop. */
-    public var campaignId: String?
-    /** The phone number columns associated with this campaign */
-    public var phoneNumberColumns: [QueueConversationEventTopicPhoneNumberColumn]?
-
-    public init(_id: String?, contactId: String?, contactListId: String?, campaignId: String?, phoneNumberColumns: [QueueConversationEventTopicPhoneNumberColumn]?) {
-        self._id = _id
-        self.contactId = contactId
-        self.contactListId = contactListId
-        self.campaignId = campaignId
-        self.phoneNumberColumns = phoneNumberColumns
-    }
-
-    public enum CodingKeys: String, CodingKey { 
-        case _id = "id"
-        case contactId
-        case contactListId
-        case campaignId
-        case phoneNumberColumns
-    }
-
-
-}
-
-
-
-/** Extra information on fax transmission. */
-
-public class QueueConversationEventTopicFaxStatus: Codable {
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    /** The fax direction, either \"send\" or \"receive\". */
-    public var direction: String?
-    /** Total number of expected pages, if known. */
-    public var expectedPages: Int64?
-    /** Active page of the transmission. */
-    public var activePage: Int64?
-    /** Number of lines that have completed transmission. */
-    public var linesTransmitted: Int64?
-    /** Number of bytes that have competed transmission. */
-    public var bytesTransmitted: Int64?
-    /** Current signaling rate of transmission, baud rate. */
-    public var baudRate: Int64?
-    /** Number of page errors. */
-    public var pageErrors: Int64?
-    /** Number of line errors. */
-    public var lineErrors: Int64?
-
-    public init(direction: String?, expectedPages: Int64?, activePage: Int64?, linesTransmitted: Int64?, bytesTransmitted: Int64?, baudRate: Int64?, pageErrors: Int64?, lineErrors: Int64?) {
-        self.direction = direction
-        self.expectedPages = expectedPages
-        self.activePage = activePage
-        self.linesTransmitted = linesTransmitted
-        self.bytesTransmitted = bytesTransmitted
-        self.baudRate = baudRate
-        self.pageErrors = pageErrors
-        self.lineErrors = lineErrors
-    }
-
-
-}
-
-
-
-
 public class OutboundVoiceCampaignPostContactVoiceAttributes: Codable {
 
 
@@ -37306,6 +37125,36 @@ public class PagingSpec: Codable {
     public init(pageSize: Int?, pageNumber: Int?) {
         self.pageSize = pageSize
         self.pageNumber = pageNumber
+    }
+
+
+}
+
+
+
+
+public class ParkedSettings: Codable {
+
+
+
+
+
+    public enum OnParkedTimerElapsed: String, Codable { 
+        case returnToAssignee = "ReturnToAssignee"
+        case runWorkitemFlow = "RunWorkitemFlow"
+    }
+
+    /** Enable the parked timer. */
+    public var enabled: Bool?
+    /** The time in seconds the Workitem will stay parked. */
+    public var maxDurationSeconds: Int?
+    /** The action taken when the parked timer elapses. */
+    public var onParkedTimerElapsed: OnParkedTimerElapsed?
+
+    public init(enabled: Bool?, maxDurationSeconds: Int?, onParkedTimerElapsed: OnParkedTimerElapsed?) {
+        self.enabled = enabled
+        self.maxDurationSeconds = maxDurationSeconds
+        self.onParkedTimerElapsed = onParkedTimerElapsed
     }
 
 
@@ -37720,12 +37569,6 @@ public class PatchActionMap: Codable {
 
 
 
-
-
-
-
-
-
     /** The globally unique identifier for the object. */
     public var _id: String?
     /** The version of the action map. */
@@ -37738,12 +37581,6 @@ public class PatchActionMap: Codable {
     public var triggerWithSegments: [String]?
     /** List of event conditions that must be satisfied to trigger the action map. */
     public var triggerWithEventConditions: [EventCondition]?
-    /** Deprecated. Probability conditions for outcomes that must be satisfied to trigger the action map. */
-    public var triggerWithOutcomeProbabilityConditions: [OutcomeProbabilityCondition]?
-    /** Deprecated. Percentile conditions for outcomes that must be satisfied to trigger the action map. */
-    public var triggerWithOutcomePercentileConditions: [OutcomePercentileCondition]?
-    /** Deprecated. Quantile conditions for outcomes that must be satisfied to trigger the action map. Journey Outcomes is being removed. See https://help.genesys.cloud/announcements/genesys-cloud/deprecation-journey-outcomes/ */
-    public var triggerWithOutcomeQuantileConditions: [OutcomeQuantileCondition]?
     /** URL conditions that a page must match for web actions to be displayable. */
     public var pageUrlConditions: [UrlCondition]?
     /** Type of activation. */
@@ -37767,16 +37604,13 @@ public class PatchActionMap: Codable {
     /** Timestamp at which the action map is scheduled to stop firing. Date time is represented as an ISO-8601 string. For example: yyyy-MM-ddTHH:mm:ss[.mmm]Z */
     public var endDate: Date?
 
-    public init(_id: String?, version: Int?, isActive: Bool?, displayName: String?, triggerWithSegments: [String]?, triggerWithEventConditions: [EventCondition]?, triggerWithOutcomeProbabilityConditions: [OutcomeProbabilityCondition]?, triggerWithOutcomePercentileConditions: [OutcomePercentileCondition]?, triggerWithOutcomeQuantileConditions: [OutcomeQuantileCondition]?, pageUrlConditions: [UrlCondition]?, activation: Activation?, weight: Int?, action: PatchAction?, actionMapScheduleGroups: PatchActionMapScheduleGroups?, ignoreFrequencyCap: Bool?, selfUri: String?, createdDate: Date?, modifiedDate: Date?, startDate: Date?, endDate: Date?) {
+    public init(_id: String?, version: Int?, isActive: Bool?, displayName: String?, triggerWithSegments: [String]?, triggerWithEventConditions: [EventCondition]?, pageUrlConditions: [UrlCondition]?, activation: Activation?, weight: Int?, action: PatchAction?, actionMapScheduleGroups: PatchActionMapScheduleGroups?, ignoreFrequencyCap: Bool?, selfUri: String?, createdDate: Date?, modifiedDate: Date?, startDate: Date?, endDate: Date?) {
         self._id = _id
         self.version = version
         self.isActive = isActive
         self.displayName = displayName
         self.triggerWithSegments = triggerWithSegments
         self.triggerWithEventConditions = triggerWithEventConditions
-        self.triggerWithOutcomeProbabilityConditions = triggerWithOutcomeProbabilityConditions
-        self.triggerWithOutcomePercentileConditions = triggerWithOutcomePercentileConditions
-        self.triggerWithOutcomeQuantileConditions = triggerWithOutcomeQuantileConditions
         self.pageUrlConditions = pageUrlConditions
         self.activation = activation
         self.weight = weight
@@ -37797,9 +37631,6 @@ public class PatchActionMap: Codable {
         case displayName
         case triggerWithSegments
         case triggerWithEventConditions
-        case triggerWithOutcomeProbabilityConditions
-        case triggerWithOutcomePercentileConditions
-        case triggerWithOutcomeQuantileConditions
         case pageUrlConditions
         case activation
         case weight
@@ -37811,31 +37642,6 @@ public class PatchActionMap: Codable {
         case modifiedDate
         case startDate
         case endDate
-    }
-
-
-}
-
-
-
-
-public class PatchAssociatedValueField: Codable {
-
-    public enum DataType: String, Codable { 
-        case number = "Number"
-        case integer = "Integer"
-    }
-
-
-
-    /** The data type of the value field. */
-    public var dataType: DataType?
-    /** The field name for extracting value from event. */
-    public var name: String?
-
-    public init(dataType: DataType?, name: String?) {
-        self.dataType = dataType
-        self.name = name
     }
 
 
@@ -37973,69 +37779,6 @@ public class PatchJourneyPattern: Codable {
         self.streamType = streamType
         self.sessionType = sessionType
         self.eventName = eventName
-    }
-
-
-}
-
-
-
-
-public class PatchOutcome: Codable {
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    /** Whether or not the outcome is active. */
-    public var isActive: Bool?
-    /** The display name of the outcome. */
-    public var displayName: String?
-    /** The version of the outcome. */
-    public var version: Int?
-    /** A description of the outcome. */
-    public var _description: String?
-    /** Whether or not the outcome is positive. */
-    public var isPositive: Bool?
-    /** The context of the outcome. */
-    public var context: PatchContext?
-    /** The pattern of rules defining the filter of the outcome. */
-    public var journey: PatchJourney?
-    /** The field from the event indicating the associated value. */
-    public var associatedValueField: PatchAssociatedValueField?
-
-    public init(isActive: Bool?, displayName: String?, version: Int?, _description: String?, isPositive: Bool?, context: PatchContext?, journey: PatchJourney?, associatedValueField: PatchAssociatedValueField?) {
-        self.isActive = isActive
-        self.displayName = displayName
-        self.version = version
-        self._description = _description
-        self.isPositive = isPositive
-        self.context = context
-        self.journey = journey
-        self.associatedValueField = associatedValueField
-    }
-
-    public enum CodingKeys: String, CodingKey { 
-        case isActive
-        case displayName
-        case version
-        case _description = "description"
-        case isPositive
-        case context
-        case journey
-        case associatedValueField
     }
 
 
@@ -38690,6 +38433,7 @@ public class PostTextRequest: Codable {
         case twitterDirectMessage = "TwitterDirectMessage"
         case _open = "Open"
         case instagram = "Instagram"
+        case linkedIn = "LinkedIn"
         case other = "Other"
         case unknown = "Unknown"
     }
@@ -40375,28 +40119,325 @@ public class QueueConversationCallbackEventTopicJourneyActionMap: Codable {
 
 
 
-public class RecordingTemplateHeader: Codable {
+public class QueueConversationCallbackEventTopicPhoneNumberColumn: Codable {
 
-    public enum ModelType: String, Codable { 
-        case text = "Text"
-        case media = "Media"
+
+
+
+
+    public var columnName: String?
+    public var type: String?
+
+    public init(columnName: String?, type: String?) {
+        self.columnName = columnName
+        self.type = type
+    }
+
+
+}
+
+
+
+
+public class RecordingInput: Codable {
+
+
+
+
+
+
+
+
+
+    /** Unique identifier for the input. */
+    public var _id: String?
+    /** The main text displayed for the input field(s). */
+    public var title: String?
+    /** Additional text providing more details about the input field(s). */
+    public var subtitle: String?
+    /** Text response from end customer. */
+    public var responseText: String?
+
+    public init(_id: String?, title: String?, subtitle: String?, responseText: String?) {
+        self._id = _id
+        self.title = title
+        self.subtitle = subtitle
+        self.responseText = responseText
+    }
+
+    public enum CodingKeys: String, CodingKey { 
+        case _id = "id"
+        case title
+        case subtitle
+        case responseText
+    }
+
+
+}
+
+
+
+
+public class QueueConversationEventTopicCobrowse: Codable {
+
+    public enum State: String, Codable { 
+        case alerting = "alerting"
+        case dialing = "dialing"
+        case contacting = "contacting"
+        case offering = "offering"
+        case connected = "connected"
+        case disconnected = "disconnected"
+        case terminated = "terminated"
+        case _none = "none"
+    }
+
+    public enum InitialState: String, Codable { 
+        case alerting = "alerting"
+        case dialing = "dialing"
+        case contacting = "contacting"
+        case offering = "offering"
+        case connected = "connected"
+        case disconnected = "disconnected"
+        case terminated = "terminated"
+        case _none = "none"
+    }
+
+    public enum DisconnectType: String, Codable { 
+        case endpoint = "endpoint"
+        case endpointDnd = "endpoint.dnd"
+        case client = "client"
+        case system = "system"
+        case timeout = "timeout"
+        case transfer = "transfer"
+        case transferConference = "transfer.conference"
+        case transferConsult = "transfer.consult"
+        case transferForward = "transfer.forward"
+        case transferNoanswer = "transfer.noanswer"
+        case transferNotavailable = "transfer.notavailable"
+        case transferDnd = "transfer.dnd"
+        case transportFailure = "transport.failure"
+        case error = "error"
+        case peer = "peer"
+        case other = "other"
+        case spam = "spam"
+        case uncallable = "uncallable"
     }
 
 
 
 
 
-    /** Template header type. */
-    public var type: ModelType?
-    /** Header text. */
-    public var text: String?
-    /** Media template header image. */
-    public var media: RecordingAttachment?
 
-    public init(type: ModelType?, text: String?, media: RecordingAttachment?) {
-        self.type = type
-        self.text = text
-        self.media = media
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    public var state: State?
+    public var initialState: InitialState?
+    /** System defined string indicating what caused the communication to disconnect. Will be null until the communication disconnects. */
+    public var disconnectType: DisconnectType?
+    /** A globally unique identifier for this communication. */
+    public var _id: String?
+    /** Address and name data for a call endpoint. */
+    public var _self: QueueConversationEventTopicAddress?
+    /** The room id for the chat. */
+    public var roomId: String?
+    /** The co-browse session ID. */
+    public var cobrowseSessionId: String?
+    /** This value identifies the role of the co-browse client within the co-browse session (a client is a sharer or a viewer). */
+    public var cobrowseRole: String?
+    /** ID of co-browse participants for which this client has been granted control (list is empty if this client cannot control any shared pages). */
+    public var controlling: [String]?
+    /** The URL that can be used to open co-browse session in web browser. */
+    public var viewerUrl: String?
+    /** The source provider of the co-browse communication. */
+    public var provider: String?
+    /** The UUID of the script to use. */
+    public var scriptId: String?
+    /** The id of the peer communication corresponding to a matching leg for this communication. */
+    public var peerId: String?
+    /** The time when the provider event which triggered this conversation update happened in the corrected provider clock (milliseconds since 1970-01-01 00:00:00 UTC). */
+    public var providerEventTime: Date?
+    /** The timestamp when this communication was connected in the cloud clock. */
+    public var connectedTime: Date?
+    /** The timestamp when this communication disconnected from the conversation in the provider clock. */
+    public var disconnectedTime: Date?
+    /** Call wrap up or disposition data. */
+    public var wrapup: QueueConversationEventTopicWrapup?
+    /** A communication's after-call work data. */
+    public var afterCallWork: QueueConversationEventTopicAfterCallWork?
+    /** Indicates if after-call is required for a communication. Only used when the ACW Setting is Agent Requested. */
+    public var afterCallWorkRequired: Bool?
+    /** Represents the queue setting for this media. */
+    public var queueMediaSettings: QueueConversationEventTopicQueueMediaSettings?
+
+    public init(state: State?, initialState: InitialState?, disconnectType: DisconnectType?, _id: String?, _self: QueueConversationEventTopicAddress?, roomId: String?, cobrowseSessionId: String?, cobrowseRole: String?, controlling: [String]?, viewerUrl: String?, provider: String?, scriptId: String?, peerId: String?, providerEventTime: Date?, connectedTime: Date?, disconnectedTime: Date?, wrapup: QueueConversationEventTopicWrapup?, afterCallWork: QueueConversationEventTopicAfterCallWork?, afterCallWorkRequired: Bool?, queueMediaSettings: QueueConversationEventTopicQueueMediaSettings?) {
+        self.state = state
+        self.initialState = initialState
+        self.disconnectType = disconnectType
+        self._id = _id
+        self._self = _self
+        self.roomId = roomId
+        self.cobrowseSessionId = cobrowseSessionId
+        self.cobrowseRole = cobrowseRole
+        self.controlling = controlling
+        self.viewerUrl = viewerUrl
+        self.provider = provider
+        self.scriptId = scriptId
+        self.peerId = peerId
+        self.providerEventTime = providerEventTime
+        self.connectedTime = connectedTime
+        self.disconnectedTime = disconnectedTime
+        self.wrapup = wrapup
+        self.afterCallWork = afterCallWork
+        self.afterCallWorkRequired = afterCallWorkRequired
+        self.queueMediaSettings = queueMediaSettings
+    }
+
+    public enum CodingKeys: String, CodingKey { 
+        case state
+        case initialState
+        case disconnectType
+        case _id = "id"
+        case _self = "self"
+        case roomId
+        case cobrowseSessionId
+        case cobrowseRole
+        case controlling
+        case viewerUrl
+        case provider
+        case scriptId
+        case peerId
+        case providerEventTime
+        case connectedTime
+        case disconnectedTime
+        case wrapup
+        case afterCallWork
+        case afterCallWorkRequired
+        case queueMediaSettings
+    }
+
+
+}
+
+
+
+/** The preview data to be used when this callback is a Preview. */
+
+public class QueueConversationEventTopicDialerPreview: Codable {
+
+
+
+
+
+
+
+
+
+
+
+    public var _id: String?
+    /** The contact associated with this preview data pop */
+    public var contactId: String?
+    /** The contactList associated with this preview data pop. */
+    public var contactListId: String?
+    /** The campaignId associated with this preview data pop. */
+    public var campaignId: String?
+    /** The phone number columns associated with this campaign */
+    public var phoneNumberColumns: [QueueConversationEventTopicPhoneNumberColumn]?
+
+    public init(_id: String?, contactId: String?, contactListId: String?, campaignId: String?, phoneNumberColumns: [QueueConversationEventTopicPhoneNumberColumn]?) {
+        self._id = _id
+        self.contactId = contactId
+        self.contactListId = contactListId
+        self.campaignId = campaignId
+        self.phoneNumberColumns = phoneNumberColumns
+    }
+
+    public enum CodingKeys: String, CodingKey { 
+        case _id = "id"
+        case contactId
+        case contactListId
+        case campaignId
+        case phoneNumberColumns
+    }
+
+
+}
+
+
+
+/** Extra information on fax transmission. */
+
+public class QueueConversationEventTopicFaxStatus: Codable {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /** The fax direction, either \"send\" or \"receive\". */
+    public var direction: String?
+    /** Total number of expected pages, if known. */
+    public var expectedPages: Int64?
+    /** Active page of the transmission. */
+    public var activePage: Int64?
+    /** Number of lines that have completed transmission. */
+    public var linesTransmitted: Int64?
+    /** Number of bytes that have competed transmission. */
+    public var bytesTransmitted: Int64?
+    /** Current signaling rate of transmission, baud rate. */
+    public var baudRate: Int64?
+    /** Number of page errors. */
+    public var pageErrors: Int64?
+    /** Number of line errors. */
+    public var lineErrors: Int64?
+
+    public init(direction: String?, expectedPages: Int64?, activePage: Int64?, linesTransmitted: Int64?, bytesTransmitted: Int64?, baudRate: Int64?, pageErrors: Int64?, lineErrors: Int64?) {
+        self.direction = direction
+        self.expectedPages = expectedPages
+        self.activePage = activePage
+        self.linesTransmitted = linesTransmitted
+        self.bytesTransmitted = bytesTransmitted
+        self.baudRate = baudRate
+        self.pageErrors = pageErrors
+        self.lineErrors = lineErrors
     }
 
 
@@ -43010,45 +43051,6 @@ public class RecordingFormResponseComponent: Codable {
 
 
 
-public class RecordingInput: Codable {
-
-
-
-
-
-
-
-
-
-    /** Unique identifier for the input. */
-    public var _id: String?
-    /** The main text displayed for the input field(s). */
-    public var title: String?
-    /** Additional text providing more details about the input field(s). */
-    public var subtitle: String?
-    /** Text response from end customer. */
-    public var responseText: String?
-
-    public init(_id: String?, title: String?, subtitle: String?, responseText: String?) {
-        self._id = _id
-        self.title = title
-        self.subtitle = subtitle
-        self.responseText = responseText
-    }
-
-    public enum CodingKeys: String, CodingKey { 
-        case _id = "id"
-        case title
-        case subtitle
-        case responseText
-    }
-
-
-}
-
-
-
-
 public class RecordingJob: Codable {
 
 
@@ -43221,6 +43223,36 @@ public class RecordingTemplateCarousel: Codable {
 
     public init(cards: [RecordingTemplateCard]?) {
         self.cards = cards
+    }
+
+
+}
+
+
+
+
+public class RecordingTemplateHeader: Codable {
+
+    public enum ModelType: String, Codable { 
+        case text = "Text"
+        case media = "Media"
+    }
+
+
+
+
+
+    /** Template header type. */
+    public var type: ModelType?
+    /** Header text. */
+    public var text: String?
+    /** Media template header image. */
+    public var media: RecordingAttachment?
+
+    public init(type: ModelType?, text: String?, media: RecordingAttachment?) {
+        self.type = type
+        self.text = text
+        self.media = media
     }
 
 
@@ -46775,6 +46807,33 @@ public class SendMessagingTemplateRequest: Codable {
         self.bodyParameters = bodyParameters
         self.buttonUrlParameters = buttonUrlParameters
         self.carouselParameters = carouselParameters
+    }
+
+
+}
+
+
+
+
+public class SentimentItemDuration: Codable {
+
+
+
+
+
+
+
+    /** The duration of the phrase in milliseconds */
+    public var milliseconds: Int?
+    /** The words count of the phrase */
+    public var wordCount: Int?
+    /** The characters count of the phrase */
+    public var characterCount: Int?
+
+    public init(milliseconds: Int?, wordCount: Int?, characterCount: Int?) {
+        self.milliseconds = milliseconds
+        self.wordCount = wordCount
+        self.characterCount = characterCount
     }
 
 
@@ -59200,6 +59259,33 @@ public class WorkitemPagedEntityListing: Codable {
 
 
 
+public class WorkitemParkDetail: Codable {
+
+
+
+
+
+
+
+    /** The date and time the Workitem will be unparked. It is set only when the Workitem is Parked with Timer. Date time is represented as an ISO-8601 string. For example: yyyy-MM-ddTHH:mm:ss[.mmm]Z */
+    public var dateUnpark: Date?
+    /** The date and time the Workitem was parked. Date time is represented as an ISO-8601 string. For example: yyyy-MM-ddTHH:mm:ss[.mmm]Z */
+    public var dateParked: Date?
+    /** The user who parked the Workitem. */
+    public var parkedBy: UserReference?
+
+    public init(dateUnpark: Date?, dateParked: Date?, parkedBy: UserReference?) {
+        self.dateUnpark = dateUnpark
+        self.dateParked = dateParked
+        self.parkedBy = parkedBy
+    }
+
+
+}
+
+
+
+
 public class WorkitemPostQueryEntityListing: Codable {
 
 
@@ -59550,6 +59636,28 @@ public class WorkitemsAttributeChangeInteger: Codable {
     public var oldValue: Int?
 
     public init(newValue: Int?, oldValue: Int?) {
+        self.newValue = newValue
+        self.oldValue = oldValue
+    }
+
+
+}
+
+
+
+
+public class WorkitemsAttributeChangeParkedSettings: Codable {
+
+
+
+
+
+    /** New property value */
+    public var newValue: ParkedSettings?
+    /** Old property value */
+    public var oldValue: ParkedSettings?
+
+    public init(newValue: ParkedSettings?, oldValue: ParkedSettings?) {
         self.newValue = newValue
         self.oldValue = oldValue
     }

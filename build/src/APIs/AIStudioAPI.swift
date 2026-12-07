@@ -127,6 +127,51 @@ open class AIStudioAPI {
     
     
     /**
+     Delete an email summary setting.
+     
+     - parameter summarySettingId: (path) Summary setting id 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func deleteConversationsEmailsSummariesSetting(summarySettingId: String, completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
+        let requestBuilder = deleteConversationsEmailsSummariesSettingWithRequestBuilder(summarySettingId: summarySettingId)
+        requestBuilder.execute { (response: Response<Void>?, error) -> Void in
+            if error == nil {
+                completion((), error)
+            } else {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Delete an email summary setting.
+     - DELETE /api/v2/conversations/emails/summaries/settings/{summarySettingId}
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     
+     - parameter summarySettingId: (path) Summary setting id 
+
+     - returns: RequestBuilder<Void> 
+     */
+    open class func deleteConversationsEmailsSummariesSettingWithRequestBuilder(summarySettingId: String) -> RequestBuilder<Void> {        
+        var path = "/api/v2/conversations/emails/summaries/settings/{summarySettingId}"
+        let summarySettingIdPreEscape = "\(summarySettingId)"
+        let summarySettingIdPostEscape = summarySettingIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{summarySettingId}", with: summarySettingIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<Void>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "DELETE", url: requestUrl!, body: body)
+    }
+
+    
+    
+    /**
      Delete a summary setting.
      
      - parameter summarySettingId: (path) Summary setting id 
@@ -592,6 +637,352 @@ open class AIStudioAPI {
         ])
 
         let requestBuilder: RequestBuilder<AgenticVirtualAgentEntityListing>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
+    }
+
+    
+    
+    
+    
+    
+    
+    
+    public enum SortOrder_getConversationsAllSummariesSettings: String { 
+        case asc = "asc"
+        case desc = "desc"
+    }
+    
+    
+    
+    public enum SortBy_getConversationsAllSummariesSettings: String { 
+        case datemodified = "dateModified"
+        case name = "name"
+        case interactiontype = "interactionType"
+    }
+    
+    
+    /**
+     Get all email and live summary settings.
+     
+     - parameter pageNumber: (query) Page number. (optional)
+     - parameter pageSize: (query) Page size. The maximum page size is 100. (optional)
+     - parameter name: (query) Filter by partially matching name - case insensitive. (optional)
+     - parameter sortOrder: (query) Sort Order. Default value desc. (optional)
+     - parameter sortBy: (query) Sort by. Default value dateModified. (optional)
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getConversationsAllSummariesSettings(pageNumber: Int? = nil, pageSize: Int? = nil, name: String? = nil, sortOrder: SortOrder_getConversationsAllSummariesSettings? = nil, sortBy: SortBy_getConversationsAllSummariesSettings? = nil, completion: @escaping ((_ data: SummarySettingsList?,_ error: Error?) -> Void)) {
+        let requestBuilder = getConversationsAllSummariesSettingsWithRequestBuilder(pageNumber: pageNumber, pageSize: pageSize, name: name, sortOrder: sortOrder, sortBy: sortBy)
+        requestBuilder.execute { (response: Response<SummarySettingsList>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Get all email and live summary settings.
+     - GET /api/v2/conversations/all/summaries/settings
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "total" : 1,
+  "pageCount" : 5,
+  "pageNumber" : 6,
+  "entities" : [ {
+    "interactionType" : "Live",
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "dateModified" : "2000-01-23T04:56:07.000+00:00",
+    "id" : "id"
+  }, {
+    "interactionType" : "Live",
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "dateModified" : "2000-01-23T04:56:07.000+00:00",
+    "id" : "id"
+  } ],
+  "firstUri" : "https://openapi-generator.tech",
+  "lastUri" : "https://openapi-generator.tech",
+  "selfUri" : "https://openapi-generator.tech",
+  "pageSize" : 0,
+  "nextUri" : "https://openapi-generator.tech",
+  "previousUri" : "https://openapi-generator.tech"
+}, statusCode=200}]
+     
+     - parameter pageNumber: (query) Page number. (optional)
+     - parameter pageSize: (query) Page size. The maximum page size is 100. (optional)
+     - parameter name: (query) Filter by partially matching name - case insensitive. (optional)
+     - parameter sortOrder: (query) Sort Order. Default value desc. (optional)
+     - parameter sortBy: (query) Sort by. Default value dateModified. (optional)
+
+     - returns: RequestBuilder<SummarySettingsList> 
+     */
+    open class func getConversationsAllSummariesSettingsWithRequestBuilder(pageNumber: Int? = nil, pageSize: Int? = nil, name: String? = nil, sortOrder: SortOrder_getConversationsAllSummariesSettings? = nil, sortBy: SortBy_getConversationsAllSummariesSettings? = nil) -> RequestBuilder<SummarySettingsList> {        
+        let path = "/api/v2/conversations/all/summaries/settings"
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        var requestUrl = URLComponents(string: URLString)
+        requestUrl?.queryItems = APIHelper.mapValuesToQueryItems([
+            "pageNumber": pageNumber?.encodeToJSON(), 
+            "pageSize": pageSize?.encodeToJSON(), 
+            "name": name, 
+            "sortOrder": sortOrder?.rawValue, 
+            "sortBy": sortBy?.rawValue
+        ])
+
+        let requestBuilder: RequestBuilder<SummarySettingsList>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
+    }
+
+    
+    
+    /**
+     Retrieve an email summary setting.
+     
+     - parameter summarySettingId: (path) Summary setting id 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getConversationsEmailsSummariesSetting(summarySettingId: String, completion: @escaping ((_ data: EmailSummarySetting?,_ error: Error?) -> Void)) {
+        let requestBuilder = getConversationsEmailsSummariesSettingWithRequestBuilder(summarySettingId: summarySettingId)
+        requestBuilder.execute { (response: Response<EmailSummarySetting>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Retrieve an email summary setting.
+     - GET /api/v2/conversations/emails/summaries/settings/{summarySettingId}
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "summaryType" : "Concise",
+  "customLabels" : [ {
+    "description" : "description",
+    "label" : "label"
+  }, {
+    "description" : "description",
+    "label" : "label"
+  }, {
+    "description" : "description",
+    "label" : "label"
+  }, {
+    "description" : "description",
+    "label" : "label"
+  }, {
+    "description" : "description",
+    "label" : "label"
+  } ],
+  "selfUri" : "https://openapi-generator.tech",
+  "format" : "TextBlock",
+  "dateModified" : "2000-01-23T04:56:07.000+00:00",
+  "language" : "language",
+  "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+  "participantLabels" : "{}",
+  "interactionType" : "Live",
+  "maskPII" : "{}",
+  "name" : "name",
+  "id" : "id",
+  "predefinedInsights" : [ "ReasonForContact", "ReasonForContact" ]
+}, statusCode=200}]
+     
+     - parameter summarySettingId: (path) Summary setting id 
+
+     - returns: RequestBuilder<EmailSummarySetting> 
+     */
+    open class func getConversationsEmailsSummariesSettingWithRequestBuilder(summarySettingId: String) -> RequestBuilder<EmailSummarySetting> {        
+        var path = "/api/v2/conversations/emails/summaries/settings/{summarySettingId}"
+        let summarySettingIdPreEscape = "\(summarySettingId)"
+        let summarySettingIdPostEscape = summarySettingIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{summarySettingId}", with: summarySettingIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<EmailSummarySetting>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
+    }
+
+    
+    
+    
+    
+    
+    
+    
+    public enum SortOrder_getConversationsEmailsSummariesSettings: String { 
+        case asc = "asc"
+        case desc = "desc"
+    }
+    
+    
+    
+    
+    
+    public enum SortBy_getConversationsEmailsSummariesSettings: String { 
+        case datemodified = "dateModified"
+        case name = "name"
+    }
+    
+    
+    /**
+     Get all email summary settings.
+     
+     - parameter pageNumber: (query) Page number. (optional)
+     - parameter pageSize: (query) Page size. The maximum page size is 100. (optional)
+     - parameter name: (query) Filter by partially matching name - case insensitive. (optional)
+     - parameter sortOrder: (query) Sort Order. Default value desc. (optional)
+     - parameter language: (query) Filter by matching language - case insensitive. (optional)
+     - parameter sortBy: (query) Sort by. Default value dateModified. (optional)
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getConversationsEmailsSummariesSettings(pageNumber: Int? = nil, pageSize: Int? = nil, name: String? = nil, sortOrder: SortOrder_getConversationsEmailsSummariesSettings? = nil, language: String? = nil, sortBy: SortBy_getConversationsEmailsSummariesSettings? = nil, completion: @escaping ((_ data: EmailSummarySettingEntityListing?,_ error: Error?) -> Void)) {
+        let requestBuilder = getConversationsEmailsSummariesSettingsWithRequestBuilder(pageNumber: pageNumber, pageSize: pageSize, name: name, sortOrder: sortOrder, language: language, sortBy: sortBy)
+        requestBuilder.execute { (response: Response<EmailSummarySettingEntityListing>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Get all email summary settings.
+     - GET /api/v2/conversations/emails/summaries/settings
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "total" : 1,
+  "pageCount" : 5,
+  "pageNumber" : 6,
+  "entities" : [ {
+    "summaryType" : "Concise",
+    "customLabels" : [ {
+      "description" : "description",
+      "label" : "label"
+    }, {
+      "description" : "description",
+      "label" : "label"
+    }, {
+      "description" : "description",
+      "label" : "label"
+    }, {
+      "description" : "description",
+      "label" : "label"
+    }, {
+      "description" : "description",
+      "label" : "label"
+    } ],
+    "selfUri" : "https://openapi-generator.tech",
+    "format" : "TextBlock",
+    "dateModified" : "2000-01-23T04:56:07.000+00:00",
+    "language" : "language",
+    "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+    "participantLabels" : "{}",
+    "interactionType" : "Live",
+    "maskPII" : "{}",
+    "name" : "name",
+    "id" : "id",
+    "predefinedInsights" : [ "ReasonForContact", "ReasonForContact" ]
+  }, {
+    "summaryType" : "Concise",
+    "customLabels" : [ {
+      "description" : "description",
+      "label" : "label"
+    }, {
+      "description" : "description",
+      "label" : "label"
+    }, {
+      "description" : "description",
+      "label" : "label"
+    }, {
+      "description" : "description",
+      "label" : "label"
+    }, {
+      "description" : "description",
+      "label" : "label"
+    } ],
+    "selfUri" : "https://openapi-generator.tech",
+    "format" : "TextBlock",
+    "dateModified" : "2000-01-23T04:56:07.000+00:00",
+    "language" : "language",
+    "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+    "participantLabels" : "{}",
+    "interactionType" : "Live",
+    "maskPII" : "{}",
+    "name" : "name",
+    "id" : "id",
+    "predefinedInsights" : [ "ReasonForContact", "ReasonForContact" ]
+  } ],
+  "firstUri" : "https://openapi-generator.tech",
+  "lastUri" : "https://openapi-generator.tech",
+  "selfUri" : "https://openapi-generator.tech",
+  "pageSize" : 0,
+  "nextUri" : "https://openapi-generator.tech",
+  "previousUri" : "https://openapi-generator.tech"
+}, statusCode=200}]
+     
+     - parameter pageNumber: (query) Page number. (optional)
+     - parameter pageSize: (query) Page size. The maximum page size is 100. (optional)
+     - parameter name: (query) Filter by partially matching name - case insensitive. (optional)
+     - parameter sortOrder: (query) Sort Order. Default value desc. (optional)
+     - parameter language: (query) Filter by matching language - case insensitive. (optional)
+     - parameter sortBy: (query) Sort by. Default value dateModified. (optional)
+
+     - returns: RequestBuilder<EmailSummarySettingEntityListing> 
+     */
+    open class func getConversationsEmailsSummariesSettingsWithRequestBuilder(pageNumber: Int? = nil, pageSize: Int? = nil, name: String? = nil, sortOrder: SortOrder_getConversationsEmailsSummariesSettings? = nil, language: String? = nil, sortBy: SortBy_getConversationsEmailsSummariesSettings? = nil) -> RequestBuilder<EmailSummarySettingEntityListing> {        
+        let path = "/api/v2/conversations/emails/summaries/settings"
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        var requestUrl = URLComponents(string: URLString)
+        requestUrl?.queryItems = APIHelper.mapValuesToQueryItems([
+            "pageNumber": pageNumber?.encodeToJSON(), 
+            "pageSize": pageSize?.encodeToJSON(), 
+            "name": name, 
+            "sortOrder": sortOrder?.rawValue, 
+            "language": language, 
+            "sortBy": sortBy?.rawValue
+        ])
+
+        let requestBuilder: RequestBuilder<EmailSummarySettingEntityListing>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
 
         return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
     }
@@ -2158,6 +2549,127 @@ open class AIStudioAPI {
      - parameter body: (body)  
      - parameter completion: completion handler to receive the data and the error objects
      */
+    open class func postConversationsEmailsSummariesPreview(body: EmailSummarySettingWithTranscript, completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
+        let requestBuilder = postConversationsEmailsSummariesPreviewWithRequestBuilder(body: body)
+        requestBuilder.execute { (response: Response<Void>?, error) -> Void in
+            if error == nil {
+                completion((), error)
+            } else {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Trigger summary preview event generation.
+     - POST /api/v2/conversations/emails/summaries/preview
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     
+     - parameter body: (body)  
+
+     - returns: RequestBuilder<Void> 
+     */
+    open class func postConversationsEmailsSummariesPreviewWithRequestBuilder(body: EmailSummarySettingWithTranscript) -> RequestBuilder<Void> {        
+        let path = "/api/v2/conversations/emails/summaries/preview"
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
+
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<Void>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
+    }
+
+    
+    
+    /**
+     Create an email summary setting.
+     
+     - parameter body: (body)  
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func postConversationsEmailsSummariesSettings(body: EmailSummarySetting, completion: @escaping ((_ data: EmailSummarySetting?,_ error: Error?) -> Void)) {
+        let requestBuilder = postConversationsEmailsSummariesSettingsWithRequestBuilder(body: body)
+        requestBuilder.execute { (response: Response<EmailSummarySetting>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Create an email summary setting.
+     - POST /api/v2/conversations/emails/summaries/settings
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "summaryType" : "Concise",
+  "customLabels" : [ {
+    "description" : "description",
+    "label" : "label"
+  }, {
+    "description" : "description",
+    "label" : "label"
+  }, {
+    "description" : "description",
+    "label" : "label"
+  }, {
+    "description" : "description",
+    "label" : "label"
+  }, {
+    "description" : "description",
+    "label" : "label"
+  } ],
+  "selfUri" : "https://openapi-generator.tech",
+  "format" : "TextBlock",
+  "dateModified" : "2000-01-23T04:56:07.000+00:00",
+  "language" : "language",
+  "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+  "participantLabels" : "{}",
+  "interactionType" : "Live",
+  "maskPII" : "{}",
+  "name" : "name",
+  "id" : "id",
+  "predefinedInsights" : [ "ReasonForContact", "ReasonForContact" ]
+}, statusCode=200}]
+     
+     - parameter body: (body)  
+
+     - returns: RequestBuilder<EmailSummarySetting> 
+     */
+    open class func postConversationsEmailsSummariesSettingsWithRequestBuilder(body: EmailSummarySetting) -> RequestBuilder<EmailSummarySetting> {        
+        let path = "/api/v2/conversations/emails/summaries/settings"
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
+
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<EmailSummarySetting>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
+    }
+
+    
+    
+    /**
+     Trigger summary preview event generation.
+     
+     - parameter body: (body)  
+     - parameter completion: completion handler to receive the data and the error objects
+     */
     open class func postConversationsSummariesPreview(body: SummarySettingWithTranscript, completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
         let requestBuilder = postConversationsSummariesPreviewWithRequestBuilder(body: body)
         requestBuilder.execute { (response: Response<Void>?, error) -> Void in
@@ -3026,6 +3538,92 @@ open class AIStudioAPI {
         let requestBuilder: RequestBuilder<UploadUrlResponse>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
 
         return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
+    }
+
+    
+    
+    
+    
+    /**
+     Update an email summary setting.
+     
+     - parameter summarySettingId: (path) Summary setting id 
+     - parameter body: (body)  
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func putConversationsEmailsSummariesSetting(summarySettingId: String, body: EmailSummarySetting, completion: @escaping ((_ data: EmailSummarySetting?,_ error: Error?) -> Void)) {
+        let requestBuilder = putConversationsEmailsSummariesSettingWithRequestBuilder(summarySettingId: summarySettingId, body: body)
+        requestBuilder.execute { (response: Response<EmailSummarySetting>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Update an email summary setting.
+     - PUT /api/v2/conversations/emails/summaries/settings/{summarySettingId}
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "summaryType" : "Concise",
+  "customLabels" : [ {
+    "description" : "description",
+    "label" : "label"
+  }, {
+    "description" : "description",
+    "label" : "label"
+  }, {
+    "description" : "description",
+    "label" : "label"
+  }, {
+    "description" : "description",
+    "label" : "label"
+  }, {
+    "description" : "description",
+    "label" : "label"
+  } ],
+  "selfUri" : "https://openapi-generator.tech",
+  "format" : "TextBlock",
+  "dateModified" : "2000-01-23T04:56:07.000+00:00",
+  "language" : "language",
+  "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+  "participantLabels" : "{}",
+  "interactionType" : "Live",
+  "maskPII" : "{}",
+  "name" : "name",
+  "id" : "id",
+  "predefinedInsights" : [ "ReasonForContact", "ReasonForContact" ]
+}, statusCode=200}]
+     
+     - parameter summarySettingId: (path) Summary setting id 
+     - parameter body: (body)  
+
+     - returns: RequestBuilder<EmailSummarySetting> 
+     */
+    open class func putConversationsEmailsSummariesSettingWithRequestBuilder(summarySettingId: String, body: EmailSummarySetting) -> RequestBuilder<EmailSummarySetting> {        
+        var path = "/api/v2/conversations/emails/summaries/settings/{summarySettingId}"
+        let summarySettingIdPreEscape = "\(summarySettingId)"
+        let summarySettingIdPostEscape = summarySettingIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{summarySettingId}", with: summarySettingIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
+
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<EmailSummarySetting>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "PUT", url: requestUrl!, body: body)
     }
 
     

@@ -26,7 +26,9 @@
 | **scheduledActivityCodeId** | **String** | The id of the user&#39;s scheduled activity code | [optional] |
 | **scheduledActivityCategory** | **String** | The user&#39;s scheduled activity category | [optional] |
 | **actualActivityCategory** | **String** | The user&#39;s actual activity category | [optional] |
+| **workitemCount** | **Int** | The count of workitems assigned to the user | [optional] |
+| **workitems** | [**[AnalyticsAgentStateAgentWorkitemResult]**]([AnalyticsAgentStateAgentWorkitemResult]) | List of workitems assigned to the user | [optional] |
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

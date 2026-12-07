@@ -1377,7 +1377,7 @@ QualityAPI.getQualityFormVersions(formId: formId, pageSize: pageSize, pageNumber
 
 
 
-> [EvaluationFormResponseEntityListing](EvaluationFormResponseEntityListing) getQualityForms(pageSize, pageNumber, sortBy, nextPage, previousPage, expand, name, sortOrder)
+> [EvaluationFormResponseEntityListing](EvaluationFormResponseEntityListing) getQualityForms(pageSize, pageNumber, sortBy, nextPage, previousPage, expand, name, sortOrder, evaluationFormType)
 
 Get the list of evaluation forms. If you set \&quot;expand&#x3D;publishHistory\&quot;, then you will be able to get published versions for each corresponding evaluation form.
 
@@ -1405,9 +1405,10 @@ let previousPage: String = "" // Previous page token
 let expand: QualityAPI.Expand_getQualityForms = QualityAPI.Expand_getQualityForms.enummember // If 'expand=publishHistory', then each unpublished evaluation form includes a listing of its published versions
 let name: String = "" // Name
 let sortOrder: String = "" // Order to sort results, either asc or desc
+let evaluationFormType: QualityAPI.EvaluationFormType_getQualityForms = QualityAPI.EvaluationFormType_getQualityForms.enummember // Return only forms of this type.
 
 // Code example
-QualityAPI.getQualityForms(pageSize: pageSize, pageNumber: pageNumber, sortBy: sortBy, nextPage: nextPage, previousPage: previousPage, expand: expand, name: name, sortOrder: sortOrder) { (response, error) in
+QualityAPI.getQualityForms(pageSize: pageSize, pageNumber: pageNumber, sortBy: sortBy, nextPage: nextPage, previousPage: previousPage, expand: expand, name: name, sortOrder: sortOrder, evaluationFormType: evaluationFormType) { (response, error) in
     if let error = error {
         dump(error)
     } else if let response = response {
@@ -1430,6 +1431,7 @@ QualityAPI.getQualityForms(pageSize: pageSize, pageNumber: pageNumber, sortBy: s
 | **expand** | **String**| If 'expand=publishHistory', then each unpublished evaluation form includes a listing of its published versions | [optional]<br />**Values**: publishhistory ("publishHistory") |
 | **name** | **String**| Name | [optional] |
 | **sortOrder** | **String**| Order to sort results, either asc or desc | [optional] |
+| **evaluationFormType** | **String**| Return only forms of this type. | [optional]<br />**Values**: traditional ("Traditional"), automated ("Automated") |
 
 
 ### Return type
@@ -1547,7 +1549,7 @@ QualityAPI.getQualityFormsEvaluationVersions(formId: formId, pageSize: pageSize,
 
 
 
-> [EvaluationFormResponseEntityListing](EvaluationFormResponseEntityListing) getQualityFormsEvaluations(pageSize, pageNumber, sortBy, nextPage, previousPage, expand, name, sortOrder)
+> [EvaluationFormResponseEntityListing](EvaluationFormResponseEntityListing) getQualityFormsEvaluations(pageSize, pageNumber, sortBy, nextPage, previousPage, expand, name, sortOrder, evaluationFormType)
 
 Get the list of evaluation forms
 
@@ -1577,9 +1579,10 @@ let previousPage: String = "" // Previous page token
 let expand: QualityAPI.Expand_getQualityFormsEvaluations = QualityAPI.Expand_getQualityFormsEvaluations.enummember // If 'expand=publishHistory', then each unpublished evaluation form includes a listing of its published versions
 let name: String = "" // Name
 let sortOrder: String = "" // Order to sort results, either asc or desc
+let evaluationFormType: QualityAPI.EvaluationFormType_getQualityFormsEvaluations = QualityAPI.EvaluationFormType_getQualityFormsEvaluations.enummember // Return only forms of this type.
 
 // Code example
-QualityAPI.getQualityFormsEvaluations(pageSize: pageSize, pageNumber: pageNumber, sortBy: sortBy, nextPage: nextPage, previousPage: previousPage, expand: expand, name: name, sortOrder: sortOrder) { (response, error) in
+QualityAPI.getQualityFormsEvaluations(pageSize: pageSize, pageNumber: pageNumber, sortBy: sortBy, nextPage: nextPage, previousPage: previousPage, expand: expand, name: name, sortOrder: sortOrder, evaluationFormType: evaluationFormType) { (response, error) in
     if let error = error {
         dump(error)
     } else if let response = response {
@@ -1602,6 +1605,7 @@ QualityAPI.getQualityFormsEvaluations(pageSize: pageSize, pageNumber: pageNumber
 | **expand** | **String**| If 'expand=publishHistory', then each unpublished evaluation form includes a listing of its published versions | [optional]<br />**Values**: publishhistory ("publishHistory") |
 | **name** | **String**| Name | [optional] |
 | **sortOrder** | **String**| Order to sort results, either asc or desc | [optional] |
+| **evaluationFormType** | **String**| Return only forms of this type. | [optional]<br />**Values**: traditional ("Traditional"), automated ("Automated") |
 
 
 ### Return type
@@ -2137,7 +2141,7 @@ QualityAPI.getQualityPublishedform(formId: formId) { (response, error) in
 
 
 
-> [EvaluationFormResponseEntityListing](EvaluationFormResponseEntityListing) getQualityPublishedforms(pageSize, pageNumber, name, onlyLatestPerContext)
+> [EvaluationFormResponseEntityListing](EvaluationFormResponseEntityListing) getQualityPublishedforms(pageSize, pageNumber, name, onlyLatestPerContext, evaluationFormType)
 
 Get the published evaluation forms.
 
@@ -2161,9 +2165,10 @@ let pageSize: Int = 0 // Page size
 let pageNumber: Int = 0 // Page number
 let name: String = "" // Name
 let onlyLatestPerContext: Bool = true // onlyLatestPerContext
+let evaluationFormType: QualityAPI.EvaluationFormType_getQualityPublishedforms = QualityAPI.EvaluationFormType_getQualityPublishedforms.enummember // Return only forms of this type.
 
 // Code example
-QualityAPI.getQualityPublishedforms(pageSize: pageSize, pageNumber: pageNumber, name: name, onlyLatestPerContext: onlyLatestPerContext) { (response, error) in
+QualityAPI.getQualityPublishedforms(pageSize: pageSize, pageNumber: pageNumber, name: name, onlyLatestPerContext: onlyLatestPerContext, evaluationFormType: evaluationFormType) { (response, error) in
     if let error = error {
         dump(error)
     } else if let response = response {
@@ -2182,6 +2187,7 @@ QualityAPI.getQualityPublishedforms(pageSize: pageSize, pageNumber: pageNumber, 
 | **pageNumber** | **Int**| Page number | [optional] |
 | **name** | **String**| Name | [optional] |
 | **onlyLatestPerContext** | **Bool**| onlyLatestPerContext | [optional] |
+| **evaluationFormType** | **String**| Return only forms of this type. | [optional]<br />**Values**: traditional ("Traditional"), automated ("Automated") |
 
 
 ### Return type
@@ -2243,7 +2249,7 @@ QualityAPI.getQualityPublishedformsEvaluation(formId: formId) { (response, error
 
 
 
-> [EvaluationFormResponseEntityListing](EvaluationFormResponseEntityListing) getQualityPublishedformsEvaluations(pageSize, pageNumber, name, onlyLatestPerContext)
+> [EvaluationFormResponseEntityListing](EvaluationFormResponseEntityListing) getQualityPublishedformsEvaluations(pageSize, pageNumber, name, onlyLatestPerContext, evaluationFormType)
 
 Get the published evaluation forms.
 
@@ -2267,9 +2273,10 @@ let pageSize: Int = 0 // Page size
 let pageNumber: Int = 0 // Page number
 let name: String = "" // Name
 let onlyLatestPerContext: Bool = true // onlyLatestPerContext
+let evaluationFormType: QualityAPI.EvaluationFormType_getQualityPublishedformsEvaluations = QualityAPI.EvaluationFormType_getQualityPublishedformsEvaluations.enummember // Return only forms of this type.
 
 // Code example
-QualityAPI.getQualityPublishedformsEvaluations(pageSize: pageSize, pageNumber: pageNumber, name: name, onlyLatestPerContext: onlyLatestPerContext) { (response, error) in
+QualityAPI.getQualityPublishedformsEvaluations(pageSize: pageSize, pageNumber: pageNumber, name: name, onlyLatestPerContext: onlyLatestPerContext, evaluationFormType: evaluationFormType) { (response, error) in
     if let error = error {
         dump(error)
     } else if let response = response {
@@ -2288,6 +2295,7 @@ QualityAPI.getQualityPublishedformsEvaluations(pageSize: pageSize, pageNumber: p
 | **pageNumber** | **Int**| Page number | [optional] |
 | **name** | **String**| Name | [optional] |
 | **onlyLatestPerContext** | **Bool**| onlyLatestPerContext | [optional] |
+| **evaluationFormType** | **String**| Return only forms of this type. | [optional]<br />**Values**: traditional ("Traditional"), automated ("Automated") |
 
 
 ### Return type
@@ -2349,7 +2357,7 @@ QualityAPI.getQualityPublishedformsEvaluationsDivisionview(evaluationFormId: eva
 
 
 
-> [EvaluationFormDivisionViewListing](EvaluationFormDivisionViewListing) getQualityPublishedformsEvaluationsDivisionviews(_id, pageSize, pageNumber, name, divisionId)
+> [EvaluationFormDivisionViewListing](EvaluationFormDivisionViewListing) getQualityPublishedformsEvaluationsDivisionviews(_id, pageSize, pageNumber, name, evaluationFormType, divisionId)
 
 Get the published evaluation forms across any division.
 
@@ -2373,10 +2381,11 @@ let _id: [String] = [""] // A comma-delimited list of valid, published evaluatio
 let pageSize: Int = 0 // Page size
 let pageNumber: Int = 0 // Page number
 let name: String = "" // Name
+let evaluationFormType: QualityAPI.EvaluationFormType_getQualityPublishedformsEvaluationsDivisionviews = QualityAPI.EvaluationFormType_getQualityPublishedformsEvaluationsDivisionviews.enummember // Return only forms of this type.
 let divisionId: String = "" // divisionId
 
 // Code example
-QualityAPI.getQualityPublishedformsEvaluationsDivisionviews(_id: _id, pageSize: pageSize, pageNumber: pageNumber, name: name, divisionId: divisionId) { (response, error) in
+QualityAPI.getQualityPublishedformsEvaluationsDivisionviews(_id: _id, pageSize: pageSize, pageNumber: pageNumber, name: name, evaluationFormType: evaluationFormType, divisionId: divisionId) { (response, error) in
     if let error = error {
         dump(error)
     } else if let response = response {
@@ -2395,6 +2404,7 @@ QualityAPI.getQualityPublishedformsEvaluationsDivisionviews(_id: _id, pageSize: 
 | **pageSize** | **Int**| Page size | [optional] |
 | **pageNumber** | **Int**| Page number | [optional] |
 | **name** | **String**| Name | [optional] |
+| **evaluationFormType** | **String**| Return only forms of this type. | [optional]<br />**Values**: traditional ("Traditional"), automated ("Automated") |
 | **divisionId** | **String**| divisionId | [optional] |
 
 
@@ -4154,4 +4164,4 @@ QualityAPI.putQualitySurveysScorable(customerSurveyUrl: customerSurveyUrl, body:
 [**ScorableSurvey**](ScorableSurvey)
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

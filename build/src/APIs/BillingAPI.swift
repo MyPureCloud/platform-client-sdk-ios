@@ -202,4 +202,69 @@ open class BillingAPI {
         return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
     }
 
+    
+    
+    
+    
+    /**
+     Submit metered app usage data.
+     
+     - parameter organizationId: (path) The ID of the customer organization to submit usage for. 
+     - parameter body: (body) App usage submission detail (optional)
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func postBillingVendorusageOrganization(organizationId: String, body: MeteredAppUsageCreate? = nil, completion: @escaping ((_ data: MeteredAppUsageCreate?,_ error: Error?) -> Void)) {
+        let requestBuilder = postBillingVendorusageOrganizationWithRequestBuilder(organizationId: organizationId, body: body)
+        requestBuilder.execute { (response: Response<MeteredAppUsageCreate>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Submit metered app usage data.
+     - POST /api/v2/billing/vendorusage/organizations/{organizationId}
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "appId" : "appId",
+  "selfUri" : "https://openapi-generator.tech",
+  "name" : "name",
+  "usageQuantity" : 0.8008281904610115,
+  "id" : "id",
+  "confirmation" : "confirmation",
+  "dateOccurred" : "2000-01-23T04:56:07.000+00:00"
+}, statusCode=200}]
+     
+     - parameter organizationId: (path) The ID of the customer organization to submit usage for. 
+     - parameter body: (body) App usage submission detail (optional)
+
+     - returns: RequestBuilder<MeteredAppUsageCreate> 
+     */
+    open class func postBillingVendorusageOrganizationWithRequestBuilder(organizationId: String, body: MeteredAppUsageCreate? = nil) -> RequestBuilder<MeteredAppUsageCreate> {        
+        var path = "/api/v2/billing/vendorusage/organizations/{organizationId}"
+        let organizationIdPreEscape = "\(organizationId)"
+        let organizationIdPostEscape = organizationIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{organizationId}", with: organizationIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
+
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<MeteredAppUsageCreate>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
+    }
+
 }

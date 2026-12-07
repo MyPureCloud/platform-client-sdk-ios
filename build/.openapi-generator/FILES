@@ -223,7 +223,10 @@ docs/AgentScheduleBids.md
 docs/AgentScheduleShiftActivity.md
 docs/AgentScheduleUnavailableTime.md
 docs/AgentScoringRule.md
+docs/AgentScoringRuleActions.md
+docs/AgentScoringRuleCreateEvaluationAction.md
 docs/AgentScoringRuleEntityListing.md
+docs/AgentScoringRulePublishEventAction.md
 docs/AgentStateActivityCategoryCount.md
 docs/AgentStateAdherenceStateCount.md
 docs/AgentStateAgentQueryClause.md
@@ -406,6 +409,7 @@ docs/AnomalyDetectionQueueAnalysisResponse.md
 docs/AnomalyDetectionSettingsRequest.md
 docs/AnomalyDetectionSettingsResponse.md
 docs/AnomalyDetectionTimeIntervalData.md
+docs/AnomalyEventSummary.md
 docs/AnomalyFilterRequest.md
 docs/AnomalyQueryClause.md
 docs/AnomalyQueryFilters.md
@@ -518,7 +522,6 @@ docs/AssistantQueueUsersJobsRequest.md
 docs/AssistantQueueUsersJobsResponse.md
 docs/AssistantQueueUsersQueryRequest.md
 docs/AssistantQueueUsersQueryResponse.md
-docs/AssociatedValueField.md
 docs/AsyncConversationQuery.md
 docs/AsyncForecastOperationResult.md
 docs/AsyncIntradayResponse.md
@@ -938,7 +941,13 @@ docs/CampaignDiagnosticCampaignAction.md
 docs/CampaignDiagnosticCampaignHealthState.md
 docs/CampaignDiagnosticCampaignState.md
 docs/CampaignDiagnosticConfigChange.md
+docs/CampaignDiagnosticCurrentState.md
+docs/CampaignDiagnosticCurrentStateBulkRetrieveBody.md
+docs/CampaignDiagnosticCurrentStateEntityListing.md
 docs/CampaignDiagnosticSummary.md
+docs/CampaignDiagnosticUserParam.md
+docs/CampaignDiagnosticValidationReport.md
+docs/CampaignDiagnosticValidationReportItem.md
 docs/CampaignDiagnosticWindow.md
 docs/CampaignDiagnostics.md
 docs/CampaignDivisionView.md
@@ -1345,6 +1354,8 @@ docs/ContactListingResponse.md
 docs/ContactListsBulkEditRequest.md
 docs/ContactListsBulkEditResponse.md
 docs/ContactPhoneNumberColumn.md
+docs/ContactSearchCountRequest.md
+docs/ContactSearchCountResponse.md
 docs/ContactSearchOperation.md
 docs/ContactSearchRequest.md
 docs/ContactSimpleSearch.md
@@ -1574,6 +1585,7 @@ docs/ConversationContentRichLink.md
 docs/ConversationContentRichLinkHeader.md
 docs/ConversationContentRoadsideAssistance.md
 docs/ConversationContentStory.md
+docs/ConversationContentSurvey.md
 docs/ConversationContentText.md
 docs/ConversationContentThumbnail.md
 docs/ConversationContentWheelPicker.md
@@ -1968,6 +1980,7 @@ docs/CreatePlanningGroupRequest.md
 docs/CreatePredictorRequest.md
 docs/CreateQueueRequest.md
 docs/CreateRecognition.md
+docs/CreateReprocessJobRequest.md
 docs/CreateResponseAssetRequest.md
 docs/CreateResponseAssetResponse.md
 docs/CreateRoomRequest.md
@@ -2504,6 +2517,14 @@ docs/EdgeVersionInformation.md
 docs/EdgeVersionReport.md
 docs/Education.md
 docs/EffectiveConfiguration.md
+docs/EffortScoreBands.md
+docs/EffortScoreChange.md
+docs/EffortScoreContributors.md
+docs/EffortScoreFlow.md
+docs/EffortScoreResponse.md
+docs/EffortScoreTopFlows.md
+docs/EffortScoreTopFlowsMeta.md
+docs/EffortScoreTrends.md
 docs/Email.md
 docs/EmailAddress.md
 docs/EmailAttachment.md
@@ -2550,7 +2571,12 @@ docs/EmailSettingEntityListing.md
 docs/EmailSettingReference.md
 docs/EmailSettings.md
 docs/EmailSetup.md
+docs/EmailSummaryCustomLabel.md
 docs/EmailSummaryGenerationConfig.md
+docs/EmailSummarySetting.md
+docs/EmailSummarySettingEntityListing.md
+docs/EmailSummarySettingParticipantLabels.md
+docs/EmailSummarySettingWithTranscript.md
 docs/EmailSummarySettingsEntity.md
 docs/EmailThreadingSettings.md
 docs/EmailUserEstablishedEvent.md
@@ -3947,6 +3973,7 @@ docs/MetadataProperty.md
 docs/MetadataResultEntity.md
 docs/MetadataResults.md
 docs/MetadataSchema.md
+docs/MeteredAppUsageCreate.md
 docs/MeteredAssignmentByAgent.md
 docs/MeteredEvaluationAssignment.md
 docs/Metric.md
@@ -4070,6 +4097,7 @@ docs/ObservationValue.md
 docs/OccurrenceDetails.md
 docs/Okta.md
 docs/OnDemandConversationSummaryRequest.md
+docs/OnDemandEmailSummaryAcceptedResponse.md
 docs/OnDemandSummaryAcceptedResponse.md
 docs/OnDemandSummaryConfig.md
 docs/OneLogin.md
@@ -4263,21 +4291,15 @@ docs/OutboundVoiceCampaignPostContactOutboundVoiceCampaignPostContactEvent.md
 docs/OutboundVoiceCampaignPostContactVoiceAttributes.md
 docs/OutboundVoiceCampaignPreContactOutboundVoiceCampaignPreContactEvent.md
 docs/OutboundVoiceCampaignPreContactVoiceAttributes.md
-docs/Outcome.md
 docs/OutcomeAchievedEvent.md
 docs/OutcomeAchievedEventOutcome.md
 docs/OutcomeAchievement.md
 docs/OutcomeConfig.md
-docs/OutcomeListing.md
-docs/OutcomePercentileCondition.md
 docs/OutcomePredictor.md
 docs/OutcomePredictorListing.md
 docs/OutcomePredictorRequest.md
-docs/OutcomeProbabilityCondition.md
-docs/OutcomeQuantileCondition.md
 docs/OutcomeRef.md
 docs/OutcomeRefRequest.md
-docs/OutcomeRequest.md
 docs/OutcomeScore.md
 docs/OutcomeScoresResult.md
 docs/OutlierInfo.md
@@ -4292,6 +4314,7 @@ docs/PagedNamespaceListing.md
 docs/PagedSkillCombinationListing.md
 docs/PagelessDomainEntityListingEvaluationVersion.md
 docs/PagingSpec.md
+docs/ParkedSettings.md
 docs/ParkingStateRequest.md
 docs/ParsedCertificate.md
 docs/Participant.md
@@ -4303,7 +4326,6 @@ docs/PatchAction.md
 docs/PatchActionMap.md
 docs/PatchActionMapScheduleGroups.md
 docs/PatchActionTemplate.md
-docs/PatchAssociatedValueField.md
 docs/PatchBuReschedulingOptionsManagementUnitRequest.md
 docs/PatchBuReschedulingOptionsRequest.md
 docs/PatchBuScheduleRunRequest.md
@@ -4327,7 +4349,6 @@ docs/PatchIntegrationActionFields.md
 docs/PatchJourney.md
 docs/PatchJourneyPattern.md
 docs/PatchOpportunityRequest.md
-docs/PatchOutcome.md
 docs/PatchPredictorRequest.md
 docs/PatchSegment.md
 docs/PatchShiftTradeRequest.md
@@ -5000,6 +5021,7 @@ docs/ReportingExportMetadataJobListing.md
 docs/ReportingExportMetadataJobResponse.md
 docs/ReportingInterval.md
 docs/ReportingTurn.md
+docs/ReportingTurnA2AMetadata.md
 docs/ReportingTurnAction.md
 docs/ReportingTurnActionAgentDetails.md
 docs/ReportingTurnBotFlowInvocationEvent.md
@@ -5015,8 +5037,12 @@ docs/ReportingTurnKnowledgeFeedbackEvent.md
 docs/ReportingTurnKnowledgeMetadata.md
 docs/ReportingTurnKnowledgeSearch.md
 docs/ReportingTurnKnowledgeSearchEvent.md
+docs/ReportingTurnRepetitionCheckEvent.md
 docs/ReportingTurnToolCall.md
 docs/ReportingTurnsResponse.md
+docs/ReprocessInteractionsByJobIdResponse.md
+docs/ReprocessJobEntityListingResponse.md
+docs/ReprocessJobResponse.md
 docs/RequestConfig.md
 docs/RequestContext.md
 docs/RequestContextPattern.md
@@ -5305,6 +5331,9 @@ docs/SentimentFeedback.md
 docs/SentimentFeedbackEntityListing.md
 docs/SentimentInsightEntry.md
 docs/SentimentInsights.md
+docs/SentimentItem.md
+docs/SentimentItemDuration.md
+docs/SentimentItemOffset.md
 docs/SequenceSchedule.md
 docs/ServerDate.md
 docs/ServiceGoalTemplate.md
@@ -5579,6 +5608,8 @@ docs/SummarySettingEntityListing.md
 docs/SummarySettingPII.md
 docs/SummarySettingParticipantLabels.md
 docs/SummarySettingWithTranscript.md
+docs/SummarySettingsList.md
+docs/SummarySettingsListItem.md
 docs/SummaryTransferConfig.md
 docs/SupportCenterCategory.md
 docs/SupportCenterCompactCategoryModuleTemplate.md
@@ -6847,6 +6878,7 @@ docs/WorkitemOnCreateRuleCreate.md
 docs/WorkitemOnCreateRuleListing.md
 docs/WorkitemOnCreateRuleUpdate.md
 docs/WorkitemPagedEntityListing.md
+docs/WorkitemParkDetail.md
 docs/WorkitemPostQueryEntityListing.md
 docs/WorkitemQueryJobCreate.md
 docs/WorkitemQueryJobError.md
@@ -6891,6 +6923,7 @@ docs/WorkitemsAttributeChangeInteger.md
 docs/WorkitemsAttributeChangeList.md
 docs/WorkitemsAttributeChangeListWorkitemScoredAgentDelta.md
 docs/WorkitemsAttributeChangeMap.md
+docs/WorkitemsAttributeChangeParkedSettings.md
 docs/WorkitemsAttributeChangeString.md
 docs/WorkitemsAttributeChangeWorkitemRuleSettings.md
 docs/WorkitemsAttributeChangeWorkitemStatusCategory.md
@@ -7051,6 +7084,7 @@ docs/deleteConversationsCallParticipantCommunicationPostflowaction-example.txt
 docs/deleteConversationsCallParticipantConsult-example.txt
 docs/deleteConversationsEmailDraft-example.txt
 docs/deleteConversationsEmailMessagesDraftAttachment-example.txt
+docs/deleteConversationsEmailsSummariesSetting-example.txt
 docs/deleteConversationsMessagesCachedmediaCachedMediaItemId-example.txt
 docs/deleteConversationsMessagingIntegrationsAppleIntegrationId-example.txt
 docs/deleteConversationsMessagingIntegrationsFacebookIntegrationId-example.txt
@@ -7114,7 +7148,6 @@ docs/deleteJourneyActionmap-example.txt
 docs/deleteJourneyActiontemplate-example.txt
 docs/deleteJourneyExternaleventsConfiguration-example.txt
 docs/deleteJourneyExternaleventsSchema-example.txt
-docs/deleteJourneyOutcome-example.txt
 docs/deleteJourneyOutcomesPredictor-example.txt
 docs/deleteJourneySegment-example.txt
 docs/deleteJourneyView-example.txt
@@ -7249,6 +7282,7 @@ docs/deleteSocialmediaTopicDataingestionrulesTwitterTwitterIngestionRuleId-examp
 docs/deleteSpeechandtextanalyticsCategory-example.txt
 docs/deleteSpeechandtextanalyticsDictionaryfeedbackDictionaryFeedbackId-example.txt
 docs/deleteSpeechandtextanalyticsProgram-example.txt
+docs/deleteSpeechandtextanalyticsReprocessingJob-example.txt
 docs/deleteSpeechandtextanalyticsSentimentfeedback-example.txt
 docs/deleteSpeechandtextanalyticsSentimentfeedbackSentimentFeedbackId-example.txt
 docs/deleteSpeechandtextanalyticsTopic-example.txt
@@ -7621,7 +7655,9 @@ docs/getConversationSecureattributes-example.txt
 docs/getConversationSuggestion-example.txt
 docs/getConversationSuggestions-example.txt
 docs/getConversationSummaries-example.txt
+docs/getConversationSummary-example.txt
 docs/getConversations-example.txt
+docs/getConversationsAllSummariesSettings-example.txt
 docs/getConversationsCall-example.txt
 docs/getConversationsCallParticipantCommunicationWrapup-example.txt
 docs/getConversationsCallParticipantWrapup-example.txt
@@ -7655,6 +7691,8 @@ docs/getConversationsEmailParticipantWrapup-example.txt
 docs/getConversationsEmailParticipantWrapupcodes-example.txt
 docs/getConversationsEmailSettings-example.txt
 docs/getConversationsEmails-example.txt
+docs/getConversationsEmailsSummariesSetting-example.txt
+docs/getConversationsEmailsSummariesSettings-example.txt
 docs/getConversationsInternalmessage-example.txt
 docs/getConversationsInternalmessages-example.txt
 docs/getConversationsKeyconfiguration-example.txt
@@ -8034,8 +8072,6 @@ docs/getJourneyExternaleventsSchemas-example.txt
 docs/getJourneyExternaleventsSchemasCoretype-example.txt
 docs/getJourneyExternaleventsSchemasCoretypes-example.txt
 docs/getJourneyExternaleventsSchemasLimits-example.txt
-docs/getJourneyOutcome-example.txt
-docs/getJourneyOutcomes-example.txt
 docs/getJourneyOutcomesPredictor-example.txt
 docs/getJourneyOutcomesPredictors-example.txt
 docs/getJourneySegment-example.txt
@@ -8054,6 +8090,7 @@ docs/getJourneyViewVersionJobResultsChart-example.txt
 docs/getJourneyViewVersionJobsLatest-example.txt
 docs/getJourneyViews-example.txt
 docs/getJourneyViewsDataDetails-example.txt
+docs/getJourneyViewsEffortScores-example.txt
 docs/getJourneyViewsEventdefinition-example.txt
 docs/getJourneyViewsEventdefinitions-example.txt
 docs/getJourneyViewsEventdefinitionsExternal-example.txt
@@ -8249,6 +8286,7 @@ docs/getOutboundContactlistsDivisionview-example.txt
 docs/getOutboundContactlistsDivisionviews-example.txt
 docs/getOutboundContactlisttemplate-example.txt
 docs/getOutboundContactlisttemplates-example.txt
+docs/getOutboundDiagnosticsCampaignCurrentstate-example.txt
 docs/getOutboundDiagnosticsCampaignSummary-example.txt
 docs/getOutboundDigitalruleset-example.txt
 docs/getOutboundDigitalrulesets-example.txt
@@ -8531,6 +8569,9 @@ docs/getSpeechandtextanalyticsProgramsSettingsProcessing-example.txt
 docs/getSpeechandtextanalyticsProgramsTopiclinksJob-example.txt
 docs/getSpeechandtextanalyticsProgramsTranscriptionenginesDialects-example.txt
 docs/getSpeechandtextanalyticsProgramsUnpublished-example.txt
+docs/getSpeechandtextanalyticsReprocessingJob-example.txt
+docs/getSpeechandtextanalyticsReprocessingJobInteractions-example.txt
+docs/getSpeechandtextanalyticsReprocessingJobs-example.txt
 docs/getSpeechandtextanalyticsSentimentDialects-example.txt
 docs/getSpeechandtextanalyticsSentimentfeedback-example.txt
 docs/getSpeechandtextanalyticsSettings-example.txt
@@ -9058,7 +9099,6 @@ docs/patchIntentsCustomerintent-example.txt
 docs/patchJourneyActionmap-example.txt
 docs/patchJourneyActiontemplate-example.txt
 docs/patchJourneyExternaleventsConfiguration-example.txt
-docs/patchJourneyOutcome-example.txt
 docs/patchJourneySegment-example.txt
 docs/patchJourneyViewVersionJob-example.txt
 docs/patchKnowledgeConnection-example.txt
@@ -9359,6 +9399,7 @@ docs/postAuthorizationSubjectDivisionRole-example.txt
 docs/postAuthorizationSubjectDivisionRole-example.txt
 docs/postAuthorizationSubjectDivisionsQuery-example.txt
 docs/postAuthorizationSubjectDivisionsQuery-example.txt
+docs/postBillingVendorusageOrganization-example.txt
 docs/postBusinessrulesDecisiontableExecute-example.txt
 docs/postBusinessrulesDecisiontableExports-example.txt
 docs/postBusinessrulesDecisiontableImports-example.txt
@@ -9471,8 +9512,11 @@ docs/postConversationsEmailMessagesDraftAttachmentsUploads-example.txt
 docs/postConversationsEmailParticipantCommunicationWrapup-example.txt
 docs/postConversationsEmailParticipantReplace-example.txt
 docs/postConversationsEmailReconnect-example.txt
+docs/postConversationsEmailSummaries-example.txt
 docs/postConversationsEmails-example.txt
 docs/postConversationsEmailsAgentless-example.txt
+docs/postConversationsEmailsSummariesPreview-example.txt
+docs/postConversationsEmailsSummariesSettings-example.txt
 docs/postConversationsFaxes-example.txt
 docs/postConversationsKeyconfigurations-example.txt
 docs/postConversationsKeyconfigurationsValidate-example.txt
@@ -9657,7 +9701,6 @@ docs/postJourneyExternaleventsConfigurationEvents-example.txt
 docs/postJourneyExternaleventsConfigurations-example.txt
 docs/postJourneyExternaleventsSchemas-example.txt
 docs/postJourneyFlowsPathsQuery-example.txt
-docs/postJourneyOutcomes-example.txt
 docs/postJourneyOutcomesPredictors-example.txt
 docs/postJourneySegments-example.txt
 docs/postJourneyViewSchedules-example.txt
@@ -9782,6 +9825,7 @@ docs/postOutboundContactlistContactsBulk-example.txt
 docs/postOutboundContactlistContactsBulkRemove-example.txt
 docs/postOutboundContactlistContactsBulkUpdate-example.txt
 docs/postOutboundContactlistContactsSearch-example.txt
+docs/postOutboundContactlistContactsSearchCounts-example.txt
 docs/postOutboundContactlistExport-example.txt
 docs/postOutboundContactlistfilters-example.txt
 docs/postOutboundContactlistfiltersBulkRetrieve-example.txt
@@ -9793,6 +9837,7 @@ docs/postOutboundContactlisttemplates-example.txt
 docs/postOutboundContactlisttemplatesBulkAdd-example.txt
 docs/postOutboundContactlisttemplatesBulkRetrieve-example.txt
 docs/postOutboundConversationDnc-example.txt
+docs/postOutboundDiagnosticsCampaignsCurrentstateBulk-example.txt
 docs/postOutboundDigitalrulesets-example.txt
 docs/postOutboundDnclistEmailaddresses-example.txt
 docs/postOutboundDnclistExport-example.txt
@@ -9909,6 +9954,7 @@ docs/postSpeechandtextanalyticsDictionaryfeedback-example.txt
 docs/postSpeechandtextanalyticsPrograms-example.txt
 docs/postSpeechandtextanalyticsProgramsGeneralJobs-example.txt
 docs/postSpeechandtextanalyticsProgramsPublishjobs-example.txt
+docs/postSpeechandtextanalyticsReprocessingJobs-example.txt
 docs/postSpeechandtextanalyticsSentimentfeedback-example.txt
 docs/postSpeechandtextanalyticsTopics-example.txt
 docs/postSpeechandtextanalyticsTopicsGeneratedphrasesJobs-example.txt
@@ -10216,6 +10262,7 @@ docs/putConversationsCobrowsesessionRecordingstate-example.txt
 docs/putConversationsCustomattributesSchema-example.txt
 docs/putConversationsEmailMessagesDraft-example.txt
 docs/putConversationsEmailRecordingstate-example.txt
+docs/putConversationsEmailsSummariesSetting-example.txt
 docs/putConversationsKeyconfiguration-example.txt
 docs/putConversationsMessageRecordingstate-example.txt
 docs/putConversationsMessagingIdentityresolutionIntegrationsAppleIntegrationId-example.txt
@@ -10756,7 +10803,10 @@ src/Models/AgentScheduleBids.swift
 src/Models/AgentScheduleShiftActivity.swift
 src/Models/AgentScheduleUnavailableTime.swift
 src/Models/AgentScoringRule.swift
+src/Models/AgentScoringRuleActions.swift
+src/Models/AgentScoringRuleCreateEvaluationAction.swift
 src/Models/AgentScoringRuleEntityListing.swift
+src/Models/AgentScoringRulePublishEventAction.swift
 src/Models/AgentStateActivityCategoryCount.swift
 src/Models/AgentStateAdherenceStateCount.swift
 src/Models/AgentStateAgentQueryClause.swift
@@ -10931,6 +10981,7 @@ src/Models/AnomalyDetectionQueueAnalysisResponse.swift
 src/Models/AnomalyDetectionSettingsRequest.swift
 src/Models/AnomalyDetectionSettingsResponse.swift
 src/Models/AnomalyDetectionTimeIntervalData.swift
+src/Models/AnomalyEventSummary.swift
 src/Models/AnomalyFilterRequest.swift
 src/Models/AnomalyQueryClause.swift
 src/Models/AnomalyQueryFilters.swift
@@ -11039,7 +11090,6 @@ src/Models/AssistantQueueUsersJobsRequest.swift
 src/Models/AssistantQueueUsersJobsResponse.swift
 src/Models/AssistantQueueUsersQueryRequest.swift
 src/Models/AssistantQueueUsersQueryResponse.swift
-src/Models/AssociatedValueField.swift
 src/Models/AsyncConversationQuery.swift
 src/Models/AsyncForecastOperationResult.swift
 src/Models/AsyncIntradayResponse.swift
@@ -11449,7 +11499,13 @@ src/Models/CampaignDiagnosticCampaignAction.swift
 src/Models/CampaignDiagnosticCampaignHealthState.swift
 src/Models/CampaignDiagnosticCampaignState.swift
 src/Models/CampaignDiagnosticConfigChange.swift
+src/Models/CampaignDiagnosticCurrentState.swift
+src/Models/CampaignDiagnosticCurrentStateBulkRetrieveBody.swift
+src/Models/CampaignDiagnosticCurrentStateEntityListing.swift
 src/Models/CampaignDiagnosticSummary.swift
+src/Models/CampaignDiagnosticUserParam.swift
+src/Models/CampaignDiagnosticValidationReport.swift
+src/Models/CampaignDiagnosticValidationReportItem.swift
 src/Models/CampaignDiagnosticWindow.swift
 src/Models/CampaignDiagnostics.swift
 src/Models/CampaignDivisionView.swift
@@ -11848,6 +11904,8 @@ src/Models/ContactListingResponse.swift
 src/Models/ContactListsBulkEditRequest.swift
 src/Models/ContactListsBulkEditResponse.swift
 src/Models/ContactPhoneNumberColumn.swift
+src/Models/ContactSearchCountRequest.swift
+src/Models/ContactSearchCountResponse.swift
 src/Models/ContactSearchOperation.swift
 src/Models/ContactSearchRequest.swift
 src/Models/ContactSimpleSearch.swift
@@ -12075,6 +12133,7 @@ src/Models/ConversationContentRichLink.swift
 src/Models/ConversationContentRichLinkHeader.swift
 src/Models/ConversationContentRoadsideAssistance.swift
 src/Models/ConversationContentStory.swift
+src/Models/ConversationContentSurvey.swift
 src/Models/ConversationContentText.swift
 src/Models/ConversationContentThumbnail.swift
 src/Models/ConversationContentWheelPicker.swift
@@ -12467,6 +12526,7 @@ src/Models/CreatePlanningGroupRequest.swift
 src/Models/CreatePredictorRequest.swift
 src/Models/CreateQueueRequest.swift
 src/Models/CreateRecognition.swift
+src/Models/CreateReprocessJobRequest.swift
 src/Models/CreateResponseAssetRequest.swift
 src/Models/CreateResponseAssetResponse.swift
 src/Models/CreateRoomRequest.swift
@@ -12995,6 +13055,14 @@ src/Models/EdgeVersionInformation.swift
 src/Models/EdgeVersionReport.swift
 src/Models/Education.swift
 src/Models/EffectiveConfiguration.swift
+src/Models/EffortScoreBands.swift
+src/Models/EffortScoreChange.swift
+src/Models/EffortScoreContributors.swift
+src/Models/EffortScoreFlow.swift
+src/Models/EffortScoreResponse.swift
+src/Models/EffortScoreTopFlows.swift
+src/Models/EffortScoreTopFlowsMeta.swift
+src/Models/EffortScoreTrends.swift
 src/Models/Email.swift
 src/Models/EmailAddress.swift
 src/Models/EmailAttachment.swift
@@ -13041,7 +13109,12 @@ src/Models/EmailSettingEntityListing.swift
 src/Models/EmailSettingReference.swift
 src/Models/EmailSettings.swift
 src/Models/EmailSetup.swift
+src/Models/EmailSummaryCustomLabel.swift
 src/Models/EmailSummaryGenerationConfig.swift
+src/Models/EmailSummarySetting.swift
+src/Models/EmailSummarySettingEntityListing.swift
+src/Models/EmailSummarySettingParticipantLabels.swift
+src/Models/EmailSummarySettingWithTranscript.swift
 src/Models/EmailSummarySettingsEntity.swift
 src/Models/EmailThreadingSettings.swift
 src/Models/EmailUserEstablishedEvent.swift
@@ -14390,6 +14463,7 @@ src/Models/MetadataProperty.swift
 src/Models/MetadataResultEntity.swift
 src/Models/MetadataResults.swift
 src/Models/MetadataSchema.swift
+src/Models/MeteredAppUsageCreate.swift
 src/Models/MeteredAssignmentByAgent.swift
 src/Models/MeteredEvaluationAssignment.swift
 src/Models/Metric.swift
@@ -14510,6 +14584,7 @@ src/Models/ObservationValue.swift
 src/Models/OccurrenceDetails.swift
 src/Models/Okta.swift
 src/Models/OnDemandConversationSummaryRequest.swift
+src/Models/OnDemandEmailSummaryAcceptedResponse.swift
 src/Models/OnDemandSummaryAcceptedResponse.swift
 src/Models/OnDemandSummaryConfig.swift
 src/Models/OneLogin.swift
@@ -14695,21 +14770,15 @@ src/Models/OutboundVoiceCampaignPostContactOutboundVoiceCampaignPostContactEvent
 src/Models/OutboundVoiceCampaignPostContactVoiceAttributes.swift
 src/Models/OutboundVoiceCampaignPreContactOutboundVoiceCampaignPreContactEvent.swift
 src/Models/OutboundVoiceCampaignPreContactVoiceAttributes.swift
-src/Models/Outcome.swift
 src/Models/OutcomeAchievedEvent.swift
 src/Models/OutcomeAchievedEventOutcome.swift
 src/Models/OutcomeAchievement.swift
 src/Models/OutcomeConfig.swift
-src/Models/OutcomeListing.swift
-src/Models/OutcomePercentileCondition.swift
 src/Models/OutcomePredictor.swift
 src/Models/OutcomePredictorListing.swift
 src/Models/OutcomePredictorRequest.swift
-src/Models/OutcomeProbabilityCondition.swift
-src/Models/OutcomeQuantileCondition.swift
 src/Models/OutcomeRef.swift
 src/Models/OutcomeRefRequest.swift
-src/Models/OutcomeRequest.swift
 src/Models/OutcomeScore.swift
 src/Models/OutcomeScoresResult.swift
 src/Models/OutlierInfo.swift
@@ -14724,6 +14793,7 @@ src/Models/PagedNamespaceListing.swift
 src/Models/PagedSkillCombinationListing.swift
 src/Models/PagelessDomainEntityListingEvaluationVersion.swift
 src/Models/PagingSpec.swift
+src/Models/ParkedSettings.swift
 src/Models/ParkingStateRequest.swift
 src/Models/ParsedCertificate.swift
 src/Models/Participant.swift
@@ -14735,7 +14805,6 @@ src/Models/PatchAction.swift
 src/Models/PatchActionMap.swift
 src/Models/PatchActionMapScheduleGroups.swift
 src/Models/PatchActionTemplate.swift
-src/Models/PatchAssociatedValueField.swift
 src/Models/PatchBuReschedulingOptionsManagementUnitRequest.swift
 src/Models/PatchBuReschedulingOptionsRequest.swift
 src/Models/PatchBuScheduleRunRequest.swift
@@ -14759,7 +14828,6 @@ src/Models/PatchIntegrationActionFields.swift
 src/Models/PatchJourney.swift
 src/Models/PatchJourneyPattern.swift
 src/Models/PatchOpportunityRequest.swift
-src/Models/PatchOutcome.swift
 src/Models/PatchPredictorRequest.swift
 src/Models/PatchSegment.swift
 src/Models/PatchShiftTradeRequest.swift
@@ -15423,6 +15491,7 @@ src/Models/ReportingExportMetadataJobListing.swift
 src/Models/ReportingExportMetadataJobResponse.swift
 src/Models/ReportingInterval.swift
 src/Models/ReportingTurn.swift
+src/Models/ReportingTurnA2AMetadata.swift
 src/Models/ReportingTurnAction.swift
 src/Models/ReportingTurnActionAgentDetails.swift
 src/Models/ReportingTurnBotFlowInvocationEvent.swift
@@ -15438,8 +15507,12 @@ src/Models/ReportingTurnKnowledgeFeedbackEvent.swift
 src/Models/ReportingTurnKnowledgeMetadata.swift
 src/Models/ReportingTurnKnowledgeSearch.swift
 src/Models/ReportingTurnKnowledgeSearchEvent.swift
+src/Models/ReportingTurnRepetitionCheckEvent.swift
 src/Models/ReportingTurnToolCall.swift
 src/Models/ReportingTurnsResponse.swift
+src/Models/ReprocessInteractionsByJobIdResponse.swift
+src/Models/ReprocessJobEntityListingResponse.swift
+src/Models/ReprocessJobResponse.swift
 src/Models/RequestConfig.swift
 src/Models/RequestContext.swift
 src/Models/RequestContextPattern.swift
@@ -15715,6 +15788,9 @@ src/Models/SentimentFeedback.swift
 src/Models/SentimentFeedbackEntityListing.swift
 src/Models/SentimentInsightEntry.swift
 src/Models/SentimentInsights.swift
+src/Models/SentimentItem.swift
+src/Models/SentimentItemDuration.swift
+src/Models/SentimentItemOffset.swift
 src/Models/SequenceSchedule.swift
 src/Models/ServerDate.swift
 src/Models/ServiceGoalTemplate.swift
@@ -15979,6 +16055,8 @@ src/Models/SummarySettingEntityListing.swift
 src/Models/SummarySettingPII.swift
 src/Models/SummarySettingParticipantLabels.swift
 src/Models/SummarySettingWithTranscript.swift
+src/Models/SummarySettingsList.swift
+src/Models/SummarySettingsListItem.swift
 src/Models/SummaryTransferConfig.swift
 src/Models/SupportCenterCategory.swift
 src/Models/SupportCenterCompactCategoryModuleTemplate.swift
@@ -17212,6 +17290,7 @@ src/Models/WorkitemOnCreateRuleCreate.swift
 src/Models/WorkitemOnCreateRuleListing.swift
 src/Models/WorkitemOnCreateRuleUpdate.swift
 src/Models/WorkitemPagedEntityListing.swift
+src/Models/WorkitemParkDetail.swift
 src/Models/WorkitemPostQueryEntityListing.swift
 src/Models/WorkitemQueryJobCreate.swift
 src/Models/WorkitemQueryJobError.swift
@@ -17256,6 +17335,7 @@ src/Models/WorkitemsAttributeChangeInteger.swift
 src/Models/WorkitemsAttributeChangeList.swift
 src/Models/WorkitemsAttributeChangeListWorkitemScoredAgentDelta.swift
 src/Models/WorkitemsAttributeChangeMap.swift
+src/Models/WorkitemsAttributeChangeParkedSettings.swift
 src/Models/WorkitemsAttributeChangeString.swift
 src/Models/WorkitemsAttributeChangeWorkitemRuleSettings.swift
 src/Models/WorkitemsAttributeChangeWorkitemStatusCategory.swift

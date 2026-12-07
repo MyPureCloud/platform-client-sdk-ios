@@ -1641,6 +1641,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -2249,7 +2250,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       }, {
         "answerId" : "answerId",
         "failedKillQuestion" : true,
@@ -2260,7 +2262,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       } ],
       "questionGroupId" : "questionGroupId",
       "totalScore" : 9.36931,
@@ -2288,7 +2291,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       }, {
         "answerId" : "answerId",
         "failedKillQuestion" : true,
@@ -2299,7 +2303,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       } ],
       "questionGroupId" : "questionGroupId",
       "totalScore" : 9.36931,
@@ -2666,6 +2671,7 @@ open class QualityAPI {
   "neverRelease" : true,
   "createdDate" : "2000-01-23T04:56:07.000+00:00",
   "agentHasRead" : true,
+  "systemSubmitted" : true,
   "conversationDate" : "2000-01-23T04:56:07.000+00:00",
   "aiScoring" : "{}",
   "name" : "name",
@@ -8894,6 +8900,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -10707,6 +10714,7 @@ open class QualityAPI {
       "selfUri" : "https://openapi-generator.tech",
       "contextId" : "contextId",
       "published" : true,
+      "evaluationFormType" : "Traditional",
       "division" : "{}",
       "publishedVersions" : "{}",
       "aiScoring" : "{}",
@@ -12429,6 +12437,7 @@ open class QualityAPI {
       "selfUri" : "https://openapi-generator.tech",
       "contextId" : "contextId",
       "published" : true,
+      "evaluationFormType" : "Traditional",
       "division" : "{}",
       "publishedVersions" : "{}",
       "aiScoring" : "{}",
@@ -13058,7 +13067,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       }, {
         "answerId" : "answerId",
         "failedKillQuestion" : true,
@@ -13069,7 +13079,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       } ],
       "questionGroupId" : "questionGroupId",
       "totalScore" : 9.36931,
@@ -13097,7 +13108,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       }, {
         "answerId" : "answerId",
         "failedKillQuestion" : true,
@@ -13108,7 +13120,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       } ],
       "questionGroupId" : "questionGroupId",
       "totalScore" : 9.36931,
@@ -13475,6 +13488,7 @@ open class QualityAPI {
   "neverRelease" : true,
   "createdDate" : "2000-01-23T04:56:07.000+00:00",
   "agentHasRead" : true,
+  "systemSubmitted" : true,
   "conversationDate" : "2000-01-23T04:56:07.000+00:00",
   "aiScoring" : "{}",
   "name" : "name",
@@ -14683,7 +14697,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         }, {
           "answerId" : "answerId",
           "failedKillQuestion" : true,
@@ -14694,7 +14709,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         } ],
         "questionGroupId" : "questionGroupId",
         "totalScore" : 9.36931,
@@ -14722,7 +14738,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         }, {
           "answerId" : "answerId",
           "failedKillQuestion" : true,
@@ -14733,7 +14750,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         } ],
         "questionGroupId" : "questionGroupId",
         "totalScore" : 9.36931,
@@ -16289,6 +16307,7 @@ open class QualityAPI {
         "selfUri" : "https://openapi-generator.tech",
         "contextId" : "contextId",
         "published" : true,
+        "evaluationFormType" : "Traditional",
         "division" : "{}",
         "publishedVersions" : "{}",
         "aiScoring" : "{}",
@@ -16820,6 +16839,7 @@ open class QualityAPI {
     "neverRelease" : true,
     "createdDate" : "2000-01-23T04:56:07.000+00:00",
     "agentHasRead" : true,
+    "systemSubmitted" : true,
     "conversationDate" : "2000-01-23T04:56:07.000+00:00",
     "aiScoring" : "{}",
     "name" : "name",
@@ -17563,7 +17583,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         }, {
           "answerId" : "answerId",
           "failedKillQuestion" : true,
@@ -17574,7 +17595,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         } ],
         "questionGroupId" : "questionGroupId",
         "totalScore" : 9.36931,
@@ -17602,7 +17624,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         }, {
           "answerId" : "answerId",
           "failedKillQuestion" : true,
@@ -17613,7 +17636,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         } ],
         "questionGroupId" : "questionGroupId",
         "totalScore" : 9.36931,
@@ -19169,6 +19193,7 @@ open class QualityAPI {
         "selfUri" : "https://openapi-generator.tech",
         "contextId" : "contextId",
         "published" : true,
+        "evaluationFormType" : "Traditional",
         "division" : "{}",
         "publishedVersions" : "{}",
         "aiScoring" : "{}",
@@ -19700,6 +19725,7 @@ open class QualityAPI {
     "neverRelease" : true,
     "createdDate" : "2000-01-23T04:56:07.000+00:00",
     "agentHasRead" : true,
+    "systemSubmitted" : true,
     "conversationDate" : "2000-01-23T04:56:07.000+00:00",
     "aiScoring" : "{}",
     "name" : "name",
@@ -20955,6 +20981,7 @@ open class QualityAPI {
   "selfUri" : "https://openapi-generator.tech",
   "contextId" : "contextId",
   "published" : true,
+  "evaluationFormType" : "Traditional",
   "division" : "{}",
   "publishedVersions" : "{}",
   "aiScoring" : "{}",
@@ -21244,6 +21271,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -21467,6 +21495,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -21738,6 +21767,13 @@ open class QualityAPI {
     
     
     
+    
+    public enum EvaluationFormType_getQualityForms: String { 
+        case traditional = "Traditional"
+        case automated = "Automated"
+    }
+    
+    
     /**
      Get the list of evaluation forms. If you set \"expand=publishHistory\", then you will be able to get published versions for each corresponding evaluation form.
      
@@ -21749,10 +21785,11 @@ open class QualityAPI {
      - parameter expand: (query) If &#39;expand&#x3D;publishHistory&#39;, then each unpublished evaluation form includes a listing of its published versions (optional)
      - parameter name: (query) Name (optional)
      - parameter sortOrder: (query) Order to sort results, either asc or desc (optional)
+     - parameter evaluationFormType: (query) Return only forms of this type. (optional)
      - parameter completion: completion handler to receive the data and the error objects
      */
-    open class func getQualityForms(pageSize: Int? = nil, pageNumber: Int? = nil, sortBy: String? = nil, nextPage: String? = nil, previousPage: String? = nil, expand: Expand_getQualityForms? = nil, name: String? = nil, sortOrder: String? = nil, completion: @escaping ((_ data: EvaluationFormResponseEntityListing?,_ error: Error?) -> Void)) {
-        let requestBuilder = getQualityFormsWithRequestBuilder(pageSize: pageSize, pageNumber: pageNumber, sortBy: sortBy, nextPage: nextPage, previousPage: previousPage, expand: expand, name: name, sortOrder: sortOrder)
+    open class func getQualityForms(pageSize: Int? = nil, pageNumber: Int? = nil, sortBy: String? = nil, nextPage: String? = nil, previousPage: String? = nil, expand: Expand_getQualityForms? = nil, name: String? = nil, sortOrder: String? = nil, evaluationFormType: EvaluationFormType_getQualityForms? = nil, completion: @escaping ((_ data: EvaluationFormResponseEntityListing?,_ error: Error?) -> Void)) {
+        let requestBuilder = getQualityFormsWithRequestBuilder(pageSize: pageSize, pageNumber: pageNumber, sortBy: sortBy, nextPage: nextPage, previousPage: previousPage, expand: expand, name: name, sortOrder: sortOrder, evaluationFormType: evaluationFormType)
         requestBuilder.execute { (response: Response<EvaluationFormResponseEntityListing>?, error) -> Void in
             do {
                 if let e = error {
@@ -21787,6 +21824,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -22010,6 +22048,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -22242,10 +22281,11 @@ open class QualityAPI {
      - parameter expand: (query) If &#39;expand&#x3D;publishHistory&#39;, then each unpublished evaluation form includes a listing of its published versions (optional)
      - parameter name: (query) Name (optional)
      - parameter sortOrder: (query) Order to sort results, either asc or desc (optional)
+     - parameter evaluationFormType: (query) Return only forms of this type. (optional)
 
      - returns: RequestBuilder<EvaluationFormResponseEntityListing> 
      */
-    open class func getQualityFormsWithRequestBuilder(pageSize: Int? = nil, pageNumber: Int? = nil, sortBy: String? = nil, nextPage: String? = nil, previousPage: String? = nil, expand: Expand_getQualityForms? = nil, name: String? = nil, sortOrder: String? = nil) -> RequestBuilder<EvaluationFormResponseEntityListing> {        
+    open class func getQualityFormsWithRequestBuilder(pageSize: Int? = nil, pageNumber: Int? = nil, sortBy: String? = nil, nextPage: String? = nil, previousPage: String? = nil, expand: Expand_getQualityForms? = nil, name: String? = nil, sortOrder: String? = nil, evaluationFormType: EvaluationFormType_getQualityForms? = nil) -> RequestBuilder<EvaluationFormResponseEntityListing> {        
         let path = "/api/v2/quality/forms"
         let URLString = PureCloudPlatformClientV2API.basePath + path
         let body: Data? = nil
@@ -22259,7 +22299,8 @@ open class QualityAPI {
             "previousPage": previousPage, 
             "expand": expand?.rawValue, 
             "name": name, 
-            "sortOrder": sortOrder
+            "sortOrder": sortOrder, 
+            "evaluationFormType": evaluationFormType?.rawValue
         ])
 
         let requestBuilder: RequestBuilder<EvaluationFormResponseEntityListing>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
@@ -22307,6 +22348,7 @@ open class QualityAPI {
   "selfUri" : "https://openapi-generator.tech",
   "contextId" : "contextId",
   "published" : true,
+  "evaluationFormType" : "Traditional",
   "division" : "{}",
   "publishedVersions" : "{}",
   "aiScoring" : "{}",
@@ -22596,6 +22638,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -22819,6 +22862,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -23090,6 +23134,13 @@ open class QualityAPI {
     
     
     
+    
+    public enum EvaluationFormType_getQualityFormsEvaluations: String { 
+        case traditional = "Traditional"
+        case automated = "Automated"
+    }
+    
+    
     /**
      Get the list of evaluation forms
      
@@ -23101,10 +23152,11 @@ open class QualityAPI {
      - parameter expand: (query) If &#39;expand&#x3D;publishHistory&#39;, then each unpublished evaluation form includes a listing of its published versions (optional)
      - parameter name: (query) Name (optional)
      - parameter sortOrder: (query) Order to sort results, either asc or desc (optional)
+     - parameter evaluationFormType: (query) Return only forms of this type. (optional)
      - parameter completion: completion handler to receive the data and the error objects
      */
-    open class func getQualityFormsEvaluations(pageSize: Int? = nil, pageNumber: Int? = nil, sortBy: String? = nil, nextPage: String? = nil, previousPage: String? = nil, expand: Expand_getQualityFormsEvaluations? = nil, name: String? = nil, sortOrder: String? = nil, completion: @escaping ((_ data: EvaluationFormResponseEntityListing?,_ error: Error?) -> Void)) {
-        let requestBuilder = getQualityFormsEvaluationsWithRequestBuilder(pageSize: pageSize, pageNumber: pageNumber, sortBy: sortBy, nextPage: nextPage, previousPage: previousPage, expand: expand, name: name, sortOrder: sortOrder)
+    open class func getQualityFormsEvaluations(pageSize: Int? = nil, pageNumber: Int? = nil, sortBy: String? = nil, nextPage: String? = nil, previousPage: String? = nil, expand: Expand_getQualityFormsEvaluations? = nil, name: String? = nil, sortOrder: String? = nil, evaluationFormType: EvaluationFormType_getQualityFormsEvaluations? = nil, completion: @escaping ((_ data: EvaluationFormResponseEntityListing?,_ error: Error?) -> Void)) {
+        let requestBuilder = getQualityFormsEvaluationsWithRequestBuilder(pageSize: pageSize, pageNumber: pageNumber, sortBy: sortBy, nextPage: nextPage, previousPage: previousPage, expand: expand, name: name, sortOrder: sortOrder, evaluationFormType: evaluationFormType)
         requestBuilder.execute { (response: Response<EvaluationFormResponseEntityListing>?, error) -> Void in
             do {
                 if let e = error {
@@ -23140,6 +23192,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -23363,6 +23416,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -23595,10 +23649,11 @@ open class QualityAPI {
      - parameter expand: (query) If &#39;expand&#x3D;publishHistory&#39;, then each unpublished evaluation form includes a listing of its published versions (optional)
      - parameter name: (query) Name (optional)
      - parameter sortOrder: (query) Order to sort results, either asc or desc (optional)
+     - parameter evaluationFormType: (query) Return only forms of this type. (optional)
 
      - returns: RequestBuilder<EvaluationFormResponseEntityListing> 
      */
-    open class func getQualityFormsEvaluationsWithRequestBuilder(pageSize: Int? = nil, pageNumber: Int? = nil, sortBy: String? = nil, nextPage: String? = nil, previousPage: String? = nil, expand: Expand_getQualityFormsEvaluations? = nil, name: String? = nil, sortOrder: String? = nil) -> RequestBuilder<EvaluationFormResponseEntityListing> {        
+    open class func getQualityFormsEvaluationsWithRequestBuilder(pageSize: Int? = nil, pageNumber: Int? = nil, sortBy: String? = nil, nextPage: String? = nil, previousPage: String? = nil, expand: Expand_getQualityFormsEvaluations? = nil, name: String? = nil, sortOrder: String? = nil, evaluationFormType: EvaluationFormType_getQualityFormsEvaluations? = nil) -> RequestBuilder<EvaluationFormResponseEntityListing> {        
         let path = "/api/v2/quality/forms/evaluations"
         let URLString = PureCloudPlatformClientV2API.basePath + path
         let body: Data? = nil
@@ -23612,7 +23667,8 @@ open class QualityAPI {
             "previousPage": previousPage, 
             "expand": expand?.rawValue, 
             "name": name, 
-            "sortOrder": sortOrder
+            "sortOrder": sortOrder, 
+            "evaluationFormType": evaluationFormType?.rawValue
         ])
 
         let requestBuilder: RequestBuilder<EvaluationFormResponseEntityListing>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
@@ -23667,6 +23723,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -23890,6 +23947,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -24175,6 +24233,7 @@ open class QualityAPI {
   "selfUri" : "https://openapi-generator.tech",
   "contextId" : "contextId",
   "published" : true,
+  "evaluationFormType" : "Traditional",
   "division" : "{}",
   "publishedVersions" : "{}",
   "aiScoring" : "{}",
@@ -26547,6 +26606,7 @@ open class QualityAPI {
   "selfUri" : "https://openapi-generator.tech",
   "contextId" : "contextId",
   "published" : true,
+  "evaluationFormType" : "Traditional",
   "division" : "{}",
   "publishedVersions" : "{}",
   "aiScoring" : "{}",
@@ -26791,6 +26851,13 @@ open class QualityAPI {
     
     
     
+    
+    public enum EvaluationFormType_getQualityPublishedforms: String { 
+        case traditional = "Traditional"
+        case automated = "Automated"
+    }
+    
+    
     /**
      Get the published evaluation forms.
      
@@ -26798,10 +26865,11 @@ open class QualityAPI {
      - parameter pageNumber: (query) Page number (optional)
      - parameter name: (query) Name (optional)
      - parameter onlyLatestPerContext: (query) onlyLatestPerContext (optional)
+     - parameter evaluationFormType: (query) Return only forms of this type. (optional)
      - parameter completion: completion handler to receive the data and the error objects
      */
-    open class func getQualityPublishedforms(pageSize: Int? = nil, pageNumber: Int? = nil, name: String? = nil, onlyLatestPerContext: Bool? = nil, completion: @escaping ((_ data: EvaluationFormResponseEntityListing?,_ error: Error?) -> Void)) {
-        let requestBuilder = getQualityPublishedformsWithRequestBuilder(pageSize: pageSize, pageNumber: pageNumber, name: name, onlyLatestPerContext: onlyLatestPerContext)
+    open class func getQualityPublishedforms(pageSize: Int? = nil, pageNumber: Int? = nil, name: String? = nil, onlyLatestPerContext: Bool? = nil, evaluationFormType: EvaluationFormType_getQualityPublishedforms? = nil, completion: @escaping ((_ data: EvaluationFormResponseEntityListing?,_ error: Error?) -> Void)) {
+        let requestBuilder = getQualityPublishedformsWithRequestBuilder(pageSize: pageSize, pageNumber: pageNumber, name: name, onlyLatestPerContext: onlyLatestPerContext, evaluationFormType: evaluationFormType)
         requestBuilder.execute { (response: Response<EvaluationFormResponseEntityListing>?, error) -> Void in
             do {
                 if let e = error {
@@ -26836,6 +26904,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -27059,6 +27128,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -27287,10 +27357,11 @@ open class QualityAPI {
      - parameter pageNumber: (query) Page number (optional)
      - parameter name: (query) Name (optional)
      - parameter onlyLatestPerContext: (query) onlyLatestPerContext (optional)
+     - parameter evaluationFormType: (query) Return only forms of this type. (optional)
 
      - returns: RequestBuilder<EvaluationFormResponseEntityListing> 
      */
-    open class func getQualityPublishedformsWithRequestBuilder(pageSize: Int? = nil, pageNumber: Int? = nil, name: String? = nil, onlyLatestPerContext: Bool? = nil) -> RequestBuilder<EvaluationFormResponseEntityListing> {        
+    open class func getQualityPublishedformsWithRequestBuilder(pageSize: Int? = nil, pageNumber: Int? = nil, name: String? = nil, onlyLatestPerContext: Bool? = nil, evaluationFormType: EvaluationFormType_getQualityPublishedforms? = nil) -> RequestBuilder<EvaluationFormResponseEntityListing> {        
         let path = "/api/v2/quality/publishedforms"
         let URLString = PureCloudPlatformClientV2API.basePath + path
         let body: Data? = nil
@@ -27300,7 +27371,8 @@ open class QualityAPI {
             "pageSize": pageSize?.encodeToJSON(), 
             "pageNumber": pageNumber?.encodeToJSON(), 
             "name": name, 
-            "onlyLatestPerContext": onlyLatestPerContext
+            "onlyLatestPerContext": onlyLatestPerContext, 
+            "evaluationFormType": evaluationFormType?.rawValue
         ])
 
         let requestBuilder: RequestBuilder<EvaluationFormResponseEntityListing>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
@@ -27348,6 +27420,7 @@ open class QualityAPI {
   "selfUri" : "https://openapi-generator.tech",
   "contextId" : "contextId",
   "published" : true,
+  "evaluationFormType" : "Traditional",
   "division" : "{}",
   "publishedVersions" : "{}",
   "aiScoring" : "{}",
@@ -27592,6 +27665,13 @@ open class QualityAPI {
     
     
     
+    
+    public enum EvaluationFormType_getQualityPublishedformsEvaluations: String { 
+        case traditional = "Traditional"
+        case automated = "Automated"
+    }
+    
+    
     /**
      Get the published evaluation forms.
      
@@ -27599,10 +27679,11 @@ open class QualityAPI {
      - parameter pageNumber: (query) Page number (optional)
      - parameter name: (query) Name (optional)
      - parameter onlyLatestPerContext: (query) onlyLatestPerContext (optional)
+     - parameter evaluationFormType: (query) Return only forms of this type. (optional)
      - parameter completion: completion handler to receive the data and the error objects
      */
-    open class func getQualityPublishedformsEvaluations(pageSize: Int? = nil, pageNumber: Int? = nil, name: String? = nil, onlyLatestPerContext: Bool? = nil, completion: @escaping ((_ data: EvaluationFormResponseEntityListing?,_ error: Error?) -> Void)) {
-        let requestBuilder = getQualityPublishedformsEvaluationsWithRequestBuilder(pageSize: pageSize, pageNumber: pageNumber, name: name, onlyLatestPerContext: onlyLatestPerContext)
+    open class func getQualityPublishedformsEvaluations(pageSize: Int? = nil, pageNumber: Int? = nil, name: String? = nil, onlyLatestPerContext: Bool? = nil, evaluationFormType: EvaluationFormType_getQualityPublishedformsEvaluations? = nil, completion: @escaping ((_ data: EvaluationFormResponseEntityListing?,_ error: Error?) -> Void)) {
+        let requestBuilder = getQualityPublishedformsEvaluationsWithRequestBuilder(pageSize: pageSize, pageNumber: pageNumber, name: name, onlyLatestPerContext: onlyLatestPerContext, evaluationFormType: evaluationFormType)
         requestBuilder.execute { (response: Response<EvaluationFormResponseEntityListing>?, error) -> Void in
             do {
                 if let e = error {
@@ -27637,6 +27718,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -27860,6 +27942,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -28088,10 +28171,11 @@ open class QualityAPI {
      - parameter pageNumber: (query) Page number (optional)
      - parameter name: (query) Name (optional)
      - parameter onlyLatestPerContext: (query) onlyLatestPerContext (optional)
+     - parameter evaluationFormType: (query) Return only forms of this type. (optional)
 
      - returns: RequestBuilder<EvaluationFormResponseEntityListing> 
      */
-    open class func getQualityPublishedformsEvaluationsWithRequestBuilder(pageSize: Int? = nil, pageNumber: Int? = nil, name: String? = nil, onlyLatestPerContext: Bool? = nil) -> RequestBuilder<EvaluationFormResponseEntityListing> {        
+    open class func getQualityPublishedformsEvaluationsWithRequestBuilder(pageSize: Int? = nil, pageNumber: Int? = nil, name: String? = nil, onlyLatestPerContext: Bool? = nil, evaluationFormType: EvaluationFormType_getQualityPublishedformsEvaluations? = nil) -> RequestBuilder<EvaluationFormResponseEntityListing> {        
         let path = "/api/v2/quality/publishedforms/evaluations"
         let URLString = PureCloudPlatformClientV2API.basePath + path
         let body: Data? = nil
@@ -28101,7 +28185,8 @@ open class QualityAPI {
             "pageSize": pageSize?.encodeToJSON(), 
             "pageNumber": pageNumber?.encodeToJSON(), 
             "name": name, 
-            "onlyLatestPerContext": onlyLatestPerContext
+            "onlyLatestPerContext": onlyLatestPerContext, 
+            "evaluationFormType": evaluationFormType?.rawValue
         ])
 
         let requestBuilder: RequestBuilder<EvaluationFormResponseEntityListing>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
@@ -28179,6 +28264,13 @@ open class QualityAPI {
     
     
     
+    public enum EvaluationFormType_getQualityPublishedformsEvaluationsDivisionviews: String { 
+        case traditional = "Traditional"
+        case automated = "Automated"
+    }
+    
+    
+    
     
     /**
      Get the published evaluation forms across any division.
@@ -28187,11 +28279,12 @@ open class QualityAPI {
      - parameter pageSize: (query) Page size (optional)
      - parameter pageNumber: (query) Page number (optional)
      - parameter name: (query) Name (optional)
+     - parameter evaluationFormType: (query) Return only forms of this type. (optional)
      - parameter divisionId: (query) divisionId (optional)
      - parameter completion: completion handler to receive the data and the error objects
      */
-    open class func getQualityPublishedformsEvaluationsDivisionviews(_id: [String], pageSize: Int? = nil, pageNumber: Int? = nil, name: String? = nil, divisionId: String? = nil, completion: @escaping ((_ data: EvaluationFormDivisionViewListing?,_ error: Error?) -> Void)) {
-        let requestBuilder = getQualityPublishedformsEvaluationsDivisionviewsWithRequestBuilder(_id: _id, pageSize: pageSize, pageNumber: pageNumber, name: name, divisionId: divisionId)
+    open class func getQualityPublishedformsEvaluationsDivisionviews(_id: [String], pageSize: Int? = nil, pageNumber: Int? = nil, name: String? = nil, evaluationFormType: EvaluationFormType_getQualityPublishedformsEvaluationsDivisionviews? = nil, divisionId: String? = nil, completion: @escaping ((_ data: EvaluationFormDivisionViewListing?,_ error: Error?) -> Void)) {
+        let requestBuilder = getQualityPublishedformsEvaluationsDivisionviewsWithRequestBuilder(_id: _id, pageSize: pageSize, pageNumber: pageNumber, name: name, evaluationFormType: evaluationFormType, divisionId: divisionId)
         requestBuilder.execute { (response: Response<EvaluationFormDivisionViewListing>?, error) -> Void in
             do {
                 if let e = error {
@@ -28247,11 +28340,12 @@ open class QualityAPI {
      - parameter pageSize: (query) Page size (optional)
      - parameter pageNumber: (query) Page number (optional)
      - parameter name: (query) Name (optional)
+     - parameter evaluationFormType: (query) Return only forms of this type. (optional)
      - parameter divisionId: (query) divisionId (optional)
 
      - returns: RequestBuilder<EvaluationFormDivisionViewListing> 
      */
-    open class func getQualityPublishedformsEvaluationsDivisionviewsWithRequestBuilder(_id: [String], pageSize: Int? = nil, pageNumber: Int? = nil, name: String? = nil, divisionId: String? = nil) -> RequestBuilder<EvaluationFormDivisionViewListing> {        
+    open class func getQualityPublishedformsEvaluationsDivisionviewsWithRequestBuilder(_id: [String], pageSize: Int? = nil, pageNumber: Int? = nil, name: String? = nil, evaluationFormType: EvaluationFormType_getQualityPublishedformsEvaluationsDivisionviews? = nil, divisionId: String? = nil) -> RequestBuilder<EvaluationFormDivisionViewListing> {        
         let path = "/api/v2/quality/publishedforms/evaluations/divisionviews"
         let URLString = PureCloudPlatformClientV2API.basePath + path
         let body: Data? = nil
@@ -28261,6 +28355,7 @@ open class QualityAPI {
             "pageSize": pageSize?.encodeToJSON(), 
             "pageNumber": pageNumber?.encodeToJSON(), 
             "name": name, 
+            "evaluationFormType": evaluationFormType?.rawValue, 
             "divisionId": divisionId, 
             "id": _id
         ])
@@ -32053,6 +32148,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -32661,7 +32757,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       }, {
         "answerId" : "answerId",
         "failedKillQuestion" : true,
@@ -32672,7 +32769,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       } ],
       "questionGroupId" : "questionGroupId",
       "totalScore" : 9.36931,
@@ -32700,7 +32798,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       }, {
         "answerId" : "answerId",
         "failedKillQuestion" : true,
@@ -32711,7 +32810,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       } ],
       "questionGroupId" : "questionGroupId",
       "totalScore" : 9.36931,
@@ -34267,6 +34367,7 @@ open class QualityAPI {
       "selfUri" : "https://openapi-generator.tech",
       "contextId" : "contextId",
       "published" : true,
+      "evaluationFormType" : "Traditional",
       "division" : "{}",
       "publishedVersions" : "{}",
       "aiScoring" : "{}",
@@ -34798,6 +34899,7 @@ open class QualityAPI {
   "neverRelease" : true,
   "createdDate" : "2000-01-23T04:56:07.000+00:00",
   "agentHasRead" : true,
+  "systemSubmitted" : true,
   "conversationDate" : "2000-01-23T04:56:07.000+00:00",
   "aiScoring" : "{}",
   "name" : "name",
@@ -35744,7 +35846,8 @@ open class QualityAPI {
       "multipleSelectQuestionOptionScores" : [ null, null ],
       "markedNA" : true,
       "aiAnswer" : "{}",
-      "assistedAnswerId" : "assistedAnswerId"
+      "assistedAnswerId" : "assistedAnswerId",
+      "automatedAnswer" : "{}"
     }, {
       "answerId" : "answerId",
       "failedKillQuestion" : true,
@@ -35755,7 +35858,8 @@ open class QualityAPI {
       "multipleSelectQuestionOptionScores" : [ null, null ],
       "markedNA" : true,
       "aiAnswer" : "{}",
-      "assistedAnswerId" : "assistedAnswerId"
+      "assistedAnswerId" : "assistedAnswerId",
+      "automatedAnswer" : "{}"
     } ],
     "questionGroupId" : "questionGroupId",
     "totalScore" : 9.36931,
@@ -35783,7 +35887,8 @@ open class QualityAPI {
       "multipleSelectQuestionOptionScores" : [ null, null ],
       "markedNA" : true,
       "aiAnswer" : "{}",
-      "assistedAnswerId" : "assistedAnswerId"
+      "assistedAnswerId" : "assistedAnswerId",
+      "automatedAnswer" : "{}"
     }, {
       "answerId" : "answerId",
       "failedKillQuestion" : true,
@@ -35794,7 +35899,8 @@ open class QualityAPI {
       "multipleSelectQuestionOptionScores" : [ null, null ],
       "markedNA" : true,
       "aiAnswer" : "{}",
-      "assistedAnswerId" : "assistedAnswerId"
+      "assistedAnswerId" : "assistedAnswerId",
+      "automatedAnswer" : "{}"
     } ],
     "questionGroupId" : "questionGroupId",
     "totalScore" : 9.36931,
@@ -36215,7 +36321,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         }, {
           "answerId" : "answerId",
           "failedKillQuestion" : true,
@@ -36226,7 +36333,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         } ],
         "questionGroupId" : "questionGroupId",
         "totalScore" : 9.36931,
@@ -36254,7 +36362,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         }, {
           "answerId" : "answerId",
           "failedKillQuestion" : true,
@@ -36265,7 +36374,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         } ],
         "questionGroupId" : "questionGroupId",
         "totalScore" : 9.36931,
@@ -36632,6 +36742,7 @@ open class QualityAPI {
     "neverRelease" : true,
     "createdDate" : "2000-01-23T04:56:07.000+00:00",
     "agentHasRead" : true,
+    "systemSubmitted" : true,
     "conversationDate" : "2000-01-23T04:56:07.000+00:00",
     "aiScoring" : "{}",
     "name" : "name",
@@ -37375,7 +37486,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         }, {
           "answerId" : "answerId",
           "failedKillQuestion" : true,
@@ -37386,7 +37498,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         } ],
         "questionGroupId" : "questionGroupId",
         "totalScore" : 9.36931,
@@ -37414,7 +37527,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         }, {
           "answerId" : "answerId",
           "failedKillQuestion" : true,
@@ -37425,7 +37539,8 @@ open class QualityAPI {
           "multipleSelectQuestionOptionScores" : [ null, null ],
           "markedNA" : true,
           "aiAnswer" : "{}",
-          "assistedAnswerId" : "assistedAnswerId"
+          "assistedAnswerId" : "assistedAnswerId",
+          "automatedAnswer" : "{}"
         } ],
         "questionGroupId" : "questionGroupId",
         "totalScore" : 9.36931,
@@ -37792,6 +37907,7 @@ open class QualityAPI {
     "neverRelease" : true,
     "createdDate" : "2000-01-23T04:56:07.000+00:00",
     "agentHasRead" : true,
+    "systemSubmitted" : true,
     "conversationDate" : "2000-01-23T04:56:07.000+00:00",
     "aiScoring" : "{}",
     "name" : "name",
@@ -38306,6 +38422,7 @@ open class QualityAPI {
   "selfUri" : "https://openapi-generator.tech",
   "contextId" : "contextId",
   "published" : true,
+  "evaluationFormType" : "Traditional",
   "division" : "{}",
   "publishedVersions" : "{}",
   "aiScoring" : "{}",
@@ -38579,6 +38696,7 @@ open class QualityAPI {
   "selfUri" : "https://openapi-generator.tech",
   "contextId" : "contextId",
   "published" : true,
+  "evaluationFormType" : "Traditional",
   "division" : "{}",
   "publishedVersions" : "{}",
   "aiScoring" : "{}",
@@ -39171,6 +39289,7 @@ open class QualityAPI {
   "selfUri" : "https://openapi-generator.tech",
   "contextId" : "contextId",
   "published" : true,
+  "evaluationFormType" : "Traditional",
   "division" : "{}",
   "publishedVersions" : "{}",
   "aiScoring" : "{}",
@@ -39444,6 +39563,7 @@ open class QualityAPI {
   "selfUri" : "https://openapi-generator.tech",
   "contextId" : "contextId",
   "published" : true,
+  "evaluationFormType" : "Traditional",
   "division" : "{}",
   "publishedVersions" : "{}",
   "aiScoring" : "{}",
@@ -41708,6 +41828,7 @@ open class QualityAPI {
     "selfUri" : "https://openapi-generator.tech",
     "contextId" : "contextId",
     "published" : true,
+    "evaluationFormType" : "Traditional",
     "division" : "{}",
     "publishedVersions" : "{}",
     "aiScoring" : "{}",
@@ -42317,7 +42438,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       }, {
         "answerId" : "answerId",
         "failedKillQuestion" : true,
@@ -42328,7 +42450,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       } ],
       "questionGroupId" : "questionGroupId",
       "totalScore" : 9.36931,
@@ -42356,7 +42479,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       }, {
         "answerId" : "answerId",
         "failedKillQuestion" : true,
@@ -42367,7 +42491,8 @@ open class QualityAPI {
         "multipleSelectQuestionOptionScores" : [ null, null ],
         "markedNA" : true,
         "aiAnswer" : "{}",
-        "assistedAnswerId" : "assistedAnswerId"
+        "assistedAnswerId" : "assistedAnswerId",
+        "automatedAnswer" : "{}"
       } ],
       "questionGroupId" : "questionGroupId",
       "totalScore" : 9.36931,
@@ -42734,6 +42859,7 @@ open class QualityAPI {
   "neverRelease" : true,
   "createdDate" : "2000-01-23T04:56:07.000+00:00",
   "agentHasRead" : true,
+  "systemSubmitted" : true,
   "conversationDate" : "2000-01-23T04:56:07.000+00:00",
   "aiScoring" : "{}",
   "name" : "name",
@@ -43221,6 +43347,7 @@ open class QualityAPI {
   "selfUri" : "https://openapi-generator.tech",
   "contextId" : "contextId",
   "published" : true,
+  "evaluationFormType" : "Traditional",
   "division" : "{}",
   "publishedVersions" : "{}",
   "aiScoring" : "{}",
@@ -43501,6 +43628,7 @@ open class QualityAPI {
   "selfUri" : "https://openapi-generator.tech",
   "contextId" : "contextId",
   "published" : true,
+  "evaluationFormType" : "Traditional",
   "division" : "{}",
   "publishedVersions" : "{}",
   "aiScoring" : "{}",

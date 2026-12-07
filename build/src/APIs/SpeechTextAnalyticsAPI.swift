@@ -167,6 +167,51 @@ open class SpeechTextAnalyticsAPI {
         return requestBuilder.init(method: "DELETE", url: requestUrl!, body: body)
     }
 
+    
+    
+    /**
+     Delete a Speech & Text Analytics Reprocessing job by Id
+     
+     - parameter jobId: (path) The Id of the Reprocessing job 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func deleteSpeechandtextanalyticsReprocessingJob(jobId: String, completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
+        let requestBuilder = deleteSpeechandtextanalyticsReprocessingJobWithRequestBuilder(jobId: jobId)
+        requestBuilder.execute { (response: Response<Void>?, error) -> Void in
+            if error == nil {
+                completion((), error)
+            } else {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Delete a Speech & Text Analytics Reprocessing job by Id
+     - DELETE /api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     
+     - parameter jobId: (path) The Id of the Reprocessing job 
+
+     - returns: RequestBuilder<Void> 
+     */
+    open class func deleteSpeechandtextanalyticsReprocessingJobWithRequestBuilder(jobId: String) -> RequestBuilder<Void> {        
+        var path = "/api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}"
+        let jobIdPreEscape = "\(jobId)"
+        let jobIdPostEscape = jobIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{jobId}", with: jobIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<Void>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "DELETE", url: requestUrl!, body: body)
+    }
+
     /**
      Delete All Speech & Text Analytics SentimentFeedback
      
@@ -870,7 +915,28 @@ open class SpeechTextAnalyticsAPI {
        - type: oauth2
        - name: PureCloud OAuth
      - examples: [{contentType=application/json, example={
-  "insights" : "{}"
+  "score" : 1.4658129805029452,
+  "insights" : "{}",
+  "trend" : 5.962133916683182,
+  "trendClass" : "NotCalculated",
+  "sentiments" : [ {
+    "duration" : "{}",
+    "score" : 0.8008281904610115,
+    "phrase" : "phrase",
+    "offset" : "{}",
+    "transcriptId" : "transcriptId",
+    "startTimeMs" : 6,
+    "type" : "Body"
+  }, {
+    "duration" : "{}",
+    "score" : 0.8008281904610115,
+    "phrase" : "phrase",
+    "offset" : "{}",
+    "transcriptId" : "transcriptId",
+    "startTimeMs" : 6,
+    "type" : "Body"
+  } ],
+  "mediaType" : "Unknown"
 }, statusCode=200}]
      
      - parameter conversationId: (path) The conversation ID of the sentiment data 
@@ -2331,6 +2397,250 @@ open class SpeechTextAnalyticsAPI {
         ])
 
         let requestBuilder: RequestBuilder<UnpublishedProgramsEntityListing>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
+    }
+
+    
+    
+    /**
+     Get a Speech & Text Analytics reprocess job by id
+     
+     - parameter jobId: (path) The Id of the Reprocessing job 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getSpeechandtextanalyticsReprocessingJob(jobId: String, completion: @escaping ((_ data: ReprocessJobResponse?,_ error: Error?) -> Void)) {
+        let requestBuilder = getSpeechandtextanalyticsReprocessingJobWithRequestBuilder(jobId: jobId)
+        requestBuilder.execute { (response: Response<ReprocessJobResponse>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Get a Speech & Text Analytics reprocess job by id
+     - GET /api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "processedInteractionsCount" : 6,
+  "jobStatus" : "Queued",
+  "totalInteractionsCount" : 5,
+  "failedInteractionsCount" : 1,
+  "dialects" : [ "dialects", "dialects" ],
+  "selfUri" : "https://openapi-generator.tech",
+  "description" : "description",
+  "dateEnd" : "2000-01-23T04:56:07.000+00:00",
+  "mediaTypes" : [ "Call", "Call" ],
+  "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+  "queueOrder" : 0,
+  "dateStart" : "2000-01-23T04:56:07.000+00:00",
+  "createdBy" : "{}",
+  "name" : "name",
+  "id" : "id",
+  "programs" : [ "programs", "programs" ]
+}, statusCode=200}]
+     
+     - parameter jobId: (path) The Id of the Reprocessing job 
+
+     - returns: RequestBuilder<ReprocessJobResponse> 
+     */
+    open class func getSpeechandtextanalyticsReprocessingJobWithRequestBuilder(jobId: String) -> RequestBuilder<ReprocessJobResponse> {        
+        var path = "/api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}"
+        let jobIdPreEscape = "\(jobId)"
+        let jobIdPostEscape = jobIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{jobId}", with: jobIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<ReprocessJobResponse>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
+    }
+
+    
+    
+    /**
+     Get a Speech & Text Analytics Reprocessing interactions statuses by job id
+     
+     - parameter jobId: (path) The Id of the Reprocessing job 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getSpeechandtextanalyticsReprocessingJobInteractions(jobId: String, completion: @escaping ((_ data: ReprocessInteractionsByJobIdResponse?,_ error: Error?) -> Void)) {
+        let requestBuilder = getSpeechandtextanalyticsReprocessingJobInteractionsWithRequestBuilder(jobId: jobId)
+        requestBuilder.execute { (response: Response<ReprocessInteractionsByJobIdResponse>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Get a Speech & Text Analytics Reprocessing interactions statuses by job id
+     - GET /api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}/interactions
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "url" : "url"
+}, statusCode=200}]
+     
+     - parameter jobId: (path) The Id of the Reprocessing job 
+
+     - returns: RequestBuilder<ReprocessInteractionsByJobIdResponse> 
+     */
+    open class func getSpeechandtextanalyticsReprocessingJobInteractionsWithRequestBuilder(jobId: String) -> RequestBuilder<ReprocessInteractionsByJobIdResponse> {        
+        var path = "/api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}/interactions"
+        let jobIdPreEscape = "\(jobId)"
+        let jobIdPostEscape = jobIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{jobId}", with: jobIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<ReprocessInteractionsByJobIdResponse>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
+    }
+
+    
+    
+    
+    
+    
+    public enum SortOrder_getSpeechandtextanalyticsReprocessingJobs: String { 
+        case asc = "asc"
+        case desc = "desc"
+    }
+    
+    
+    
+    
+    /**
+     Get the list of Speech & Text Analytics reprocess jobs
+     
+     - parameter pageSize: (query) The page size for the listing. The max that will be returned is 100. Default is 25. (optional)
+     - parameter pageNumber: (query) The page number for the listing. Defaults to 1. (optional)
+     - parameter sortOrder: (query) Results are sorted by dateCreated. Please choose the sort order. The default is descending (desc). (optional)
+     - parameter name: (query) Case insensitive partial name to filter by. (optional)
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getSpeechandtextanalyticsReprocessingJobs(pageSize: Int? = nil, pageNumber: Int? = nil, sortOrder: SortOrder_getSpeechandtextanalyticsReprocessingJobs? = nil, name: String? = nil, completion: @escaping ((_ data: ReprocessJobEntityListingResponse?,_ error: Error?) -> Void)) {
+        let requestBuilder = getSpeechandtextanalyticsReprocessingJobsWithRequestBuilder(pageSize: pageSize, pageNumber: pageNumber, sortOrder: sortOrder, name: name)
+        requestBuilder.execute { (response: Response<ReprocessJobEntityListingResponse>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Get the list of Speech & Text Analytics reprocess jobs
+     - GET /api/v2/speechandtextanalytics/reprocessing/jobs
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "total" : 1,
+  "pageCount" : 5,
+  "pageNumber" : 6,
+  "entities" : [ {
+    "processedInteractionsCount" : 6,
+    "jobStatus" : "Queued",
+    "totalInteractionsCount" : 5,
+    "failedInteractionsCount" : 1,
+    "dialects" : [ "dialects", "dialects" ],
+    "selfUri" : "https://openapi-generator.tech",
+    "description" : "description",
+    "dateEnd" : "2000-01-23T04:56:07.000+00:00",
+    "mediaTypes" : [ "Call", "Call" ],
+    "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+    "queueOrder" : 0,
+    "dateStart" : "2000-01-23T04:56:07.000+00:00",
+    "createdBy" : "{}",
+    "name" : "name",
+    "id" : "id",
+    "programs" : [ "programs", "programs" ]
+  }, {
+    "processedInteractionsCount" : 6,
+    "jobStatus" : "Queued",
+    "totalInteractionsCount" : 5,
+    "failedInteractionsCount" : 1,
+    "dialects" : [ "dialects", "dialects" ],
+    "selfUri" : "https://openapi-generator.tech",
+    "description" : "description",
+    "dateEnd" : "2000-01-23T04:56:07.000+00:00",
+    "mediaTypes" : [ "Call", "Call" ],
+    "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+    "queueOrder" : 0,
+    "dateStart" : "2000-01-23T04:56:07.000+00:00",
+    "createdBy" : "{}",
+    "name" : "name",
+    "id" : "id",
+    "programs" : [ "programs", "programs" ]
+  } ],
+  "firstUri" : "https://openapi-generator.tech",
+  "lastUri" : "https://openapi-generator.tech",
+  "selfUri" : "https://openapi-generator.tech",
+  "pageSize" : 0,
+  "queueTotal" : 5,
+  "nextUri" : "https://openapi-generator.tech",
+  "previousUri" : "https://openapi-generator.tech"
+}, statusCode=200}]
+     
+     - parameter pageSize: (query) The page size for the listing. The max that will be returned is 100. Default is 25. (optional)
+     - parameter pageNumber: (query) The page number for the listing. Defaults to 1. (optional)
+     - parameter sortOrder: (query) Results are sorted by dateCreated. Please choose the sort order. The default is descending (desc). (optional)
+     - parameter name: (query) Case insensitive partial name to filter by. (optional)
+
+     - returns: RequestBuilder<ReprocessJobEntityListingResponse> 
+     */
+    open class func getSpeechandtextanalyticsReprocessingJobsWithRequestBuilder(pageSize: Int? = nil, pageNumber: Int? = nil, sortOrder: SortOrder_getSpeechandtextanalyticsReprocessingJobs? = nil, name: String? = nil) -> RequestBuilder<ReprocessJobEntityListingResponse> {        
+        let path = "/api/v2/speechandtextanalytics/reprocessing/jobs"
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        var requestUrl = URLComponents(string: URLString)
+        requestUrl?.queryItems = APIHelper.mapValuesToQueryItems([
+            "pageSize": pageSize?.encodeToJSON(), 
+            "pageNumber": pageNumber?.encodeToJSON(), 
+            "sortOrder": sortOrder?.rawValue, 
+            "name": name
+        ])
+
+        let requestBuilder: RequestBuilder<ReprocessJobEntityListingResponse>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
 
         return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
     }
@@ -3856,6 +4166,73 @@ open class SpeechTextAnalyticsAPI {
         let requestUrl = URLComponents(string: URLString)
 
         let requestBuilder: RequestBuilder<ProgramJob>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
+    }
+
+    
+    
+    /**
+     Create a Speech & Text Analytics reprocess job.
+     
+     - parameter body: (body) The ReprocessJob to create 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func postSpeechandtextanalyticsReprocessingJobs(body: CreateReprocessJobRequest, completion: @escaping ((_ data: ReprocessJobResponse?,_ error: Error?) -> Void)) {
+        let requestBuilder = postSpeechandtextanalyticsReprocessingJobsWithRequestBuilder(body: body)
+        requestBuilder.execute { (response: Response<ReprocessJobResponse>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Create a Speech & Text Analytics reprocess job.
+     - POST /api/v2/speechandtextanalytics/reprocessing/jobs
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "processedInteractionsCount" : 6,
+  "jobStatus" : "Queued",
+  "totalInteractionsCount" : 5,
+  "failedInteractionsCount" : 1,
+  "dialects" : [ "dialects", "dialects" ],
+  "selfUri" : "https://openapi-generator.tech",
+  "description" : "description",
+  "dateEnd" : "2000-01-23T04:56:07.000+00:00",
+  "mediaTypes" : [ "Call", "Call" ],
+  "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+  "queueOrder" : 0,
+  "dateStart" : "2000-01-23T04:56:07.000+00:00",
+  "createdBy" : "{}",
+  "name" : "name",
+  "id" : "id",
+  "programs" : [ "programs", "programs" ]
+}, statusCode=201}]
+     
+     - parameter body: (body) The ReprocessJob to create 
+
+     - returns: RequestBuilder<ReprocessJobResponse> 
+     */
+    open class func postSpeechandtextanalyticsReprocessingJobsWithRequestBuilder(body: CreateReprocessJobRequest) -> RequestBuilder<ReprocessJobResponse> {        
+        let path = "/api/v2/speechandtextanalytics/reprocessing/jobs"
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
+
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<ReprocessJobResponse>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
 
         return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
     }

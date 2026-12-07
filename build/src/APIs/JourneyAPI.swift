@@ -245,52 +245,6 @@ open class JourneyAPI {
     
     
     /**
-     Deprecated. Delete an outcome.
-     
-     - parameter outcomeId: (path) ID of the outcome. 
-     - parameter completion: completion handler to receive the data and the error objects
-     */
-    open class func deleteJourneyOutcome(outcomeId: String, completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
-        let requestBuilder = deleteJourneyOutcomeWithRequestBuilder(outcomeId: outcomeId)
-        requestBuilder.execute { (response: Response<Void>?, error) -> Void in
-            if error == nil {
-                completion((), error)
-            } else {
-                completion(nil, error)
-            }
-        }
-    }
-
-    /**
-     Deprecated. Delete an outcome.
-     - DELETE /api/v2/journey/outcomes/{outcomeId}
-     - Journey Outcomes is being removed. See https://help.genesys.cloud/announcements/genesys-cloud/deprecation-journey-outcomes/
-     - OAuth:
-       - type: oauth2
-       - name: PureCloud OAuth
-     
-     - parameter outcomeId: (path) ID of the outcome. 
-
-     - returns: RequestBuilder<Void> 
-     */
-    open class func deleteJourneyOutcomeWithRequestBuilder(outcomeId: String) -> RequestBuilder<Void> {        
-        var path = "/api/v2/journey/outcomes/{outcomeId}"
-        let outcomeIdPreEscape = "\(outcomeId)"
-        let outcomeIdPostEscape = outcomeIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
-        path = path.replacingOccurrences(of: "{outcomeId}", with: outcomeIdPostEscape, options: .literal, range: nil)
-        let URLString = PureCloudPlatformClientV2API.basePath + path
-        let body: Data? = nil
-        
-        let requestUrl = URLComponents(string: URLString)
-
-        let requestBuilder: RequestBuilder<Void>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
-
-        return requestBuilder.init(method: "DELETE", url: requestUrl!, body: body)
-    }
-
-    
-    
-    /**
      Deprecated. Delete an outcome predictor.
      
      - parameter predictorId: (path) ID of predictor 
@@ -1321,37 +1275,10 @@ open class JourneyAPI {
   "endDate" : "2000-01-23T04:56:07.000+00:00",
   "displayName" : "displayName",
   "selfUri" : "https://openapi-generator.tech",
-  "weight" : 9,
-  "triggerWithOutcomePercentileConditions" : [ {
-    "fallbackPercentile" : 5.637377,
-    "maximumPercentile" : 5.962134,
-    "outcomeId" : "outcomeId"
-  }, {
-    "fallbackPercentile" : 5.637377,
-    "maximumPercentile" : 5.962134,
-    "outcomeId" : "outcomeId"
-  } ],
+  "weight" : 6,
   "isActive" : true,
   "version" : 0,
   "triggerWithSegments" : [ "triggerWithSegments", "triggerWithSegments" ],
-  "triggerWithOutcomeQuantileConditions" : [ {
-    "fallbackQuantileThreshold" : 7.0614014,
-    "outcomeId" : "outcomeId",
-    "maxQuantileThreshold" : 2.302136
-  }, {
-    "fallbackQuantileThreshold" : 7.0614014,
-    "outcomeId" : "outcomeId",
-    "maxQuantileThreshold" : 2.302136
-  } ],
-  "triggerWithOutcomeProbabilityConditions" : [ {
-    "probability" : 1.4658129,
-    "outcomeId" : "outcomeId",
-    "maximumProbability" : 6.0274563
-  }, {
-    "probability" : 1.4658129,
-    "outcomeId" : "outcomeId",
-    "maximumProbability" : 6.0274563
-  } ],
   "createdDate" : "2000-01-23T04:56:07.000+00:00",
   "triggerWithEventConditions" : [ {
     "streamType" : "Web",
@@ -1464,37 +1391,10 @@ open class JourneyAPI {
     "endDate" : "2000-01-23T04:56:07.000+00:00",
     "displayName" : "displayName",
     "selfUri" : "https://openapi-generator.tech",
-    "weight" : 9,
-    "triggerWithOutcomePercentileConditions" : [ {
-      "fallbackPercentile" : 5.637377,
-      "maximumPercentile" : 5.962134,
-      "outcomeId" : "outcomeId"
-    }, {
-      "fallbackPercentile" : 5.637377,
-      "maximumPercentile" : 5.962134,
-      "outcomeId" : "outcomeId"
-    } ],
+    "weight" : 6,
     "isActive" : true,
     "version" : 0,
     "triggerWithSegments" : [ "triggerWithSegments", "triggerWithSegments" ],
-    "triggerWithOutcomeQuantileConditions" : [ {
-      "fallbackQuantileThreshold" : 7.0614014,
-      "outcomeId" : "outcomeId",
-      "maxQuantileThreshold" : 2.302136
-    }, {
-      "fallbackQuantileThreshold" : 7.0614014,
-      "outcomeId" : "outcomeId",
-      "maxQuantileThreshold" : 2.302136
-    } ],
-    "triggerWithOutcomeProbabilityConditions" : [ {
-      "probability" : 1.4658129,
-      "outcomeId" : "outcomeId",
-      "maximumProbability" : 6.0274563
-    }, {
-      "probability" : 1.4658129,
-      "outcomeId" : "outcomeId",
-      "maximumProbability" : 6.0274563
-    } ],
     "createdDate" : "2000-01-23T04:56:07.000+00:00",
     "triggerWithEventConditions" : [ {
       "streamType" : "Web",
@@ -1529,37 +1429,10 @@ open class JourneyAPI {
     "endDate" : "2000-01-23T04:56:07.000+00:00",
     "displayName" : "displayName",
     "selfUri" : "https://openapi-generator.tech",
-    "weight" : 9,
-    "triggerWithOutcomePercentileConditions" : [ {
-      "fallbackPercentile" : 5.637377,
-      "maximumPercentile" : 5.962134,
-      "outcomeId" : "outcomeId"
-    }, {
-      "fallbackPercentile" : 5.637377,
-      "maximumPercentile" : 5.962134,
-      "outcomeId" : "outcomeId"
-    } ],
+    "weight" : 6,
     "isActive" : true,
     "version" : 0,
     "triggerWithSegments" : [ "triggerWithSegments", "triggerWithSegments" ],
-    "triggerWithOutcomeQuantileConditions" : [ {
-      "fallbackQuantileThreshold" : 7.0614014,
-      "outcomeId" : "outcomeId",
-      "maxQuantileThreshold" : 2.302136
-    }, {
-      "fallbackQuantileThreshold" : 7.0614014,
-      "outcomeId" : "outcomeId",
-      "maxQuantileThreshold" : 2.302136
-    } ],
-    "triggerWithOutcomeProbabilityConditions" : [ {
-      "probability" : 1.4658129,
-      "outcomeId" : "outcomeId",
-      "maximumProbability" : 6.0274563
-    }, {
-      "probability" : 1.4658129,
-      "outcomeId" : "outcomeId",
-      "maximumProbability" : 6.0274563
-    } ],
     "createdDate" : "2000-01-23T04:56:07.000+00:00",
     "triggerWithEventConditions" : [ {
       "streamType" : "Web",
@@ -2855,189 +2728,6 @@ open class JourneyAPI {
     
     
     /**
-     Deprecated. Retrieve a single outcome.
-     
-     - parameter outcomeId: (path) ID of the outcome. 
-     - parameter completion: completion handler to receive the data and the error objects
-     */
-    open class func getJourneyOutcome(outcomeId: String, completion: @escaping ((_ data: Outcome?,_ error: Error?) -> Void)) {
-        let requestBuilder = getJourneyOutcomeWithRequestBuilder(outcomeId: outcomeId)
-        requestBuilder.execute { (response: Response<Outcome>?, error) -> Void in
-            do {
-                if let e = error {
-                    completion(nil, e)
-                } else if let r = response {
-                    try requestBuilder.decode(r)
-                    completion(response?.body, error)
-                } else {
-                    completion(nil, error)
-                }
-            } catch {
-                completion(nil, error)
-            }
-        }
-    }
-
-    /**
-     Deprecated. Retrieve a single outcome.
-     - GET /api/v2/journey/outcomes/{outcomeId}
-     - Journey Outcomes is being removed. See https://help.genesys.cloud/announcements/genesys-cloud/deprecation-journey-outcomes/
-     - OAuth:
-       - type: oauth2
-       - name: PureCloud OAuth
-     - examples: [{contentType=application/json, example={
-  "associatedValueField" : "{}",
-  "createdDate" : "2000-01-23T04:56:07.000+00:00",
-  "journey" : "{}",
-  "displayName" : "displayName",
-  "selfUri" : "https://openapi-generator.tech",
-  "context" : "{}",
-  "modifiedDate" : "2000-01-23T04:56:07.000+00:00",
-  "description" : "description",
-  "isPositive" : true,
-  "id" : "id",
-  "isActive" : true,
-  "version" : 0
-}, statusCode=200}]
-     
-     - parameter outcomeId: (path) ID of the outcome. 
-
-     - returns: RequestBuilder<Outcome> 
-     */
-    open class func getJourneyOutcomeWithRequestBuilder(outcomeId: String) -> RequestBuilder<Outcome> {        
-        var path = "/api/v2/journey/outcomes/{outcomeId}"
-        let outcomeIdPreEscape = "\(outcomeId)"
-        let outcomeIdPostEscape = outcomeIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
-        path = path.replacingOccurrences(of: "{outcomeId}", with: outcomeIdPostEscape, options: .literal, range: nil)
-        let URLString = PureCloudPlatformClientV2API.basePath + path
-        let body: Data? = nil
-        
-        let requestUrl = URLComponents(string: URLString)
-
-        let requestBuilder: RequestBuilder<Outcome>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
-
-        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
-    }
-
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    /**
-     Deprecated. Retrieve all outcomes.
-     
-     - parameter pageNumber: (query) Page number (optional)
-     - parameter pageSize: (query) Page size (optional)
-     - parameter sortBy: (query) Field(s) to sort by. The response can be sorted by any first level property on the Outcome response. Prefix with &#39;-&#39; for descending (e.g. sortBy&#x3D;displayName,-createdDate). (optional)
-     - parameter outcomeIds: (query) IDs of outcomes to return. Use of this parameter is not compatible with pagination, sorting or querying. A maximum of 20 outcomes are allowed per request. (optional)
-     - parameter queryFields: (query) Outcome field(s) to query on. Requires &#39;queryValue&#39; to also be set. (optional)
-     - parameter queryValue: (query) Value to query on using fuzzy matching. Requires &#39;queryFields&#39; to also be set. (optional)
-     - parameter completion: completion handler to receive the data and the error objects
-     */
-    open class func getJourneyOutcomes(pageNumber: Int? = nil, pageSize: Int? = nil, sortBy: String? = nil, outcomeIds: [String]? = nil, queryFields: [String]? = nil, queryValue: String? = nil, completion: @escaping ((_ data: OutcomeListing?,_ error: Error?) -> Void)) {
-        let requestBuilder = getJourneyOutcomesWithRequestBuilder(pageNumber: pageNumber, pageSize: pageSize, sortBy: sortBy, outcomeIds: outcomeIds, queryFields: queryFields, queryValue: queryValue)
-        requestBuilder.execute { (response: Response<OutcomeListing>?, error) -> Void in
-            do {
-                if let e = error {
-                    completion(nil, e)
-                } else if let r = response {
-                    try requestBuilder.decode(r)
-                    completion(response?.body, error)
-                } else {
-                    completion(nil, error)
-                }
-            } catch {
-                completion(nil, error)
-            }
-        }
-    }
-
-    /**
-     Deprecated. Retrieve all outcomes.
-     - GET /api/v2/journey/outcomes
-     - Journey Outcomes is being removed. See https://help.genesys.cloud/announcements/genesys-cloud/deprecation-journey-outcomes/
-     - OAuth:
-       - type: oauth2
-       - name: PureCloud OAuth
-     - examples: [{contentType=application/json, example={
-  "total" : 1,
-  "pageCount" : 5,
-  "pageNumber" : 6,
-  "entities" : [ {
-    "associatedValueField" : "{}",
-    "createdDate" : "2000-01-23T04:56:07.000+00:00",
-    "journey" : "{}",
-    "displayName" : "displayName",
-    "selfUri" : "https://openapi-generator.tech",
-    "context" : "{}",
-    "modifiedDate" : "2000-01-23T04:56:07.000+00:00",
-    "description" : "description",
-    "isPositive" : true,
-    "id" : "id",
-    "isActive" : true,
-    "version" : 0
-  }, {
-    "associatedValueField" : "{}",
-    "createdDate" : "2000-01-23T04:56:07.000+00:00",
-    "journey" : "{}",
-    "displayName" : "displayName",
-    "selfUri" : "https://openapi-generator.tech",
-    "context" : "{}",
-    "modifiedDate" : "2000-01-23T04:56:07.000+00:00",
-    "description" : "description",
-    "isPositive" : true,
-    "id" : "id",
-    "isActive" : true,
-    "version" : 0
-  } ],
-  "firstUri" : "https://openapi-generator.tech",
-  "lastUri" : "https://openapi-generator.tech",
-  "selfUri" : "https://openapi-generator.tech",
-  "pageSize" : 0,
-  "nextUri" : "https://openapi-generator.tech",
-  "previousUri" : "https://openapi-generator.tech"
-}, statusCode=200}]
-     
-     - parameter pageNumber: (query) Page number (optional)
-     - parameter pageSize: (query) Page size (optional)
-     - parameter sortBy: (query) Field(s) to sort by. The response can be sorted by any first level property on the Outcome response. Prefix with &#39;-&#39; for descending (e.g. sortBy&#x3D;displayName,-createdDate). (optional)
-     - parameter outcomeIds: (query) IDs of outcomes to return. Use of this parameter is not compatible with pagination, sorting or querying. A maximum of 20 outcomes are allowed per request. (optional)
-     - parameter queryFields: (query) Outcome field(s) to query on. Requires &#39;queryValue&#39; to also be set. (optional)
-     - parameter queryValue: (query) Value to query on using fuzzy matching. Requires &#39;queryFields&#39; to also be set. (optional)
-
-     - returns: RequestBuilder<OutcomeListing> 
-     */
-    open class func getJourneyOutcomesWithRequestBuilder(pageNumber: Int? = nil, pageSize: Int? = nil, sortBy: String? = nil, outcomeIds: [String]? = nil, queryFields: [String]? = nil, queryValue: String? = nil) -> RequestBuilder<OutcomeListing> {        
-        let path = "/api/v2/journey/outcomes"
-        let URLString = PureCloudPlatformClientV2API.basePath + path
-        let body: Data? = nil
-        
-        var requestUrl = URLComponents(string: URLString)
-        requestUrl?.queryItems = APIHelper.mapValuesToQueryItems([
-            "pageNumber": pageNumber?.encodeToJSON(), 
-            "pageSize": pageSize?.encodeToJSON(), 
-            "sortBy": sortBy, 
-            "outcomeIds": outcomeIds, 
-            "queryFields": queryFields, 
-            "queryValue": queryValue
-        ])
-
-        let requestBuilder: RequestBuilder<OutcomeListing>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
-
-        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
-    }
-
-    
-    
-    /**
      Deprecated. Retrieve a single outcome predictor.
      
      - parameter predictorId: (path) ID of predictor 
@@ -3237,7 +2927,7 @@ open class JourneyAPI {
     /**
      Retrieve all segments.
      
-     - parameter sortBy: (query) Field(s) to sort by. The response can be sorted by any first level property on the Outcome response. Prefix with &#39;-&#39; for descending (e.g. sortBy&#x3D;displayName,-createdDate). (optional)
+     - parameter sortBy: (query) Field(s) to sort by. The response can be sorted by any first level property on the Segment response. Prefix with &#39;-&#39; for descending (e.g. sortBy&#x3D;displayName,-createdDate). (optional)
      - parameter pageSize: (query) Page size (optional)
      - parameter pageNumber: (query) Page number (optional)
      - parameter isActive: (query) Determines whether or not to show only active segments. (optional)
@@ -3316,7 +3006,7 @@ open class JourneyAPI {
   "previousUri" : "https://openapi-generator.tech"
 }, statusCode=200}]
      
-     - parameter sortBy: (query) Field(s) to sort by. The response can be sorted by any first level property on the Outcome response. Prefix with &#39;-&#39; for descending (e.g. sortBy&#x3D;displayName,-createdDate). (optional)
+     - parameter sortBy: (query) Field(s) to sort by. The response can be sorted by any first level property on the Segment response. Prefix with &#39;-&#39; for descending (e.g. sortBy&#x3D;displayName,-createdDate). (optional)
      - parameter pageSize: (query) Page size (optional)
      - parameter pageNumber: (query) Page number (optional)
      - parameter isActive: (query) Determines whether or not to show only active segments. (optional)
@@ -3731,12 +3421,14 @@ open class JourneyAPI {
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     }, {
       "elementId" : "elementId",
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     } ],
     "version" : 6,
@@ -3760,12 +3452,14 @@ open class JourneyAPI {
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     }, {
       "elementId" : "elementId",
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     } ],
     "version" : 6,
@@ -3956,12 +3650,14 @@ open class JourneyAPI {
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     }, {
       "elementId" : "elementId",
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     } ],
     "version" : 6,
@@ -3985,12 +3681,14 @@ open class JourneyAPI {
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     }, {
       "elementId" : "elementId",
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     } ],
     "version" : 6,
@@ -4129,12 +3827,14 @@ open class JourneyAPI {
     "displayLabel" : "displayLabel",
     "id" : "id",
     "attribute" : "attribute",
+    "isSecondaryAxis" : true,
     "aggregate" : "EventCount"
   }, {
     "elementId" : "elementId",
     "displayLabel" : "displayLabel",
     "id" : "id",
     "attribute" : "attribute",
+    "isSecondaryAxis" : true,
     "aggregate" : "EventCount"
   } ],
   "version" : 6,
@@ -4228,12 +3928,14 @@ open class JourneyAPI {
     "displayLabel" : "displayLabel",
     "id" : "id",
     "attribute" : "attribute",
+    "isSecondaryAxis" : true,
     "aggregate" : "EventCount"
   }, {
     "elementId" : "elementId",
     "displayLabel" : "displayLabel",
     "id" : "id",
     "attribute" : "attribute",
+    "isSecondaryAxis" : true,
     "aggregate" : "EventCount"
   } ],
   "version" : 6,
@@ -4801,12 +4503,14 @@ open class JourneyAPI {
         "displayLabel" : "displayLabel",
         "id" : "id",
         "attribute" : "attribute",
+        "isSecondaryAxis" : true,
         "aggregate" : "EventCount"
       }, {
         "elementId" : "elementId",
         "displayLabel" : "displayLabel",
         "id" : "id",
         "attribute" : "attribute",
+        "isSecondaryAxis" : true,
         "aggregate" : "EventCount"
       } ],
       "version" : 6,
@@ -4830,12 +4534,14 @@ open class JourneyAPI {
         "displayLabel" : "displayLabel",
         "id" : "id",
         "attribute" : "attribute",
+        "isSecondaryAxis" : true,
         "aggregate" : "EventCount"
       }, {
         "elementId" : "elementId",
         "displayLabel" : "displayLabel",
         "id" : "id",
         "attribute" : "attribute",
+        "isSecondaryAxis" : true,
         "aggregate" : "EventCount"
       } ],
       "version" : 6,
@@ -4911,12 +4617,14 @@ open class JourneyAPI {
         "displayLabel" : "displayLabel",
         "id" : "id",
         "attribute" : "attribute",
+        "isSecondaryAxis" : true,
         "aggregate" : "EventCount"
       }, {
         "elementId" : "elementId",
         "displayLabel" : "displayLabel",
         "id" : "id",
         "attribute" : "attribute",
+        "isSecondaryAxis" : true,
         "aggregate" : "EventCount"
       } ],
       "version" : 6,
@@ -4940,12 +4648,14 @@ open class JourneyAPI {
         "displayLabel" : "displayLabel",
         "id" : "id",
         "attribute" : "attribute",
+        "isSecondaryAxis" : true,
         "aggregate" : "EventCount"
       }, {
         "elementId" : "elementId",
         "displayLabel" : "displayLabel",
         "id" : "id",
         "attribute" : "attribute",
+        "isSecondaryAxis" : true,
         "aggregate" : "EventCount"
       } ],
       "version" : 6,
@@ -5081,6 +4791,92 @@ open class JourneyAPI {
         let requestUrl = URLComponents(string: URLString)
 
         let requestBuilder: RequestBuilder<DataRange>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
+    }
+
+    
+    public enum Days_getJourneyViewsEffortScores: Int { 
+        case _7 = 7
+        case _14 = 14
+        case _30 = 30
+        case _45 = 45
+    }
+    
+    
+    
+    public enum Band_getJourneyViewsEffortScores: String { 
+        case veryLow = "VeryLow"
+        case low = "Low"
+        case high = "High"
+        case veryHigh = "VeryHigh"
+        case all = "All"
+    }
+    
+    
+    /**
+     Get effort score data
+     
+     - parameter days: (query) Trailing window length, in days (window always includes today) (optional)
+     - parameter band: (query) Effort score band to filter by (optional)
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getJourneyViewsEffortScores(days: Days_getJourneyViewsEffortScores? = nil, band: Band_getJourneyViewsEffortScores? = nil, completion: @escaping ((_ data: EffortScoreResponse?,_ error: Error?) -> Void)) {
+        let requestBuilder = getJourneyViewsEffortScoresWithRequestBuilder(days: days, band: band)
+        requestBuilder.execute { (response: Response<EffortScoreResponse>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Get effort score data
+     - GET /api/v2/journey/views/effort/scores
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "dateWindowStart" : "2000-01-23",
+  "topFlowsByCustomer" : "{}",
+  "conversationCount" : 6,
+  "dateWindowEnd" : "2000-01-23",
+  "change" : "{}",
+  "effortScore" : 0,
+  "contributors" : "{}",
+  "bands" : "{}",
+  "topFlowsByConversation" : "{}",
+  "trends" : "{}",
+  "customerCount" : 1,
+  "customerBandRatio" : 5.962133916683182
+}, statusCode=200}]
+     
+     - parameter days: (query) Trailing window length, in days (window always includes today) (optional)
+     - parameter band: (query) Effort score band to filter by (optional)
+
+     - returns: RequestBuilder<EffortScoreResponse> 
+     */
+    open class func getJourneyViewsEffortScoresWithRequestBuilder(days: Days_getJourneyViewsEffortScores? = nil, band: Band_getJourneyViewsEffortScores? = nil) -> RequestBuilder<EffortScoreResponse> {        
+        let path = "/api/v2/journey/views/effort/scores"
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        var requestUrl = URLComponents(string: URLString)
+        requestUrl?.queryItems = APIHelper.mapValuesToQueryItems([
+            "days": days?.rawValue, 
+            "band": band?.rawValue
+        ])
+
+        let requestBuilder: RequestBuilder<EffortScoreResponse>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
 
         return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
     }
@@ -5663,37 +5459,10 @@ open class JourneyAPI {
   "endDate" : "2000-01-23T04:56:07.000+00:00",
   "displayName" : "displayName",
   "selfUri" : "https://openapi-generator.tech",
-  "weight" : 9,
-  "triggerWithOutcomePercentileConditions" : [ {
-    "fallbackPercentile" : 5.637377,
-    "maximumPercentile" : 5.962134,
-    "outcomeId" : "outcomeId"
-  }, {
-    "fallbackPercentile" : 5.637377,
-    "maximumPercentile" : 5.962134,
-    "outcomeId" : "outcomeId"
-  } ],
+  "weight" : 6,
   "isActive" : true,
   "version" : 0,
   "triggerWithSegments" : [ "triggerWithSegments", "triggerWithSegments" ],
-  "triggerWithOutcomeQuantileConditions" : [ {
-    "fallbackQuantileThreshold" : 7.0614014,
-    "outcomeId" : "outcomeId",
-    "maxQuantileThreshold" : 2.302136
-  }, {
-    "fallbackQuantileThreshold" : 7.0614014,
-    "outcomeId" : "outcomeId",
-    "maxQuantileThreshold" : 2.302136
-  } ],
-  "triggerWithOutcomeProbabilityConditions" : [ {
-    "probability" : 1.4658129,
-    "outcomeId" : "outcomeId",
-    "maximumProbability" : 6.0274563
-  }, {
-    "probability" : 1.4658129,
-    "outcomeId" : "outcomeId",
-    "maximumProbability" : 6.0274563
-  } ],
   "createdDate" : "2000-01-23T04:56:07.000+00:00",
   "triggerWithEventConditions" : [ {
     "streamType" : "Web",
@@ -5877,77 +5646,6 @@ open class JourneyAPI {
         let requestUrl = URLComponents(string: URLString)
 
         let requestBuilder: RequestBuilder<ExternalEventsConfiguration>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
-
-        return requestBuilder.init(method: "PATCH", url: requestUrl!, body: body)
-    }
-
-    
-    
-    
-    
-    /**
-     Deprecated. Update an outcome.
-     
-     - parameter outcomeId: (path) ID of the outcome. 
-     - parameter body: (body)  (optional)
-     - parameter completion: completion handler to receive the data and the error objects
-     */
-    open class func patchJourneyOutcome(outcomeId: String, body: PatchOutcome? = nil, completion: @escaping ((_ data: Outcome?,_ error: Error?) -> Void)) {
-        let requestBuilder = patchJourneyOutcomeWithRequestBuilder(outcomeId: outcomeId, body: body)
-        requestBuilder.execute { (response: Response<Outcome>?, error) -> Void in
-            do {
-                if let e = error {
-                    completion(nil, e)
-                } else if let r = response {
-                    try requestBuilder.decode(r)
-                    completion(response?.body, error)
-                } else {
-                    completion(nil, error)
-                }
-            } catch {
-                completion(nil, error)
-            }
-        }
-    }
-
-    /**
-     Deprecated. Update an outcome.
-     - PATCH /api/v2/journey/outcomes/{outcomeId}
-     - Journey Outcomes is being removed. See https://help.genesys.cloud/announcements/genesys-cloud/deprecation-journey-outcomes/
-     - OAuth:
-       - type: oauth2
-       - name: PureCloud OAuth
-     - examples: [{contentType=application/json, example={
-  "associatedValueField" : "{}",
-  "createdDate" : "2000-01-23T04:56:07.000+00:00",
-  "journey" : "{}",
-  "displayName" : "displayName",
-  "selfUri" : "https://openapi-generator.tech",
-  "context" : "{}",
-  "modifiedDate" : "2000-01-23T04:56:07.000+00:00",
-  "description" : "description",
-  "isPositive" : true,
-  "id" : "id",
-  "isActive" : true,
-  "version" : 0
-}, statusCode=200}]
-     
-     - parameter outcomeId: (path) ID of the outcome. 
-     - parameter body: (body)  (optional)
-
-     - returns: RequestBuilder<Outcome> 
-     */
-    open class func patchJourneyOutcomeWithRequestBuilder(outcomeId: String, body: PatchOutcome? = nil) -> RequestBuilder<Outcome> {        
-        var path = "/api/v2/journey/outcomes/{outcomeId}"
-        let outcomeIdPreEscape = "\(outcomeId)"
-        let outcomeIdPostEscape = outcomeIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
-        path = path.replacingOccurrences(of: "{outcomeId}", with: outcomeIdPostEscape, options: .literal, range: nil)
-        let URLString = PureCloudPlatformClientV2API.basePath + path
-        let body = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
-
-        let requestUrl = URLComponents(string: URLString)
-
-        let requestBuilder: RequestBuilder<Outcome>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
 
         return requestBuilder.init(method: "PATCH", url: requestUrl!, body: body)
     }
@@ -6628,37 +6326,10 @@ open class JourneyAPI {
   "endDate" : "2000-01-23T04:56:07.000+00:00",
   "displayName" : "displayName",
   "selfUri" : "https://openapi-generator.tech",
-  "weight" : 9,
-  "triggerWithOutcomePercentileConditions" : [ {
-    "fallbackPercentile" : 5.637377,
-    "maximumPercentile" : 5.962134,
-    "outcomeId" : "outcomeId"
-  }, {
-    "fallbackPercentile" : 5.637377,
-    "maximumPercentile" : 5.962134,
-    "outcomeId" : "outcomeId"
-  } ],
+  "weight" : 6,
   "isActive" : true,
   "version" : 0,
   "triggerWithSegments" : [ "triggerWithSegments", "triggerWithSegments" ],
-  "triggerWithOutcomeQuantileConditions" : [ {
-    "fallbackQuantileThreshold" : 7.0614014,
-    "outcomeId" : "outcomeId",
-    "maxQuantileThreshold" : 2.302136
-  }, {
-    "fallbackQuantileThreshold" : 7.0614014,
-    "outcomeId" : "outcomeId",
-    "maxQuantileThreshold" : 2.302136
-  } ],
-  "triggerWithOutcomeProbabilityConditions" : [ {
-    "probability" : 1.4658129,
-    "outcomeId" : "outcomeId",
-    "maximumProbability" : 6.0274563
-  }, {
-    "probability" : 1.4658129,
-    "outcomeId" : "outcomeId",
-    "maximumProbability" : 6.0274563
-  } ],
   "createdDate" : "2000-01-23T04:56:07.000+00:00",
   "triggerWithEventConditions" : [ {
     "streamType" : "Web",
@@ -7301,70 +6972,6 @@ open class JourneyAPI {
     
     
     /**
-     Deprecated. Create an outcome.
-     
-     - parameter body: (body)  (optional)
-     - parameter completion: completion handler to receive the data and the error objects
-     */
-    open class func postJourneyOutcomes(body: OutcomeRequest? = nil, completion: @escaping ((_ data: Outcome?,_ error: Error?) -> Void)) {
-        let requestBuilder = postJourneyOutcomesWithRequestBuilder(body: body)
-        requestBuilder.execute { (response: Response<Outcome>?, error) -> Void in
-            do {
-                if let e = error {
-                    completion(nil, e)
-                } else if let r = response {
-                    try requestBuilder.decode(r)
-                    completion(response?.body, error)
-                } else {
-                    completion(nil, error)
-                }
-            } catch {
-                completion(nil, error)
-            }
-        }
-    }
-
-    /**
-     Deprecated. Create an outcome.
-     - POST /api/v2/journey/outcomes
-     - Journey Outcomes is being removed. See https://help.genesys.cloud/announcements/genesys-cloud/deprecation-journey-outcomes/
-     - OAuth:
-       - type: oauth2
-       - name: PureCloud OAuth
-     - examples: [{contentType=application/json, example={
-  "associatedValueField" : "{}",
-  "createdDate" : "2000-01-23T04:56:07.000+00:00",
-  "journey" : "{}",
-  "displayName" : "displayName",
-  "selfUri" : "https://openapi-generator.tech",
-  "context" : "{}",
-  "modifiedDate" : "2000-01-23T04:56:07.000+00:00",
-  "description" : "description",
-  "isPositive" : true,
-  "id" : "id",
-  "isActive" : true,
-  "version" : 0
-}, statusCode=200}]
-     
-     - parameter body: (body)  (optional)
-
-     - returns: RequestBuilder<Outcome> 
-     */
-    open class func postJourneyOutcomesWithRequestBuilder(body: OutcomeRequest? = nil) -> RequestBuilder<Outcome> {        
-        let path = "/api/v2/journey/outcomes"
-        let URLString = PureCloudPlatformClientV2API.basePath + path
-        let body = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
-
-        let requestUrl = URLComponents(string: URLString)
-
-        let requestBuilder: RequestBuilder<Outcome>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
-
-        return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
-    }
-
-    
-    
-    /**
      Deprecated. Create an outcome predictor.
      
      - parameter body: (body)  (optional)
@@ -7672,12 +7279,14 @@ open class JourneyAPI {
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     }, {
       "elementId" : "elementId",
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     } ],
     "version" : 6,
@@ -7701,12 +7310,14 @@ open class JourneyAPI {
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     }, {
       "elementId" : "elementId",
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     } ],
     "version" : 6,
@@ -7836,12 +7447,14 @@ open class JourneyAPI {
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     }, {
       "elementId" : "elementId",
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     } ],
     "version" : 6,
@@ -7865,12 +7478,14 @@ open class JourneyAPI {
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     }, {
       "elementId" : "elementId",
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     } ],
     "version" : 6,
@@ -8184,12 +7799,14 @@ open class JourneyAPI {
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     }, {
       "elementId" : "elementId",
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     } ],
     "version" : 6,
@@ -8213,12 +7830,14 @@ open class JourneyAPI {
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     }, {
       "elementId" : "elementId",
       "displayLabel" : "displayLabel",
       "id" : "id",
       "attribute" : "attribute",
+      "isSecondaryAxis" : true,
       "aggregate" : "EventCount"
     } ],
     "version" : 6,

@@ -1457,6 +1457,38 @@ open class AnalyticsAPI {
   } ],
   "presenceDate" : "2000-01-23T04:56:07.000+00:00",
   "adherenceDate" : "2000-01-23T04:56:07.000+00:00",
+  "workitems" : [ {
+    "dateDue" : "2000-01-23T04:56:07.000+00:00",
+    "queueId" : "queueId",
+    "statusCategory" : "Open",
+    "priority" : 1,
+    "dateStatusChanged" : "2000-01-23T04:56:07.000+00:00",
+    "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+    "workbinId" : "workbinId",
+    "statusId" : "statusId",
+    "assignmentState" : "Unknown",
+    "dateExpires" : "2000-01-23T04:56:07.000+00:00",
+    "dateAssignmentStateChanged" : "2000-01-23T04:56:07.000+00:00",
+    "typeId" : "typeId",
+    "id" : "id",
+    "divisionId" : "divisionId"
+  }, {
+    "dateDue" : "2000-01-23T04:56:07.000+00:00",
+    "queueId" : "queueId",
+    "statusCategory" : "Open",
+    "priority" : 1,
+    "dateStatusChanged" : "2000-01-23T04:56:07.000+00:00",
+    "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+    "workbinId" : "workbinId",
+    "statusId" : "statusId",
+    "assignmentState" : "Unknown",
+    "dateExpires" : "2000-01-23T04:56:07.000+00:00",
+    "dateAssignmentStateChanged" : "2000-01-23T04:56:07.000+00:00",
+    "typeId" : "typeId",
+    "id" : "id",
+    "divisionId" : "divisionId"
+  } ],
+  "workitemCount" : 6,
   "adherenceState" : "InAdherence",
   "managerId" : "managerId",
   "routingStatus" : "UNKNOWN",
@@ -18088,6 +18120,8 @@ open class AnalyticsAPI {
         case adherencestate = "adherenceState"
         case scheduledactivitycategory = "scheduledActivityCategory"
         case actualactivitycategory = "actualActivityCategory"
+        case workitemstatuscategory = "workitemStatusCategory"
+        case workitemassignmentstate = "workitemAssignmentState"
     }
     
     /**
@@ -18164,6 +18198,13 @@ open class AnalyticsAPI {
     "count" : 5,
     "adherenceState" : "InAdherence"
   } ],
+  "workitemAssignmentStateCounts" : [ {
+    "assignmentState" : "Unknown",
+    "count" : 9
+  }, {
+    "assignmentState" : "Unknown",
+    "count" : 9
+  } ],
   "presenceCounts" : [ {
     "systemPresence" : "UNKNOWN",
     "count" : 6,
@@ -18172,6 +18213,13 @@ open class AnalyticsAPI {
     "systemPresence" : "UNKNOWN",
     "count" : 6,
     "organizationPresenceId" : "organizationPresenceId"
+  } ],
+  "workitemStatusCategoryCounts" : [ {
+    "count" : 7,
+    "statusCategory" : "Open"
+  }, {
+    "count" : 7,
+    "statusCategory" : "Open"
   } ]
 }, statusCode=200}]
      
@@ -18254,6 +18302,38 @@ open class AnalyticsAPI {
     } ],
     "presenceDate" : "2000-01-23T04:56:07.000+00:00",
     "adherenceDate" : "2000-01-23T04:56:07.000+00:00",
+    "workitems" : [ {
+      "dateDue" : "2000-01-23T04:56:07.000+00:00",
+      "queueId" : "queueId",
+      "statusCategory" : "Open",
+      "priority" : 1,
+      "dateStatusChanged" : "2000-01-23T04:56:07.000+00:00",
+      "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+      "workbinId" : "workbinId",
+      "statusId" : "statusId",
+      "assignmentState" : "Unknown",
+      "dateExpires" : "2000-01-23T04:56:07.000+00:00",
+      "dateAssignmentStateChanged" : "2000-01-23T04:56:07.000+00:00",
+      "typeId" : "typeId",
+      "id" : "id",
+      "divisionId" : "divisionId"
+    }, {
+      "dateDue" : "2000-01-23T04:56:07.000+00:00",
+      "queueId" : "queueId",
+      "statusCategory" : "Open",
+      "priority" : 1,
+      "dateStatusChanged" : "2000-01-23T04:56:07.000+00:00",
+      "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+      "workbinId" : "workbinId",
+      "statusId" : "statusId",
+      "assignmentState" : "Unknown",
+      "dateExpires" : "2000-01-23T04:56:07.000+00:00",
+      "dateAssignmentStateChanged" : "2000-01-23T04:56:07.000+00:00",
+      "typeId" : "typeId",
+      "id" : "id",
+      "divisionId" : "divisionId"
+    } ],
+    "workitemCount" : 6,
     "adherenceState" : "InAdherence",
     "managerId" : "managerId",
     "routingStatus" : "UNKNOWN",
@@ -18297,6 +18377,38 @@ open class AnalyticsAPI {
     } ],
     "presenceDate" : "2000-01-23T04:56:07.000+00:00",
     "adherenceDate" : "2000-01-23T04:56:07.000+00:00",
+    "workitems" : [ {
+      "dateDue" : "2000-01-23T04:56:07.000+00:00",
+      "queueId" : "queueId",
+      "statusCategory" : "Open",
+      "priority" : 1,
+      "dateStatusChanged" : "2000-01-23T04:56:07.000+00:00",
+      "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+      "workbinId" : "workbinId",
+      "statusId" : "statusId",
+      "assignmentState" : "Unknown",
+      "dateExpires" : "2000-01-23T04:56:07.000+00:00",
+      "dateAssignmentStateChanged" : "2000-01-23T04:56:07.000+00:00",
+      "typeId" : "typeId",
+      "id" : "id",
+      "divisionId" : "divisionId"
+    }, {
+      "dateDue" : "2000-01-23T04:56:07.000+00:00",
+      "queueId" : "queueId",
+      "statusCategory" : "Open",
+      "priority" : 1,
+      "dateStatusChanged" : "2000-01-23T04:56:07.000+00:00",
+      "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+      "workbinId" : "workbinId",
+      "statusId" : "statusId",
+      "assignmentState" : "Unknown",
+      "dateExpires" : "2000-01-23T04:56:07.000+00:00",
+      "dateAssignmentStateChanged" : "2000-01-23T04:56:07.000+00:00",
+      "typeId" : "typeId",
+      "id" : "id",
+      "divisionId" : "divisionId"
+    } ],
+    "workitemCount" : 6,
     "adherenceState" : "InAdherence",
     "managerId" : "managerId",
     "routingStatus" : "UNKNOWN",
@@ -19988,7 +20100,7 @@ open class AnalyticsAPI {
        - type: oauth2
        - name: PureCloud OAuth
      - examples: [{contentType=application/json, example={
-  "totalHits" : 5,
+  "totalHits" : 6,
   "conversations" : [ {
     "conversationStart" : "2000-01-23T04:56:07.000+00:00",
     "mediaStatsMinConversationMos" : 0.8008281904610115,
@@ -21946,34 +22058,34 @@ open class AnalyticsAPI {
   } ],
   "aggregations" : [ {
     "metric" : "metric",
-    "count" : 0,
+    "count" : 2,
     "type" : "termFrequency",
     "dimension" : "dimension",
     "results" : [ {
       "count" : 6,
-      "lt" : 5.962133916683182,
-      "gte" : 1.4658129805029452,
+      "lt" : 5.944895607614016,
+      "gte" : 6.878052220127876,
       "value" : "value"
     }, {
       "count" : 6,
-      "lt" : 5.962133916683182,
-      "gte" : 1.4658129805029452,
+      "lt" : 5.944895607614016,
+      "gte" : 6.878052220127876,
       "value" : "value"
     } ]
   }, {
     "metric" : "metric",
-    "count" : 0,
+    "count" : 2,
     "type" : "termFrequency",
     "dimension" : "dimension",
     "results" : [ {
       "count" : 6,
-      "lt" : 5.962133916683182,
-      "gte" : 1.4658129805029452,
+      "lt" : 5.944895607614016,
+      "gte" : 6.878052220127876,
       "value" : "value"
     }, {
       "count" : 6,
-      "lt" : 5.962133916683182,
-      "gte" : 1.4658129805029452,
+      "lt" : 5.944895607614016,
+      "gte" : 6.878052220127876,
       "value" : "value"
     } ]
   } ]
@@ -29997,34 +30109,34 @@ open class AnalyticsAPI {
   } ],
   "aggregations" : [ {
     "metric" : "metric",
-    "count" : 0,
+    "count" : 2,
     "type" : "termFrequency",
     "dimension" : "dimension",
     "results" : [ {
       "count" : 6,
-      "lt" : 5.962133916683182,
-      "gte" : 1.4658129805029452,
+      "lt" : 5.944895607614016,
+      "gte" : 6.878052220127876,
       "value" : "value"
     }, {
       "count" : 6,
-      "lt" : 5.962133916683182,
-      "gte" : 1.4658129805029452,
+      "lt" : 5.944895607614016,
+      "gte" : 6.878052220127876,
       "value" : "value"
     } ]
   }, {
     "metric" : "metric",
-    "count" : 0,
+    "count" : 2,
     "type" : "termFrequency",
     "dimension" : "dimension",
     "results" : [ {
       "count" : 6,
-      "lt" : 5.962133916683182,
-      "gte" : 1.4658129805029452,
+      "lt" : 5.944895607614016,
+      "gte" : 6.878052220127876,
       "value" : "value"
     }, {
       "count" : 6,
-      "lt" : 5.962133916683182,
-      "gte" : 1.4658129805029452,
+      "lt" : 5.944895607614016,
+      "gte" : 6.878052220127876,
       "value" : "value"
     } ]
   } ]

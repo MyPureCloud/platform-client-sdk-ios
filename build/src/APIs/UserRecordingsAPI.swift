@@ -1414,7 +1414,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -1425,7 +1426,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -1453,7 +1455,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -1464,7 +1467,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -3020,6 +3024,7 @@ open class UserRecordingsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -3551,6 +3556,7 @@ open class UserRecordingsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -4294,7 +4300,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -4305,7 +4312,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -4333,7 +4341,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -4344,7 +4353,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -5900,6 +5910,7 @@ open class UserRecordingsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -6431,6 +6442,7 @@ open class UserRecordingsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -8281,7 +8293,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -8292,7 +8305,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -8320,7 +8334,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -8331,7 +8346,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -9887,6 +9903,7 @@ open class UserRecordingsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -10418,6 +10435,7 @@ open class UserRecordingsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -11161,7 +11179,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -11172,7 +11191,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -11200,7 +11220,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -11211,7 +11232,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -12767,6 +12789,7 @@ open class UserRecordingsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -13298,6 +13321,7 @@ open class UserRecordingsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -15398,7 +15422,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -15409,7 +15434,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -15437,7 +15463,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -15448,7 +15475,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -17004,6 +17032,7 @@ open class UserRecordingsAPI {
               "selfUri" : "https://openapi-generator.tech",
               "contextId" : "contextId",
               "published" : true,
+              "evaluationFormType" : "Traditional",
               "division" : "{}",
               "publishedVersions" : "{}",
               "aiScoring" : "{}",
@@ -17535,6 +17564,7 @@ open class UserRecordingsAPI {
           "neverRelease" : true,
           "createdDate" : "2000-01-23T04:56:07.000+00:00",
           "agentHasRead" : true,
+          "systemSubmitted" : true,
           "conversationDate" : "2000-01-23T04:56:07.000+00:00",
           "aiScoring" : "{}",
           "name" : "name",
@@ -18278,7 +18308,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -18289,7 +18320,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -18317,7 +18349,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -18328,7 +18361,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -19884,6 +19918,7 @@ open class UserRecordingsAPI {
               "selfUri" : "https://openapi-generator.tech",
               "contextId" : "contextId",
               "published" : true,
+              "evaluationFormType" : "Traditional",
               "division" : "{}",
               "publishedVersions" : "{}",
               "aiScoring" : "{}",
@@ -20415,6 +20450,7 @@ open class UserRecordingsAPI {
           "neverRelease" : true,
           "createdDate" : "2000-01-23T04:56:07.000+00:00",
           "agentHasRead" : true,
+          "systemSubmitted" : true,
           "conversationDate" : "2000-01-23T04:56:07.000+00:00",
           "aiScoring" : "{}",
           "name" : "name",
@@ -22265,7 +22301,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -22276,7 +22313,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -22304,7 +22342,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -22315,7 +22354,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -23871,6 +23911,7 @@ open class UserRecordingsAPI {
               "selfUri" : "https://openapi-generator.tech",
               "contextId" : "contextId",
               "published" : true,
+              "evaluationFormType" : "Traditional",
               "division" : "{}",
               "publishedVersions" : "{}",
               "aiScoring" : "{}",
@@ -24402,6 +24443,7 @@ open class UserRecordingsAPI {
           "neverRelease" : true,
           "createdDate" : "2000-01-23T04:56:07.000+00:00",
           "agentHasRead" : true,
+          "systemSubmitted" : true,
           "conversationDate" : "2000-01-23T04:56:07.000+00:00",
           "aiScoring" : "{}",
           "name" : "name",
@@ -25145,7 +25187,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -25156,7 +25199,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -25184,7 +25228,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -25195,7 +25240,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -26751,6 +26797,7 @@ open class UserRecordingsAPI {
               "selfUri" : "https://openapi-generator.tech",
               "contextId" : "contextId",
               "published" : true,
+              "evaluationFormType" : "Traditional",
               "division" : "{}",
               "publishedVersions" : "{}",
               "aiScoring" : "{}",
@@ -27282,6 +27329,7 @@ open class UserRecordingsAPI {
           "neverRelease" : true,
           "createdDate" : "2000-01-23T04:56:07.000+00:00",
           "agentHasRead" : true,
+          "systemSubmitted" : true,
           "conversationDate" : "2000-01-23T04:56:07.000+00:00",
           "aiScoring" : "{}",
           "name" : "name",
@@ -29223,7 +29271,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -29234,7 +29283,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -29262,7 +29312,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -29273,7 +29324,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -30829,6 +30881,7 @@ open class UserRecordingsAPI {
               "selfUri" : "https://openapi-generator.tech",
               "contextId" : "contextId",
               "published" : true,
+              "evaluationFormType" : "Traditional",
               "division" : "{}",
               "publishedVersions" : "{}",
               "aiScoring" : "{}",
@@ -31360,6 +31413,7 @@ open class UserRecordingsAPI {
           "neverRelease" : true,
           "createdDate" : "2000-01-23T04:56:07.000+00:00",
           "agentHasRead" : true,
+          "systemSubmitted" : true,
           "conversationDate" : "2000-01-23T04:56:07.000+00:00",
           "aiScoring" : "{}",
           "name" : "name",
@@ -32103,7 +32157,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -32114,7 +32169,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -32142,7 +32198,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -32153,7 +32210,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -33709,6 +33767,7 @@ open class UserRecordingsAPI {
               "selfUri" : "https://openapi-generator.tech",
               "contextId" : "contextId",
               "published" : true,
+              "evaluationFormType" : "Traditional",
               "division" : "{}",
               "publishedVersions" : "{}",
               "aiScoring" : "{}",
@@ -34240,6 +34299,7 @@ open class UserRecordingsAPI {
           "neverRelease" : true,
           "createdDate" : "2000-01-23T04:56:07.000+00:00",
           "agentHasRead" : true,
+          "systemSubmitted" : true,
           "conversationDate" : "2000-01-23T04:56:07.000+00:00",
           "aiScoring" : "{}",
           "name" : "name",
@@ -36090,7 +36150,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -36101,7 +36162,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -36129,7 +36191,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -36140,7 +36203,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -37696,6 +37760,7 @@ open class UserRecordingsAPI {
               "selfUri" : "https://openapi-generator.tech",
               "contextId" : "contextId",
               "published" : true,
+              "evaluationFormType" : "Traditional",
               "division" : "{}",
               "publishedVersions" : "{}",
               "aiScoring" : "{}",
@@ -38227,6 +38292,7 @@ open class UserRecordingsAPI {
           "neverRelease" : true,
           "createdDate" : "2000-01-23T04:56:07.000+00:00",
           "agentHasRead" : true,
+          "systemSubmitted" : true,
           "conversationDate" : "2000-01-23T04:56:07.000+00:00",
           "aiScoring" : "{}",
           "name" : "name",
@@ -38970,7 +39036,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -38981,7 +39048,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -39009,7 +39077,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               }, {
                 "answerId" : "answerId",
                 "failedKillQuestion" : true,
@@ -39020,7 +39089,8 @@ open class UserRecordingsAPI {
                 "multipleSelectQuestionOptionScores" : [ null, null ],
                 "markedNA" : true,
                 "aiAnswer" : "{}",
-                "assistedAnswerId" : "assistedAnswerId"
+                "assistedAnswerId" : "assistedAnswerId",
+                "automatedAnswer" : "{}"
               } ],
               "questionGroupId" : "questionGroupId",
               "totalScore" : 9.36931,
@@ -40576,6 +40646,7 @@ open class UserRecordingsAPI {
               "selfUri" : "https://openapi-generator.tech",
               "contextId" : "contextId",
               "published" : true,
+              "evaluationFormType" : "Traditional",
               "division" : "{}",
               "publishedVersions" : "{}",
               "aiScoring" : "{}",
@@ -41107,6 +41178,7 @@ open class UserRecordingsAPI {
           "neverRelease" : true,
           "createdDate" : "2000-01-23T04:56:07.000+00:00",
           "agentHasRead" : true,
+          "systemSubmitted" : true,
           "conversationDate" : "2000-01-23T04:56:07.000+00:00",
           "aiScoring" : "{}",
           "name" : "name",
@@ -43171,7 +43243,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -43182,7 +43255,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -43210,7 +43284,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -43221,7 +43296,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -44777,6 +44853,7 @@ open class UserRecordingsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -45308,6 +45385,7 @@ open class UserRecordingsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -46051,7 +46129,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -46062,7 +46141,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -46090,7 +46170,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -46101,7 +46182,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -47657,6 +47739,7 @@ open class UserRecordingsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -48188,6 +48271,7 @@ open class UserRecordingsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -50038,7 +50122,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -50049,7 +50134,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -50077,7 +50163,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -50088,7 +50175,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -51644,6 +51732,7 @@ open class UserRecordingsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -52175,6 +52264,7 @@ open class UserRecordingsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -52918,7 +53008,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -52929,7 +53020,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -52957,7 +53049,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -52968,7 +53061,8 @@ open class UserRecordingsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -54524,6 +54618,7 @@ open class UserRecordingsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -55055,6 +55150,7 @@ open class UserRecordingsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",

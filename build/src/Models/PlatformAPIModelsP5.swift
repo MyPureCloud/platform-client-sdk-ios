@@ -2782,6 +2782,10 @@ public class AnalyticsAgentStateAgentResponse: Codable {
         case unknown = "Unknown"
     }
 
+
+
+
+
     /** User Id - only returned if division is covered by agentStateNames permission */
     public var userId: String?
     /** Division Id */
@@ -2822,8 +2826,12 @@ public class AnalyticsAgentStateAgentResponse: Codable {
     public var scheduledActivityCategory: ScheduledActivityCategory?
     /** The user's actual activity category */
     public var actualActivityCategory: ActualActivityCategory?
+    /** The count of workitems assigned to the user */
+    public var workitemCount: Int?
+    /** List of workitems assigned to the user */
+    public var workitems: [AnalyticsAgentStateAgentWorkitemResult]?
 
-    public init(userId: String?, divisionId: String?, userName: String?, managerId: String?, sessionCount: Int?, sessions: [AnalyticsAgentStateAgentSessionResult]?, systemPresence: SystemPresence?, organizationPresenceId: String?, presenceDate: Date?, routingStatus: RoutingStatus?, routingStatusDate: Date?, isOutOfOffice: Bool?, managementUnitId: String?, businessUnitId: String?, adherenceState: AdherenceState?, adherenceImpact: AdherenceImpact?, adherenceDate: Date?, scheduledActivityCodeId: String?, scheduledActivityCategory: ScheduledActivityCategory?, actualActivityCategory: ActualActivityCategory?) {
+    public init(userId: String?, divisionId: String?, userName: String?, managerId: String?, sessionCount: Int?, sessions: [AnalyticsAgentStateAgentSessionResult]?, systemPresence: SystemPresence?, organizationPresenceId: String?, presenceDate: Date?, routingStatus: RoutingStatus?, routingStatusDate: Date?, isOutOfOffice: Bool?, managementUnitId: String?, businessUnitId: String?, adherenceState: AdherenceState?, adherenceImpact: AdherenceImpact?, adherenceDate: Date?, scheduledActivityCodeId: String?, scheduledActivityCategory: ScheduledActivityCategory?, actualActivityCategory: ActualActivityCategory?, workitemCount: Int?, workitems: [AnalyticsAgentStateAgentWorkitemResult]?) {
         self.userId = userId
         self.divisionId = divisionId
         self.userName = userName
@@ -2844,6 +2852,8 @@ public class AnalyticsAgentStateAgentResponse: Codable {
         self.scheduledActivityCodeId = scheduledActivityCodeId
         self.scheduledActivityCategory = scheduledActivityCategory
         self.actualActivityCategory = actualActivityCategory
+        self.workitemCount = workitemCount
+        self.workitems = workitems
     }
 
 
@@ -6446,6 +6456,35 @@ public class AuthzGrantPolicy: Codable {
 
 
 
+public class AutomatedAnswer: Codable {
+
+
+
+    public enum ModelType: String, Codable { 
+        case highestScoring = "HighestScoring"
+        case notApplicable = "NotApplicable"
+        case aiScoring = "AiScoring"
+        case evaluationAssistance = "EvaluationAssistance"
+        case lowestScoring = "LowestScoring"
+        case userDefined = "UserDefined"
+    }
+
+    /** Answer ID automatically selected by the system */
+    public var answerId: String?
+    /** Answer type automatically selected by the system */
+    public var type: ModelType?
+
+    public init(answerId: String?, type: ModelType?) {
+        self.answerId = answerId
+        self.type = type
+    }
+
+
+}
+
+
+
+
 public class AutomaticTimeZoneMappingSettings: Codable {
 
 
@@ -9925,6 +9964,160 @@ public class CampaignBusinessCategoryMetrics: Codable {
 
 
 
+public class CampaignDiagnosticCurrentState: Codable {
+
+
+
+
+
+
+
+    public enum CampaignStatus: String, Codable { 
+        case on = "on"
+        case stopping = "stopping"
+        case off = "off"
+        case complete = "complete"
+        case invalid = "invalid"
+        case forcedOff = "forced_off"
+        case forcedStopping = "forced_stopping"
+    }
+
+    public enum DialingMode: String, Codable { 
+        case agentless = "agentless"
+        case preview = "preview"
+        case power = "power"
+        case predictive = "predictive"
+        case progressive = "progressive"
+        case external = "external"
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /** The campaign for which this is the current diagnostic state */
+    public var campaign: AddressableEntityRef?
+    /** The timestamp when this state was captured. Date time is represented as an ISO-8601 string. For example: yyyy-MM-ddTHH:mm:ss[.mmm]Z */
+    public var date: Date?
+    /** The division this campaign belongs to */
+    public var division: AddressableEntityRef?
+    /** The current status of the campaign */
+    public var campaignStatus: CampaignStatus?
+    /** The dialing mode of the campaign */
+    public var dialingMode: DialingMode?
+    /** Whether this campaign is set to always run */
+    public var alwaysRunning: Bool?
+    /** The configured abandon rate for this campaign */
+    public var configuredAbandonRate: Double?
+    /** Whether the campaign is executed by Schedule */
+    public var inSchedule: Bool?
+    /** Whether the campaign is part of a sequence */
+    public var inSequence: Bool?
+    /** Whether the campaign is waiting for agents */
+    public var waitingForAgents: Bool?
+    /** Whether the campaign is waiting for contacts */
+    public var waitingForContacts: Bool?
+    /** Whether the campaign is waiting for lines */
+    public var waitingForLines: Bool?
+    /** Whether the campaign is at the warning threshold for calls per second */
+    public var warnThresholdCPS: Bool?
+    /** Whether the campaign triggered the max calls per agent alarm */
+    public var warnMaxCallsPerAgentAlarm: Bool?
+    /** The configured calls per agent for this campaign */
+    public var configuredCallsPerAgent: Double?
+    /** Whether the contact list is shared across campaigns */
+    public var sharedList: Bool?
+    /** Operational alert for this campaign is ON */
+    public var operationalAlert: Bool?
+    /** Configuration alert for this campaign is ON */
+    public var configurationAlert: Bool?
+    /** Relative weight of this campaign in dynamic line balancing */
+    public var relativeWeight: Int?
+    /** The number of outbound lines to be concurrently dialed */
+    public var outboundLineCount: Int?
+    /** Structured validation results categorized into informational messages, operational alerts, and configuration alerts */
+    public var validationReport: CampaignDiagnosticValidationReport?
+
+    public init(campaign: AddressableEntityRef?, date: Date?, division: AddressableEntityRef?, campaignStatus: CampaignStatus?, dialingMode: DialingMode?, alwaysRunning: Bool?, configuredAbandonRate: Double?, inSchedule: Bool?, inSequence: Bool?, waitingForAgents: Bool?, waitingForContacts: Bool?, waitingForLines: Bool?, warnThresholdCPS: Bool?, warnMaxCallsPerAgentAlarm: Bool?, configuredCallsPerAgent: Double?, sharedList: Bool?, operationalAlert: Bool?, configurationAlert: Bool?, relativeWeight: Int?, outboundLineCount: Int?, validationReport: CampaignDiagnosticValidationReport?) {
+        self.campaign = campaign
+        self.date = date
+        self.division = division
+        self.campaignStatus = campaignStatus
+        self.dialingMode = dialingMode
+        self.alwaysRunning = alwaysRunning
+        self.configuredAbandonRate = configuredAbandonRate
+        self.inSchedule = inSchedule
+        self.inSequence = inSequence
+        self.waitingForAgents = waitingForAgents
+        self.waitingForContacts = waitingForContacts
+        self.waitingForLines = waitingForLines
+        self.warnThresholdCPS = warnThresholdCPS
+        self.warnMaxCallsPerAgentAlarm = warnMaxCallsPerAgentAlarm
+        self.configuredCallsPerAgent = configuredCallsPerAgent
+        self.sharedList = sharedList
+        self.operationalAlert = operationalAlert
+        self.configurationAlert = configurationAlert
+        self.relativeWeight = relativeWeight
+        self.outboundLineCount = outboundLineCount
+        self.validationReport = validationReport
+    }
+
+
+}
+
+
+
+
+public class CampaignDiagnosticUserParam: Codable {
+
+
+
+
+
+    /** Parameter name */
+    public var key: String?
+    /** Parameter value */
+    public var value: String?
+
+    public init(key: String?, value: String?) {
+        self.key = key
+        self.value = value
+    }
+
+
+}
+
+
+
+
 public class CampaignDiagnosticWindow: Codable {
 
     public enum State: String, Codable { 
@@ -11112,6 +11305,8 @@ public class CaseQueryJobSort: Codable {
         case datecreated = "dateCreated"
         case datemodified = "dateModified"
         case datedue = "dateDue"
+        case datedueplanned = "dateDuePlanned"
+        case datedueplanneddeviationseconds = "dateDuePlannedDeviationSeconds"
         case priority = "priority"
     }
 
@@ -16641,6 +16836,7 @@ public class ConversationMessageMetadataContent: Codable {
         case roadsideAssistance = "RoadsideAssistance"
         case richLink = "RichLink"
         case notificationResponse = "NotificationResponse"
+        case survey = "Survey"
         case unknown = "Unknown"
     }
 
@@ -17113,6 +17309,7 @@ public class ConversationScriptSuggestionsTopicScriptSuggestionEvent: Codable {
         case conversationEnd = "ConversationEnd"
         case intent = "Intent"
         case sentiment = "Sentiment"
+        case consultJoin = "ConsultJoin"
     }
 
     public enum EngagementType: String, Codable { 
@@ -23082,6 +23279,62 @@ public class EffectiveConfiguration: Codable {
         self.name = name
         self.notes = notes
         self.credentials = credentials
+    }
+
+
+}
+
+
+
+/** Effort driver contribution percentages that sum to 100 */
+
+public class EffortScoreContributors: Codable {
+
+
+
+
+
+
+
+
+
+    /** Percentage contribution of elapsed time to effort */
+    public var elapsedTime: Double?
+    /** Percentage contribution of wait time to effort */
+    public var waitTime: Double?
+    /** Percentage contribution of wasted effort */
+    public var wastedEffort: Double?
+    /** Percentage contribution of switches and transfers to effort */
+    public var switchTransfers: Double?
+
+    public init(elapsedTime: Double?, waitTime: Double?, wastedEffort: Double?, switchTransfers: Double?) {
+        self.elapsedTime = elapsedTime
+        self.waitTime = waitTime
+        self.wastedEffort = wastedEffort
+        self.switchTransfers = switchTransfers
+    }
+
+
+}
+
+
+
+/** Per-day effort score trends for the filtered window with dates and score aligned by position */
+
+public class EffortScoreTrends: Codable {
+
+
+
+
+
+    /** Dates for each day in the filtered window */
+    public var dates: [Date]?
+    /** Per-day average effort score */
+    public var score: [Int]?
+
+    public init(dates: [Date]?, score: [Int]?) {
+        self.dates = dates
+        self.score = score
     }
 
 
@@ -35736,6 +35989,62 @@ public class MetadataDocumentation: Codable {
 
 
 
+public class MeteredAppUsageCreate: Codable {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /** The globally unique identifier for the object. */
+    public var _id: String?
+    public var name: String?
+    /** The ID of the app. */
+    public var appId: String?
+    /** The quantity of this usage entry. */
+    public var usageQuantity: Double?
+    /** The date when this usage occurred. Date time is represented as an ISO-8601 string. For example: yyyy-MM-ddTHH:mm:ss[.mmm]Z */
+    public var dateOccurred: Date?
+    /** A confirmation value assigned to this request for use in debugging or dispute settlement. */
+    public var confirmation: String?
+    /** The URI for this object */
+    public var selfUri: String?
+
+    public init(_id: String?, name: String?, appId: String?, usageQuantity: Double?, dateOccurred: Date?, confirmation: String?, selfUri: String?) {
+        self._id = _id
+        self.name = name
+        self.appId = appId
+        self.usageQuantity = usageQuantity
+        self.dateOccurred = dateOccurred
+        self.confirmation = confirmation
+        self.selfUri = selfUri
+    }
+
+    public enum CodingKeys: String, CodingKey { 
+        case _id = "id"
+        case name
+        case appId
+        case usageQuantity
+        case dateOccurred
+        case confirmation
+        case selfUri
+    }
+
+
+}
+
+
+
+
 public class MeteredAssignmentByAgent: Codable {
 
 
@@ -38437,34 +38746,6 @@ public class OutboundRouteBaseEntityListing: Codable {
 
 
 
-/** A subset of the Journey System's tracked customer session data at a point-in-time (for external linkage and internal usage/context) */
-
-public class QueueConversationCallbackEventTopicJourneyCustomerSession: Codable {
-
-
-
-
-
-    /** An ID of a Customer/User's session within the Journey System at a point-in-time */
-    public var _id: String?
-    /** The type of the Customer/User's session within the Journey System (e.g. web, app) */
-    public var type: String?
-
-    public init(_id: String?, type: String?) {
-        self._id = _id
-        self.type = type
-    }
-
-    public enum CodingKeys: String, CodingKey { 
-        case _id = "id"
-        case type
-    }
-
-
-}
-
-
-
 
 public class QueueConversationCallbackEventTopicScoredAgent: Codable {
 
@@ -39279,105 +39560,6 @@ public class QueueConversationEventTopicChat: Codable {
         case afterCallWork
         case afterCallWorkRequired
         case queueMediaSettings
-    }
-
-
-}
-
-
-
-/** Silent Call timeout configuration. */
-
-public class QueueConversationEventTopicDispositionSilentCallTimeout: Codable {
-
-
-
-
-
-
-
-    /** Configured Silent Call timeout value. */
-    public var timeoutMs: Int64?
-    /** Timer start time, measured in epoch milliseconds. */
-    public var timerStartTime: Double?
-    /** Timer end time, measured in epoch milliseconds. */
-    public var timerEndTime: Double?
-
-    public init(timeoutMs: Int64?, timerStartTime: Double?, timerEndTime: Double?) {
-        self.timeoutMs = timeoutMs
-        self.timerStartTime = timerStartTime
-        self.timerEndTime = timerEndTime
-    }
-
-
-}
-
-
-
-
-public class QueueConversationEventTopicDivisionEntityRef: Codable {
-
-
-
-
-
-
-
-    public var _id: String?
-    public var selfUri: String?
-    /** The time the entity division was last updated. */
-    public var dateDivisionUpdated: Date?
-
-    public init(_id: String?, selfUri: String?, dateDivisionUpdated: Date?) {
-        self._id = _id
-        self.selfUri = selfUri
-        self.dateDivisionUpdated = dateDivisionUpdated
-    }
-
-    public enum CodingKeys: String, CodingKey { 
-        case _id = "id"
-        case selfUri
-        case dateDivisionUpdated
-    }
-
-
-}
-
-
-
-
-public class SharedResponse: Codable {
-
-
-
-
-
-
-
-
-
-
-
-    public var _id: String?
-    public var downloadUri: String?
-    public var viewUri: String?
-    public var document: Document?
-    public var share: Share?
-
-    public init(_id: String?, downloadUri: String?, viewUri: String?, document: Document?, share: Share?) {
-        self._id = _id
-        self.downloadUri = downloadUri
-        self.viewUri = viewUri
-        self.document = document
-        self.share = share
-    }
-
-    public enum CodingKeys: String, CodingKey { 
-        case _id = "id"
-        case downloadUri
-        case viewUri
-        case document
-        case share
     }
 
 
@@ -41434,6 +41616,93 @@ public class QueueConversationCallbackEventTopicJourneyCustomer: Codable {
     public enum CodingKeys: String, CodingKey { 
         case _id = "id"
         case idType
+    }
+
+
+}
+
+
+
+/** A subset of the Journey System's tracked customer session data at a point-in-time (for external linkage and internal usage/context) */
+
+public class QueueConversationCallbackEventTopicJourneyCustomerSession: Codable {
+
+
+
+
+
+    /** An ID of a Customer/User's session within the Journey System at a point-in-time */
+    public var _id: String?
+    /** The type of the Customer/User's session within the Journey System (e.g. web, app) */
+    public var type: String?
+
+    public init(_id: String?, type: String?) {
+        self._id = _id
+        self.type = type
+    }
+
+    public enum CodingKeys: String, CodingKey { 
+        case _id = "id"
+        case type
+    }
+
+
+}
+
+
+
+/** Silent Call timeout configuration. */
+
+public class QueueConversationEventTopicDispositionSilentCallTimeout: Codable {
+
+
+
+
+
+
+
+    /** Configured Silent Call timeout value. */
+    public var timeoutMs: Int64?
+    /** Timer start time, measured in epoch milliseconds. */
+    public var timerStartTime: Double?
+    /** Timer end time, measured in epoch milliseconds. */
+    public var timerEndTime: Double?
+
+    public init(timeoutMs: Int64?, timerStartTime: Double?, timerEndTime: Double?) {
+        self.timeoutMs = timeoutMs
+        self.timerStartTime = timerStartTime
+        self.timerEndTime = timerEndTime
+    }
+
+
+}
+
+
+
+
+public class QueueConversationEventTopicDivisionEntityRef: Codable {
+
+
+
+
+
+
+
+    public var _id: String?
+    public var selfUri: String?
+    /** The time the entity division was last updated. */
+    public var dateDivisionUpdated: Date?
+
+    public init(_id: String?, selfUri: String?, dateDivisionUpdated: Date?) {
+        self._id = _id
+        self.selfUri = selfUri
+        self.dateDivisionUpdated = dateDivisionUpdated
+    }
+
+    public enum CodingKeys: String, CodingKey { 
+        case _id = "id"
+        case selfUri
+        case dateDivisionUpdated
     }
 
 
@@ -48666,6 +48935,46 @@ public class SharedEntity: Codable {
 
 
 
+public class SharedResponse: Codable {
+
+
+
+
+
+
+
+
+
+
+
+    public var _id: String?
+    public var downloadUri: String?
+    public var viewUri: String?
+    public var document: Document?
+    public var share: Share?
+
+    public init(_id: String?, downloadUri: String?, viewUri: String?, document: Document?, share: Share?) {
+        self._id = _id
+        self.downloadUri = downloadUri
+        self.viewUri = viewUri
+        self.document = document
+        self.share = share
+    }
+
+    public enum CodingKeys: String, CodingKey { 
+        case _id = "id"
+        case downloadUri
+        case viewUri
+        case document
+        case share
+    }
+
+
+}
+
+
+
+
 public class ShiftTradeActivityPreviewResponse: Codable {
 
 
@@ -50597,6 +50906,58 @@ public class SummarySettingEntityListing: Codable {
     public var pageCount: Int?
 
     public init(entities: [SummarySetting]?, pageSize: Int?, pageNumber: Int?, total: Int64?, nextUri: String?, previousUri: String?, lastUri: String?, firstUri: String?, selfUri: String?, pageCount: Int?) {
+        self.entities = entities
+        self.pageSize = pageSize
+        self.pageNumber = pageNumber
+        self.total = total
+        self.nextUri = nextUri
+        self.previousUri = previousUri
+        self.lastUri = lastUri
+        self.firstUri = firstUri
+        self.selfUri = selfUri
+        self.pageCount = pageCount
+    }
+
+
+}
+
+
+
+
+public class SummarySettingsList: Codable {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    public var entities: [SummarySettingsListItem]?
+    public var pageSize: Int?
+    public var pageNumber: Int?
+    public var total: Int64?
+    public var nextUri: String?
+    public var previousUri: String?
+    public var lastUri: String?
+    public var firstUri: String?
+    public var selfUri: String?
+    public var pageCount: Int?
+
+    public init(entities: [SummarySettingsListItem]?, pageSize: Int?, pageNumber: Int?, total: Int64?, nextUri: String?, previousUri: String?, lastUri: String?, firstUri: String?, selfUri: String?, pageCount: Int?) {
         self.entities = entities
         self.pageSize = pageSize
         self.pageNumber = pageNumber

@@ -12,7 +12,10 @@
 | **userOrder** | **String** | Search user order direction; default to asc | [optional] |
 | **sessionOrderBy** | **String** | Search session order dimension names; default to segmentStart | [optional] |
 | **sessionOrder** | **String** | Search session order direction; default to asc | [optional] |
+| **workitemFilter** | [**AgentStateWorkitemFilter**](AgentStateWorkitemFilter) | Filters that target workitem-level data | [optional] |
+| **workitemOrderBy** | **String** | Search workitem order dimension names; default to dateCreated | [optional] |
+| **workitemOrder** | **String** | Search workitem order direction; default to asc | [optional] |
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

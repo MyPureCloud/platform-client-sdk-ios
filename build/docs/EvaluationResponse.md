@@ -47,8 +47,9 @@
 | **evaluationContextId** | **String** | The shared id for different versions of an evaluation | [optional] |
 | **retractedEvaluation** | [**EvaluationReference**](EvaluationReference) | The previous evaluation version | [optional] |
 | **aiScoring** | [**AiScoring**](AiScoring) | AI scoring details for the evaluation. | [optional] |
+| **systemSubmitted** | **Bool** | Indicates whether the evaluation was submitted by a system | [optional] |
 | **selfUri** | **String** | The URI for this object | [optional] |
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

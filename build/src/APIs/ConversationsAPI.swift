@@ -7947,7 +7947,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -7958,7 +7959,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -7986,7 +7988,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -7997,7 +8000,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -9553,6 +9557,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -10084,6 +10089,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -10827,7 +10833,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -10838,7 +10845,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -10866,7 +10874,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -10877,7 +10886,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -12433,6 +12443,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -12964,6 +12975,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -14814,7 +14826,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -14825,7 +14838,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -14853,7 +14867,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -14864,7 +14879,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -16420,6 +16436,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -16951,6 +16968,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -17694,7 +17712,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -17705,7 +17724,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -17733,7 +17753,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -17744,7 +17765,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -19300,6 +19322,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -19831,6 +19854,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -21999,6 +22023,113 @@ open class ConversationsAPI {
 
     
     
+    
+    
+    /**
+     Get a single conversation summary by ID.
+     
+     - parameter conversationId: (path) Conversation ID 
+     - parameter summaryId: (path) Summary ID 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getConversationSummary(conversationId: String, summaryId: String, completion: @escaping ((_ data: ConversationSummary?,_ error: Error?) -> Void)) {
+        let requestBuilder = getConversationSummaryWithRequestBuilder(conversationId: conversationId, summaryId: summaryId)
+        requestBuilder.execute { (response: Response<ConversationSummary>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Get a single conversation summary by ID.
+     - GET /api/v2/conversations/{conversationId}/summaries/{summaryId}
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "reason" : "{}",
+  "editedSummary" : "{}",
+  "confidence" : 0.8008282,
+  "latestCommunication" : "{}",
+  "mediaType" : "Email",
+  "language" : "language",
+  "resolution" : "{}",
+  "lastEditedBy" : "{}",
+  "labels" : [ {
+    "name" : "name",
+    "description" : "description",
+    "type" : "Unknown"
+  }, {
+    "name" : "name",
+    "description" : "description",
+    "type" : "Unknown"
+  } ],
+  "followup" : "{}",
+  "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+  "id" : "id",
+  "text" : "text",
+  "summarySourceType" : "GenesysNativeService",
+  "triggerType" : "OnDemand",
+  "triggerSource" : "{}",
+  "predictedWrapupCodes" : [ {
+    "confidence" : 6.0274563,
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "description" : "description",
+    "id" : "id"
+  }, {
+    "confidence" : 6.0274563,
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "description" : "description",
+    "id" : "id"
+  } ],
+  "queue" : "{}",
+  "status" : "Pending",
+  "participants" : [ {
+    "selfUri" : "https://openapi-generator.tech",
+    "id" : "id"
+  }, {
+    "selfUri" : "https://openapi-generator.tech",
+    "id" : "id"
+  } ]
+}, statusCode=200}]
+     
+     - parameter conversationId: (path) Conversation ID 
+     - parameter summaryId: (path) Summary ID 
+
+     - returns: RequestBuilder<ConversationSummary> 
+     */
+    open class func getConversationSummaryWithRequestBuilder(conversationId: String, summaryId: String) -> RequestBuilder<ConversationSummary> {        
+        var path = "/api/v2/conversations/{conversationId}/summaries/{summaryId}"
+        let conversationIdPreEscape = "\(conversationId)"
+        let conversationIdPostEscape = conversationIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{conversationId}", with: conversationIdPostEscape, options: .literal, range: nil)
+        let summaryIdPreEscape = "\(summaryId)"
+        let summaryIdPostEscape = summaryIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{summaryId}", with: summaryIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<ConversationSummary>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
+    }
+
+    
+    
     /**
      Get active conversations for the logged in user
      
@@ -23323,7 +23454,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -23334,7 +23466,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -23362,7 +23495,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -23373,7 +23507,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -24929,6 +25064,7 @@ open class ConversationsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -25460,6 +25596,7 @@ open class ConversationsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -26203,7 +26340,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -26214,7 +26352,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -26242,7 +26381,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -26253,7 +26393,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -27809,6 +27950,7 @@ open class ConversationsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -28340,6 +28482,7 @@ open class ConversationsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -30190,7 +30333,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -30201,7 +30345,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -30229,7 +30374,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -30240,7 +30386,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -31796,6 +31943,7 @@ open class ConversationsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -32327,6 +32475,7 @@ open class ConversationsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -33070,7 +33219,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -33081,7 +33231,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -33109,7 +33260,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -33120,7 +33272,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -34676,6 +34829,7 @@ open class ConversationsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -35207,6 +35361,7 @@ open class ConversationsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -37117,7 +37272,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -37128,7 +37284,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -37156,7 +37313,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -37167,7 +37325,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -38723,6 +38882,7 @@ open class ConversationsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -39254,6 +39414,7 @@ open class ConversationsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -39997,7 +40158,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -40008,7 +40170,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -40036,7 +40199,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -40047,7 +40211,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -41603,6 +41768,7 @@ open class ConversationsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -42134,6 +42300,7 @@ open class ConversationsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -43984,7 +44151,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -43995,7 +44163,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -44023,7 +44192,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -44034,7 +44204,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -45590,6 +45761,7 @@ open class ConversationsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -46121,6 +46293,7 @@ open class ConversationsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -46864,7 +47037,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -46875,7 +47049,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -46903,7 +47078,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             }, {
               "answerId" : "answerId",
               "failedKillQuestion" : true,
@@ -46914,7 +47090,8 @@ open class ConversationsAPI {
               "multipleSelectQuestionOptionScores" : [ null, null ],
               "markedNA" : true,
               "aiAnswer" : "{}",
-              "assistedAnswerId" : "assistedAnswerId"
+              "assistedAnswerId" : "assistedAnswerId",
+              "automatedAnswer" : "{}"
             } ],
             "questionGroupId" : "questionGroupId",
             "totalScore" : 9.36931,
@@ -48470,6 +48647,7 @@ open class ConversationsAPI {
             "selfUri" : "https://openapi-generator.tech",
             "contextId" : "contextId",
             "published" : true,
+            "evaluationFormType" : "Traditional",
             "division" : "{}",
             "publishedVersions" : "{}",
             "aiScoring" : "{}",
@@ -49001,6 +49179,7 @@ open class ConversationsAPI {
         "neverRelease" : true,
         "createdDate" : "2000-01-23T04:56:07.000+00:00",
         "agentHasRead" : true,
+        "systemSubmitted" : true,
         "conversationDate" : "2000-01-23T04:56:07.000+00:00",
         "aiScoring" : "{}",
         "name" : "name",
@@ -52003,9 +52182,9 @@ open class ConversationsAPI {
        - type: oauth2
        - name: PureCloud OAuth
      - examples: [{contentType=application/json, example={
-  "total" : 1,
-  "pageCount" : 5,
-  "pageNumber" : 6,
+  "total" : 5,
+  "pageCount" : 2,
+  "pageNumber" : 5,
   "entities" : [ {
     "otherMediaUris" : [ "https://openapi-generator.tech", "https://openapi-generator.tech" ],
     "inactivityTimeout" : "2000-01-23T04:56:07.000+00:00",
@@ -52298,7 +52477,7 @@ open class ConversationsAPI {
   "firstUri" : "https://openapi-generator.tech",
   "lastUri" : "https://openapi-generator.tech",
   "selfUri" : "https://openapi-generator.tech",
-  "pageSize" : 0,
+  "pageSize" : 1,
   "nextUri" : "https://openapi-generator.tech",
   "previousUri" : "https://openapi-generator.tech"
 }, statusCode=200}]
@@ -54372,9 +54551,9 @@ open class ConversationsAPI {
        - type: oauth2
        - name: PureCloud OAuth
      - examples: [{contentType=application/json, example={
-  "total" : 1,
-  "pageCount" : 5,
-  "pageNumber" : 6,
+  "total" : 5,
+  "pageCount" : 2,
+  "pageNumber" : 5,
   "entities" : [ {
     "otherMediaUris" : [ "https://openapi-generator.tech", "https://openapi-generator.tech" ],
     "inactivityTimeout" : "2000-01-23T04:56:07.000+00:00",
@@ -54695,7 +54874,7 @@ open class ConversationsAPI {
   "firstUri" : "https://openapi-generator.tech",
   "lastUri" : "https://openapi-generator.tech",
   "selfUri" : "https://openapi-generator.tech",
-  "pageSize" : 0,
+  "pageSize" : 1,
   "nextUri" : "https://openapi-generator.tech",
   "previousUri" : "https://openapi-generator.tech"
 }, statusCode=200}]
@@ -56107,9 +56286,9 @@ open class ConversationsAPI {
        - type: oauth2
        - name: PureCloud OAuth
      - examples: [{contentType=application/json, example={
-  "total" : 1,
-  "pageCount" : 5,
-  "pageNumber" : 6,
+  "total" : 5,
+  "pageCount" : 2,
+  "pageNumber" : 5,
   "entities" : [ {
     "otherMediaUris" : [ "https://openapi-generator.tech", "https://openapi-generator.tech" ],
     "inactivityTimeout" : "2000-01-23T04:56:07.000+00:00",
@@ -56650,7 +56829,7 @@ open class ConversationsAPI {
   "firstUri" : "https://openapi-generator.tech",
   "lastUri" : "https://openapi-generator.tech",
   "selfUri" : "https://openapi-generator.tech",
-  "pageSize" : 0,
+  "pageSize" : 1,
   "nextUri" : "https://openapi-generator.tech",
   "previousUri" : "https://openapi-generator.tech"
 }, statusCode=200}]
@@ -59767,9 +59946,9 @@ open class ConversationsAPI {
        - type: oauth2
        - name: PureCloud OAuth
      - examples: [{contentType=application/json, example={
-  "total" : 1,
-  "pageCount" : 5,
-  "pageNumber" : 6,
+  "total" : 2,
+  "pageCount" : 7,
+  "pageNumber" : 5,
   "entities" : [ {
     "otherMediaUris" : [ "https://openapi-generator.tech", "https://openapi-generator.tech" ],
     "inactivityTimeout" : "2000-01-23T04:56:07.000+00:00",
@@ -60062,7 +60241,7 @@ open class ConversationsAPI {
   "firstUri" : "https://openapi-generator.tech",
   "lastUri" : "https://openapi-generator.tech",
   "selfUri" : "https://openapi-generator.tech",
-  "pageSize" : 0,
+  "pageSize" : 5,
   "nextUri" : "https://openapi-generator.tech",
   "previousUri" : "https://openapi-generator.tech"
 }, statusCode=200}]
@@ -62414,7 +62593,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -62425,7 +62605,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -62453,7 +62634,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -62464,7 +62646,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -64020,6 +64203,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -64551,6 +64735,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -65294,7 +65479,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -65305,7 +65491,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -65333,7 +65520,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -65344,7 +65532,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -66900,6 +67089,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -67431,6 +67621,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -69281,7 +69472,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -69292,7 +69484,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -69320,7 +69513,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -69331,7 +69525,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -70887,6 +71082,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -71418,6 +71614,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -72161,7 +72358,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -72172,7 +72370,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -72200,7 +72399,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -72211,7 +72411,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -73767,6 +73968,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -74298,6 +74500,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -76700,7 +76903,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -76711,7 +76915,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -76739,7 +76944,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -76750,7 +76956,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -78306,6 +78513,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -78837,6 +79045,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -79580,7 +79789,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -79591,7 +79801,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -79619,7 +79830,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -79630,7 +79842,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -81186,6 +81399,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -81717,6 +81931,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -83567,7 +83782,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -83578,7 +83794,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -83606,7 +83823,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -83617,7 +83835,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -85173,6 +85392,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -85704,6 +85924,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -86447,7 +86668,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -86458,7 +86680,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -86486,7 +86709,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -86497,7 +86721,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -88053,6 +88278,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -88584,6 +88810,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -90806,7 +91033,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -90817,7 +91045,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -90845,7 +91074,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -90856,7 +91086,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -92412,6 +92643,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -92943,6 +93175,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -93686,7 +93919,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -93697,7 +93931,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -93725,7 +93960,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -93736,7 +93972,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -95292,6 +95529,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -95823,6 +96061,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -97673,7 +97912,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -97684,7 +97924,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -97712,7 +97953,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -97723,7 +97965,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -99279,6 +99522,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -99810,6 +100054,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -100553,7 +100798,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -100564,7 +100810,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -100592,7 +100839,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -100603,7 +100851,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -102159,6 +102408,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -102690,6 +102940,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -104854,7 +105105,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -104865,7 +105117,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -104893,7 +105146,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -104904,7 +105158,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -106460,6 +106715,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -106991,6 +107247,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -107734,7 +107991,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -107745,7 +108003,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -107773,7 +108032,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -107784,7 +108044,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -109340,6 +109601,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -109871,6 +110133,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -111721,7 +111984,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -111732,7 +111996,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -111760,7 +112025,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -111771,7 +112037,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -113327,6 +113594,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -113858,6 +114126,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -114601,7 +114870,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -114612,7 +114882,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -114640,7 +114911,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -114651,7 +114923,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -116207,6 +116480,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -116738,6 +117012,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -119216,7 +119491,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -119227,7 +119503,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -119255,7 +119532,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -119266,7 +119544,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -120822,6 +121101,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -121353,6 +121633,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -122096,7 +122377,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -122107,7 +122389,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -122135,7 +122418,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -122146,7 +122430,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -123702,6 +123987,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -124233,6 +124519,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -126083,7 +126370,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -126094,7 +126382,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -126122,7 +126411,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -126133,7 +126423,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -127689,6 +127980,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -128220,6 +128512,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -128963,7 +129256,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -128974,7 +129268,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -129002,7 +129297,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -129013,7 +129309,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -130569,6 +130866,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -131100,6 +131398,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -133589,7 +133888,7 @@ open class ConversationsAPI {
        - type: oauth2
        - name: PureCloud OAuth
      - examples: [{contentType=application/json, example={
-  "totalHits" : 5,
+  "totalHits" : 6,
   "conversations" : [ {
     "conversationStart" : "2000-01-23T04:56:07.000+00:00",
     "mediaStatsMinConversationMos" : 0.8008281904610115,
@@ -135547,34 +135846,34 @@ open class ConversationsAPI {
   } ],
   "aggregations" : [ {
     "metric" : "metric",
-    "count" : 0,
+    "count" : 2,
     "type" : "termFrequency",
     "dimension" : "dimension",
     "results" : [ {
       "count" : 6,
-      "lt" : 5.962133916683182,
-      "gte" : 1.4658129805029452,
+      "lt" : 5.944895607614016,
+      "gte" : 6.878052220127876,
       "value" : "value"
     }, {
       "count" : 6,
-      "lt" : 5.962133916683182,
-      "gte" : 1.4658129805029452,
+      "lt" : 5.944895607614016,
+      "gte" : 6.878052220127876,
       "value" : "value"
     } ]
   }, {
     "metric" : "metric",
-    "count" : 0,
+    "count" : 2,
     "type" : "termFrequency",
     "dimension" : "dimension",
     "results" : [ {
       "count" : 6,
-      "lt" : 5.962133916683182,
-      "gte" : 1.4658129805029452,
+      "lt" : 5.944895607614016,
+      "gte" : 6.878052220127876,
       "value" : "value"
     }, {
       "count" : 6,
-      "lt" : 5.962133916683182,
-      "gte" : 1.4658129805029452,
+      "lt" : 5.944895607614016,
+      "gte" : 6.878052220127876,
       "value" : "value"
     } ]
   } ]
@@ -138496,7 +138795,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -138507,7 +138807,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -138535,7 +138836,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -138546,7 +138848,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -140102,6 +140405,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -140633,6 +140937,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -141376,7 +141681,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -141387,7 +141693,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -141415,7 +141722,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -141426,7 +141734,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -142982,6 +143291,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -143513,6 +143823,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -145363,7 +145674,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -145374,7 +145686,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -145402,7 +145715,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -145413,7 +145727,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -146969,6 +147284,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -147500,6 +147816,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -148243,7 +148560,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -148254,7 +148572,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -148282,7 +148601,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -148293,7 +148613,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -149849,6 +150170,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -150380,6 +150702,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -153158,7 +153481,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -153169,7 +153493,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -153197,7 +153522,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -153208,7 +153534,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -154764,6 +155091,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -155295,6 +155623,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -156038,7 +156367,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -156049,7 +156379,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -156077,7 +156408,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -156088,7 +156420,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -157644,6 +157977,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -158175,6 +158509,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -160025,7 +160360,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -160036,7 +160372,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -160064,7 +160401,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -160075,7 +160413,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -161631,6 +161970,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -162162,6 +162502,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -162905,7 +163246,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -162916,7 +163258,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -162944,7 +163287,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -162955,7 +163299,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -164511,6 +164856,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -165042,6 +165388,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -167012,7 +167359,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -167023,7 +167371,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -167051,7 +167400,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -167062,7 +167412,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -168618,6 +168969,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -169149,6 +169501,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -169892,7 +170245,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -169903,7 +170257,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -169931,7 +170286,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -169942,7 +170298,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -171498,6 +171855,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -172029,6 +172387,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -173879,7 +174238,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -173890,7 +174250,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -173918,7 +174279,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -173929,7 +174291,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -175485,6 +175848,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -176016,6 +176380,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -176759,7 +177124,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -176770,7 +177136,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -176798,7 +177165,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           }, {
             "answerId" : "answerId",
             "failedKillQuestion" : true,
@@ -176809,7 +177177,8 @@ open class ConversationsAPI {
             "multipleSelectQuestionOptionScores" : [ null, null ],
             "markedNA" : true,
             "aiAnswer" : "{}",
-            "assistedAnswerId" : "assistedAnswerId"
+            "assistedAnswerId" : "assistedAnswerId",
+            "automatedAnswer" : "{}"
           } ],
           "questionGroupId" : "questionGroupId",
           "totalScore" : 9.36931,
@@ -178365,6 +178734,7 @@ open class ConversationsAPI {
           "selfUri" : "https://openapi-generator.tech",
           "contextId" : "contextId",
           "published" : true,
+          "evaluationFormType" : "Traditional",
           "division" : "{}",
           "publishedVersions" : "{}",
           "aiScoring" : "{}",
@@ -178896,6 +179266,7 @@ open class ConversationsAPI {
       "neverRelease" : true,
       "createdDate" : "2000-01-23T04:56:07.000+00:00",
       "agentHasRead" : true,
+      "systemSubmitted" : true,
       "conversationDate" : "2000-01-23T04:56:07.000+00:00",
       "aiScoring" : "{}",
       "name" : "name",
@@ -180993,6 +181364,67 @@ open class ConversationsAPI {
         let requestUrl = URLComponents(string: URLString)
 
         let requestBuilder: RequestBuilder<Void>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
+    }
+
+    
+    
+    
+    
+    /**
+     Request an on-demand summary for an email conversation.
+     
+     - parameter conversationId: (path) Conversation ID 
+     - parameter body: (body) On-demand summary request (optional)
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func postConversationsEmailSummaries(conversationId: String, body: OnDemandConversationSummaryRequest? = nil, completion: @escaping ((_ data: OnDemandEmailSummaryAcceptedResponse?,_ error: Error?) -> Void)) {
+        let requestBuilder = postConversationsEmailSummariesWithRequestBuilder(conversationId: conversationId, body: body)
+        requestBuilder.execute { (response: Response<OnDemandEmailSummaryAcceptedResponse>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Request an on-demand summary for an email conversation.
+     - POST /api/v2/conversations/emails/{conversationId}/summaries
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "selfUri" : "https://openapi-generator.tech",
+  "id" : "id",
+  "status" : "Pending"
+}, statusCode=200}]
+     
+     - parameter conversationId: (path) Conversation ID 
+     - parameter body: (body) On-demand summary request (optional)
+
+     - returns: RequestBuilder<OnDemandEmailSummaryAcceptedResponse> 
+     */
+    open class func postConversationsEmailSummariesWithRequestBuilder(conversationId: String, body: OnDemandConversationSummaryRequest? = nil) -> RequestBuilder<OnDemandEmailSummaryAcceptedResponse> {        
+        var path = "/api/v2/conversations/emails/{conversationId}/summaries"
+        let conversationIdPreEscape = "\(conversationId)"
+        let conversationIdPostEscape = conversationIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{conversationId}", with: conversationIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
+
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<OnDemandEmailSummaryAcceptedResponse>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
 
         return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
     }

@@ -12,4 +12,4 @@ Learning module users query request model
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

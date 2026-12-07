@@ -6,6 +6,7 @@ All URIs are relative to *https://api.mypurecloud.com*
 | ------------- | ------------- |
 | [**getBillingReportsBillableusage**](BillingAPI#getBillingReportsBillableusage) | Get a report of the billable license usages |
 | [**getBillingTrusteebillingoverviewTrustorOrgId**](BillingAPI#getBillingTrusteebillingoverviewTrustorOrgId) | Get the billing overview for an organization that is managed by a partner. |
+| [**postBillingVendorusageOrganization**](BillingAPI#postBillingVendorusageOrganization) | Submit metered app usage data. |
 {: class="table-striped"}
 
 
@@ -118,4 +119,56 @@ BillingAPI.getBillingTrusteebillingoverviewTrustorOrgId(trustorOrgId: trustorOrg
 [**TrusteeBillingOverview**](TrusteeBillingOverview)
 
 
-_PureCloudPlatformClientV2@209.0.0_
+## postBillingVendorusageOrganization
+
+
+
+> [MeteredAppUsageCreate](MeteredAppUsageCreate) postBillingVendorusageOrganization(organizationId, body)
+
+Submit metered app usage data.
+
+
+
+Wraps POST /api/v2/billing/vendorusage/organizations/{organizationId}  
+
+Requires ANY permissions: 
+
+* billing:meteredAppUsage:add
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let organizationId: String = "" // The ID of the customer organization to submit usage for.
+let body: MeteredAppUsageCreate = new MeteredAppUsageCreate(...) // App usage submission detail
+
+// Code example
+BillingAPI.postBillingVendorusageOrganization(organizationId: organizationId, body: body) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("BillingAPI.postBillingVendorusageOrganization was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **organizationId** | **String**| The ID of the customer organization to submit usage for. | |
+| **body** | [**MeteredAppUsageCreate**](MeteredAppUsageCreate)| App usage submission detail | [optional] |
+
+
+### Return type
+
+[**MeteredAppUsageCreate**](MeteredAppUsageCreate)
+
+
+_PureCloudPlatformClientV2@210.0.0_

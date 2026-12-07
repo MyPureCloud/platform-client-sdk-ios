@@ -187,12 +187,6 @@ public class ActionMap: Codable {
 
 
 
-
-
-
-
-
-
     /** The globally unique identifier for the object. */
     public var _id: String?
     /** The version of the action map. */
@@ -205,12 +199,6 @@ public class ActionMap: Codable {
     public var triggerWithSegments: [String]?
     /** List of event conditions that must be satisfied to trigger the action map. */
     public var triggerWithEventConditions: [EventCondition]?
-    /** Deprecated. Probability conditions for outcomes that must be satisfied to trigger the action map. */
-    public var triggerWithOutcomeProbabilityConditions: [OutcomeProbabilityCondition]?
-    /** Deprecated. Percentile conditions for outcomes that must be satisfied to trigger the action map. */
-    public var triggerWithOutcomePercentileConditions: [OutcomePercentileCondition]?
-    /** Deprecated. Quantile conditions for outcomes that must be satisfied to trigger the action map. Journey Outcomes is being removed. See https://help.genesys.cloud/announcements/genesys-cloud/deprecation-journey-outcomes/ */
-    public var triggerWithOutcomeQuantileConditions: [OutcomeQuantileCondition]?
     /** URL conditions that a page must match for web actions to be displayable. */
     public var pageUrlConditions: [UrlCondition]?
     /** Type of activation. */
@@ -234,16 +222,13 @@ public class ActionMap: Codable {
     /** Timestamp at which the action map is scheduled to stop firing. Date time is represented as an ISO-8601 string. For example: yyyy-MM-ddTHH:mm:ss[.mmm]Z */
     public var endDate: Date?
 
-    public init(_id: String?, version: Int?, isActive: Bool?, displayName: String?, triggerWithSegments: [String]?, triggerWithEventConditions: [EventCondition]?, triggerWithOutcomeProbabilityConditions: [OutcomeProbabilityCondition]?, triggerWithOutcomePercentileConditions: [OutcomePercentileCondition]?, triggerWithOutcomeQuantileConditions: [OutcomeQuantileCondition]?, pageUrlConditions: [UrlCondition]?, activation: Activation?, weight: Int?, action: ActionMapAction?, actionMapScheduleGroups: ActionMapScheduleGroups?, ignoreFrequencyCap: Bool?, selfUri: String?, createdDate: Date?, modifiedDate: Date?, startDate: Date?, endDate: Date?) {
+    public init(_id: String?, version: Int?, isActive: Bool?, displayName: String?, triggerWithSegments: [String]?, triggerWithEventConditions: [EventCondition]?, pageUrlConditions: [UrlCondition]?, activation: Activation?, weight: Int?, action: ActionMapAction?, actionMapScheduleGroups: ActionMapScheduleGroups?, ignoreFrequencyCap: Bool?, selfUri: String?, createdDate: Date?, modifiedDate: Date?, startDate: Date?, endDate: Date?) {
         self._id = _id
         self.version = version
         self.isActive = isActive
         self.displayName = displayName
         self.triggerWithSegments = triggerWithSegments
         self.triggerWithEventConditions = triggerWithEventConditions
-        self.triggerWithOutcomeProbabilityConditions = triggerWithOutcomeProbabilityConditions
-        self.triggerWithOutcomePercentileConditions = triggerWithOutcomePercentileConditions
-        self.triggerWithOutcomeQuantileConditions = triggerWithOutcomeQuantileConditions
         self.pageUrlConditions = pageUrlConditions
         self.activation = activation
         self.weight = weight
@@ -264,9 +249,6 @@ public class ActionMap: Codable {
         case displayName
         case triggerWithSegments
         case triggerWithEventConditions
-        case triggerWithOutcomeProbabilityConditions
-        case triggerWithOutcomePercentileConditions
-        case triggerWithOutcomeQuantileConditions
         case pageUrlConditions
         case activation
         case weight
@@ -1796,6 +1778,22 @@ public class AgentStateQueryRequest: Codable {
         case desc = "desc"
     }
 
+
+
+    public enum WorkitemOrderBy: String, Codable { 
+        case datedue = "dateDue"
+        case dateexpires = "dateExpires"
+        case datestatuschanged = "dateStatusChanged"
+        case priority = "priority"
+        case dateassignmentstatechanged = "dateAssignmentStateChanged"
+        case datecreated = "dateCreated"
+    }
+
+    public enum WorkitemOrder: String, Codable { 
+        case asc = "asc"
+        case desc = "desc"
+    }
+
     /** Filters that target user-level data */
     public var userFilter: AgentStateUserFilter?
     /** Filters that target session-level data */
@@ -1808,14 +1806,23 @@ public class AgentStateQueryRequest: Codable {
     public var sessionOrderBy: SessionOrderBy?
     /** Search session order direction; default to asc */
     public var sessionOrder: SessionOrder?
+    /** Filters that target workitem-level data */
+    public var workitemFilter: AgentStateWorkitemFilter?
+    /** Search workitem order dimension names; default to dateCreated */
+    public var workitemOrderBy: WorkitemOrderBy?
+    /** Search workitem order direction; default to asc */
+    public var workitemOrder: WorkitemOrder?
 
-    public init(userFilter: AgentStateUserFilter?, sessionFilter: AgentStateSessionFilter?, userOrderBy: UserOrderBy?, userOrder: UserOrder?, sessionOrderBy: SessionOrderBy?, sessionOrder: SessionOrder?) {
+    public init(userFilter: AgentStateUserFilter?, sessionFilter: AgentStateSessionFilter?, userOrderBy: UserOrderBy?, userOrder: UserOrder?, sessionOrderBy: SessionOrderBy?, sessionOrder: SessionOrder?, workitemFilter: AgentStateWorkitemFilter?, workitemOrderBy: WorkitemOrderBy?, workitemOrder: WorkitemOrder?) {
         self.userFilter = userFilter
         self.sessionFilter = sessionFilter
         self.userOrderBy = userOrderBy
         self.userOrder = userOrder
         self.sessionOrderBy = sessionOrderBy
         self.sessionOrder = sessionOrder
+        self.workitemFilter = workitemFilter
+        self.workitemOrderBy = workitemOrderBy
+        self.workitemOrder = workitemOrder
     }
 
 
@@ -2556,6 +2563,10 @@ public class AnalyticsAgentStateCountsResponse: Codable {
 
 
 
+
+
+
+
     /** List of count by segment types */
     public var segmentCounts: [AgentStateSegmentTypeCount]?
     /** List of count by presences */
@@ -2570,8 +2581,12 @@ public class AnalyticsAgentStateCountsResponse: Codable {
     public var scheduledActivityCategoryCounts: [AgentStateActivityCategoryCount]?
     /** List of count by actual activity category */
     public var actualActivityCategoryCounts: [AgentStateActivityCategoryCount]?
+    /** List of workitem count by status category */
+    public var workitemStatusCategoryCounts: [AgentStateWorkitemStatusCategoryCount]?
+    /** List of workitem count by assignment state */
+    public var workitemAssignmentStateCounts: [AgentStateWorkitemAssignmentStateCount]?
 
-    public init(segmentCounts: [AgentStateSegmentTypeCount]?, presenceCounts: [AgentStatePresenceCount]?, routingStatusCounts: [AgentStateRoutingStatusCount]?, isOutOfOfficeCounts: [AgentStateIsOutOfOfficeCount]?, adherenceStateCounts: [AgentStateAdherenceStateCount]?, scheduledActivityCategoryCounts: [AgentStateActivityCategoryCount]?, actualActivityCategoryCounts: [AgentStateActivityCategoryCount]?) {
+    public init(segmentCounts: [AgentStateSegmentTypeCount]?, presenceCounts: [AgentStatePresenceCount]?, routingStatusCounts: [AgentStateRoutingStatusCount]?, isOutOfOfficeCounts: [AgentStateIsOutOfOfficeCount]?, adherenceStateCounts: [AgentStateAdherenceStateCount]?, scheduledActivityCategoryCounts: [AgentStateActivityCategoryCount]?, actualActivityCategoryCounts: [AgentStateActivityCategoryCount]?, workitemStatusCategoryCounts: [AgentStateWorkitemStatusCategoryCount]?, workitemAssignmentStateCounts: [AgentStateWorkitemAssignmentStateCount]?) {
         self.segmentCounts = segmentCounts
         self.presenceCounts = presenceCounts
         self.routingStatusCounts = routingStatusCounts
@@ -2579,6 +2594,8 @@ public class AnalyticsAgentStateCountsResponse: Codable {
         self.adherenceStateCounts = adherenceStateCounts
         self.scheduledActivityCategoryCounts = scheduledActivityCategoryCounts
         self.actualActivityCategoryCounts = actualActivityCategoryCounts
+        self.workitemStatusCategoryCounts = workitemStatusCategoryCounts
+        self.workitemAssignmentStateCounts = workitemAssignmentStateCounts
     }
 
 
@@ -3687,31 +3704,6 @@ public class AssistantQueueUsersQueryResponse: Codable {
     public init(queue: AssistantQueue?, users: [UserReference]?) {
         self.queue = queue
         self.users = users
-    }
-
-
-}
-
-
-
-
-public class AssociatedValueField: Codable {
-
-    public enum DataType: String, Codable { 
-        case number = "Number"
-        case integer = "Integer"
-    }
-
-
-
-    /** The data type of the value field. */
-    public var dataType: DataType?
-    /** The field name for extracting value from event. */
-    public var name: String?
-
-    public init(dataType: DataType?, name: String?) {
-        self.dataType = dataType
-        self.name = name
     }
 
 
@@ -11160,6 +11152,22 @@ public class ContactListFilterClause: Codable {
 
 
 
+public class ContactSearchCountResponse: Codable {
+
+
+
+    public var filteredContacts: Int64?
+
+    public init(filteredContacts: Int64?) {
+        self.filteredContacts = filteredContacts
+    }
+
+
+}
+
+
+
+
 public class ContactSimpleSearch: Codable {
 
 
@@ -16111,6 +16119,7 @@ public class ConversationResponseSuggestionsTopicCannedResponseSuggestionEvent: 
         case conversationEnd = "ConversationEnd"
         case intent = "Intent"
         case sentiment = "Sentiment"
+        case consultJoin = "ConsultJoin"
     }
 
     public enum EngagementType: String, Codable { 
@@ -22999,6 +23008,39 @@ public class EdgeServiceStateRequest: Codable {
 
 
 
+/** Top flows for the filtered window, grouped by panel */
+
+public class EffortScoreTopFlows: Codable {
+
+
+
+
+
+
+
+
+
+    /** Top digital flows, ordered by descending count. Empty when the panel has no qualifying flows; null only if the backend omitted the panel */
+    public var digital: [EffortScoreFlow]?
+    /** Top voice flows, ordered by descending count. Empty when the panel has no qualifying flows; null only if the backend omitted the panel */
+    public var voice: [EffortScoreFlow]?
+    /** Top digital bot flows, ordered by descending count. Empty when the panel has no qualifying flows; null only if the backend omitted the panel */
+    public var digitalBot: [EffortScoreFlow]?
+    /** Limits applied to this ranking. Not a panel - do not iterate it as one */
+    public var meta: EffortScoreTopFlowsMeta?
+
+    public init(digital: [EffortScoreFlow]?, voice: [EffortScoreFlow]?, digitalBot: [EffortScoreFlow]?, meta: EffortScoreTopFlowsMeta?) {
+        self.digital = digital
+        self.voice = voice
+        self.digitalBot = digitalBot
+        self.meta = meta
+    }
+
+
+}
+
+
+
 
 public class EmailCampaignScheduleConfigChangeEmailCampaignSchedule: Codable {
 
@@ -23585,6 +23627,114 @@ public class EmailSummaryGenerationConfig: Codable {
     public init(enabled: Bool?, summarySetting: EmailSummarySettingsEntity?) {
         self.enabled = enabled
         self.summarySetting = summarySetting
+    }
+
+
+}
+
+
+
+
+public class EmailSummarySetting: Codable {
+
+
+
+
+
+
+
+    public enum InteractionType: String, Codable { 
+        case live = "Live"
+        case email = "Email"
+    }
+
+
+
+    public enum SummaryType: String, Codable { 
+        case concise = "Concise"
+        case detailed = "Detailed"
+    }
+
+    public enum Format: String, Codable { 
+        case textBlock = "TextBlock"
+        case bulletPoints = "BulletPoints"
+        case groupedTextBlocks = "GroupedTextBlocks"
+        case groupedBulletPoints = "GroupedBulletPoints"
+    }
+
+
+
+
+
+    public enum PredefinedInsights: String, Codable { 
+        case reasonForContact = "ReasonForContact"
+        case resolution = "Resolution"
+        case actionItems = "ActionItems"
+    }
+
+
+
+
+
+
+
+    /** The globally unique identifier for the object. */
+    public var _id: String?
+    /** Name of the summary setting. */
+    public var name: String?
+    /** The date and time the setting was last modified. Date time is represented as an ISO-8601 string. For example: yyyy-MM-ddTHH:mm:ss[.mmm]Z */
+    public var dateModified: Date?
+    /** The interaction type the setting can be used for */
+    public var interactionType: InteractionType?
+    /** Language of the generated summary, e.g. en-US, it-IT. */
+    public var language: String?
+    /** Level of detail of the generated summary. */
+    public var summaryType: SummaryType?
+    /** Format of the generated summary. */
+    public var format: Format?
+    /** Displaying PII in the generated summary. */
+    public var maskPII: SummarySettingPII?
+    /** The date and time the setting was created. Date time is represented as an ISO-8601 string. For example: yyyy-MM-ddTHH:mm:ss[.mmm]Z */
+    public var dateCreated: Date?
+    /** Set which insights to include in the generated summary by default. */
+    public var predefinedInsights: [PredefinedInsights]?
+    /** Custom label definition. */
+    public var customLabels: [EmailSummaryCustomLabel]?
+    /** How to refer to interaction participants in the generated summary. */
+    public var participantLabels: EmailSummarySettingParticipantLabels?
+    /** The URI for this object */
+    public var selfUri: String?
+
+    public init(_id: String?, name: String?, dateModified: Date?, interactionType: InteractionType?, language: String?, summaryType: SummaryType?, format: Format?, maskPII: SummarySettingPII?, dateCreated: Date?, predefinedInsights: [PredefinedInsights]?, customLabels: [EmailSummaryCustomLabel]?, participantLabels: EmailSummarySettingParticipantLabels?, selfUri: String?) {
+        self._id = _id
+        self.name = name
+        self.dateModified = dateModified
+        self.interactionType = interactionType
+        self.language = language
+        self.summaryType = summaryType
+        self.format = format
+        self.maskPII = maskPII
+        self.dateCreated = dateCreated
+        self.predefinedInsights = predefinedInsights
+        self.customLabels = customLabels
+        self.participantLabels = participantLabels
+        self.selfUri = selfUri
+    }
+
+    public enum CodingKeys: String, CodingKey { 
+        case _id = "id"
+        case name
+        case dateModified
+        case interactionType
+        case language
+        case summaryType
+        case format
+        case maskPII
+        case dateCreated
+        case predefinedInsights
+        case customLabels
+        case participantLabels
+        case selfUri
     }
 
 
@@ -24529,6 +24679,11 @@ public class EvaluationForm: Codable {
 
 
 
+    public enum EvaluationFormType: String, Codable { 
+        case traditional = "Traditional"
+        case automated = "Automated"
+    }
+
 
 
 
@@ -24555,6 +24710,8 @@ public class EvaluationForm: Codable {
     public var latestVersionFormName: String?
     /** AI scoring settings for the evaluation form. */
     public var aiScoring: AiScoringSettings?
+    /** The type of the evaluation form. Automated forms cannot have disputesEnabled or revisionsEnabled set to true in evaluationSettings. */
+    public var evaluationFormType: EvaluationFormType?
     /** Is this form redacted */
     public var redacted: Bool?
     /** The language dialect for this evaluation form. Supported dialects: ar, cs, da, de, en-US, es, fi, fr, fr-CA, he, hi, it, ja, ko, nl, no, pl, pt-BR, pt-PT, ru, sv, th, tr, uk, zh-CN, zh-TW */
@@ -24562,7 +24719,7 @@ public class EvaluationForm: Codable {
     /** The URI for this object */
     public var selfUri: String?
 
-    public init(_id: String?, name: String?, division: WritableStarrableDivision?, modifiedDate: Date?, published: Bool?, contextId: String?, questionGroups: [EvaluationQuestionGroup]?, publishedVersions: DomainEntityListingEvaluationForm?, evaluationSettings: EvaluationSettings?, latestVersionFormName: String?, aiScoring: AiScoringSettings?, redacted: Bool?, dialect: String?, selfUri: String?) {
+    public init(_id: String?, name: String?, division: WritableStarrableDivision?, modifiedDate: Date?, published: Bool?, contextId: String?, questionGroups: [EvaluationQuestionGroup]?, publishedVersions: DomainEntityListingEvaluationForm?, evaluationSettings: EvaluationSettings?, latestVersionFormName: String?, aiScoring: AiScoringSettings?, evaluationFormType: EvaluationFormType?, redacted: Bool?, dialect: String?, selfUri: String?) {
         self._id = _id
         self.name = name
         self.division = division
@@ -24574,6 +24731,7 @@ public class EvaluationForm: Codable {
         self.evaluationSettings = evaluationSettings
         self.latestVersionFormName = latestVersionFormName
         self.aiScoring = aiScoring
+        self.evaluationFormType = evaluationFormType
         self.redacted = redacted
         self.dialect = dialect
         self.selfUri = selfUri
@@ -24591,6 +24749,7 @@ public class EvaluationForm: Codable {
         case evaluationSettings
         case latestVersionFormName
         case aiScoring
+        case evaluationFormType
         case redacted
         case dialect
         case selfUri
@@ -24649,6 +24808,11 @@ public class EvaluationFormSearchResponse: Codable {
 
 
 
+    public enum EvaluationFormType: String, Codable { 
+        case traditional = "Traditional"
+        case automated = "Automated"
+    }
+
 
 
 
@@ -24673,12 +24837,14 @@ public class EvaluationFormSearchResponse: Codable {
     public var latestVersionFormName: String?
     /** AI scoring settings for the evaluation form. */
     public var aiScoring: AiScoringSettings?
+    /** The type of the evaluation form. */
+    public var evaluationFormType: EvaluationFormType?
     /** The language dialect for this evaluation form. Supported dialects: ar, cs, da, de, en-US, es, fi, fr, fr-CA, he, hi, it, ja, ko, nl, no, pl, pt-BR, pt-PT, ru, sv, th, tr, uk, zh-CN, zh-TW */
     public var dialect: String?
     /** The URI for this object */
     public var selfUri: String?
 
-    public init(_id: String?, division: WritableStarrableDivision?, modifiedDate: Date?, published: Bool?, contextId: String?, questionGroups: [EvaluationQuestionGroup]?, weightMode: WeightMode?, evaluationSettings: EvaluationSettings?, publishedVersions: DomainEntityListingEvaluationForm?, latestVersionFormName: String?, aiScoring: AiScoringSettings?, dialect: String?, selfUri: String?) {
+    public init(_id: String?, division: WritableStarrableDivision?, modifiedDate: Date?, published: Bool?, contextId: String?, questionGroups: [EvaluationQuestionGroup]?, weightMode: WeightMode?, evaluationSettings: EvaluationSettings?, publishedVersions: DomainEntityListingEvaluationForm?, latestVersionFormName: String?, aiScoring: AiScoringSettings?, evaluationFormType: EvaluationFormType?, dialect: String?, selfUri: String?) {
         self._id = _id
         self.division = division
         self.modifiedDate = modifiedDate
@@ -24690,6 +24856,7 @@ public class EvaluationFormSearchResponse: Codable {
         self.publishedVersions = publishedVersions
         self.latestVersionFormName = latestVersionFormName
         self.aiScoring = aiScoring
+        self.evaluationFormType = evaluationFormType
         self.dialect = dialect
         self.selfUri = selfUri
     }
@@ -24706,6 +24873,7 @@ public class EvaluationFormSearchResponse: Codable {
         case publishedVersions
         case latestVersionFormName
         case aiScoring
+        case evaluationFormType
         case dialect
         case selfUri
     }
@@ -24828,6 +24996,8 @@ public class EvaluationQuestionScore: Codable {
 
 
 
+
+
     public var questionId: String?
     public var answerId: String?
     /** Unweighted score of the question */
@@ -24846,8 +25016,10 @@ public class EvaluationQuestionScore: Codable {
     public var aiAnswer: AiAnswer?
     /** Only applicable to Multiple Select questions. Scores corresponding to the options of Multiple Select questions. */
     public var multipleSelectQuestionOptionScores: [EvaluationQuestionScore]?
+    /** Automated answer selected by the system */
+    public var automatedAnswer: AutomatedAnswer?
 
-    public init(questionId: String?, answerId: String?, score: Int?, markedNA: Bool?, systemMarkedNA: Bool?, assistedAnswerId: String?, failedKillQuestion: Bool?, comments: String?, aiAnswer: AiAnswer?, multipleSelectQuestionOptionScores: [EvaluationQuestionScore]?) {
+    public init(questionId: String?, answerId: String?, score: Int?, markedNA: Bool?, systemMarkedNA: Bool?, assistedAnswerId: String?, failedKillQuestion: Bool?, comments: String?, aiAnswer: AiAnswer?, multipleSelectQuestionOptionScores: [EvaluationQuestionScore]?, automatedAnswer: AutomatedAnswer?) {
         self.questionId = questionId
         self.answerId = answerId
         self.score = score
@@ -24858,6 +25030,7 @@ public class EvaluationQuestionScore: Codable {
         self.comments = comments
         self.aiAnswer = aiAnswer
         self.multipleSelectQuestionOptionScores = multipleSelectQuestionOptionScores
+        self.automatedAnswer = automatedAnswer
     }
 
 
@@ -24972,6 +25145,8 @@ public class EvaluationSearchItemResponse: Codable {
 
 
 
+
+
     /** The globally unique identifier for the object. */
     public var _id: String?
     public var name: String?
@@ -25043,10 +25218,12 @@ public class EvaluationSearchItemResponse: Codable {
     public var retractedEvaluation: EvaluationReference?
     /** AI scoring details for the evaluation. */
     public var aiScoring: AiScoring?
+    /** Indicates whether the evaluation was submitted by a system */
+    public var systemSubmitted: Bool?
     /** The URI for this object */
     public var selfUri: String?
 
-    public init(_id: String?, name: String?, conversation: ConversationReference?, evaluationForm: EvaluationFormSearchResponse?, evaluator: User?, agent: User?, calibration: AddressableEntityRef?, status: Status?, answers: EvaluationScoringSet?, agentHasRead: Bool?, assignee: User?, assigneeApplicable: Bool?, releaseDate: Date?, assignedDate: Date?, createdDate: Date?, changedDate: Date?, submittedDate: Date?, revisionCreatedDate: Date?, queue: Queue?, mediaType: [MediaType]?, divisionIds: [String]?, rescore: Bool?, conversationDate: Date?, conversationEndDate: Date?, neverRelease: Bool?, assigned: Bool?, dateAssigneeChanged: Date?, resourceId: String?, resourceType: ResourceType?, redacted: Bool?, isScoringIndex: Bool?, authorizedActions: [String]?, hasAssistanceFailed: Bool?, evaluationSource: EvaluationSource?, disputeCount: Int?, version: Int?, versionHistory: PagelessDomainEntityListingEvaluationVersion?, declinedReview: Bool?, evaluationContextId: String?, retractedEvaluation: EvaluationReference?, aiScoring: AiScoring?, selfUri: String?) {
+    public init(_id: String?, name: String?, conversation: ConversationReference?, evaluationForm: EvaluationFormSearchResponse?, evaluator: User?, agent: User?, calibration: AddressableEntityRef?, status: Status?, answers: EvaluationScoringSet?, agentHasRead: Bool?, assignee: User?, assigneeApplicable: Bool?, releaseDate: Date?, assignedDate: Date?, createdDate: Date?, changedDate: Date?, submittedDate: Date?, revisionCreatedDate: Date?, queue: Queue?, mediaType: [MediaType]?, divisionIds: [String]?, rescore: Bool?, conversationDate: Date?, conversationEndDate: Date?, neverRelease: Bool?, assigned: Bool?, dateAssigneeChanged: Date?, resourceId: String?, resourceType: ResourceType?, redacted: Bool?, isScoringIndex: Bool?, authorizedActions: [String]?, hasAssistanceFailed: Bool?, evaluationSource: EvaluationSource?, disputeCount: Int?, version: Int?, versionHistory: PagelessDomainEntityListingEvaluationVersion?, declinedReview: Bool?, evaluationContextId: String?, retractedEvaluation: EvaluationReference?, aiScoring: AiScoring?, systemSubmitted: Bool?, selfUri: String?) {
         self._id = _id
         self.name = name
         self.conversation = conversation
@@ -25088,6 +25265,7 @@ public class EvaluationSearchItemResponse: Codable {
         self.evaluationContextId = evaluationContextId
         self.retractedEvaluation = retractedEvaluation
         self.aiScoring = aiScoring
+        self.systemSubmitted = systemSubmitted
         self.selfUri = selfUri
     }
 
@@ -25133,6 +25311,7 @@ public class EvaluationSearchItemResponse: Codable {
         case evaluationContextId
         case retractedEvaluation
         case aiScoring
+        case systemSubmitted
         case selfUri
     }
 
@@ -29469,7 +29648,6 @@ public class JourneyAggregationView: Codable {
         case ndistinctjourneyactions = "nDistinctJourneyActions"
         case ndistinctjourneysessions = "nDistinctJourneySessions"
         case njourneyactionsblocked = "nJourneyActionsBlocked"
-        case njourneyoutcomesachieved = "nJourneyOutcomesAchieved"
         case njourneyoutcomesattributed = "nJourneyOutcomesAttributed"
         case njourneysegmentsassigned = "nJourneySegmentsAssigned"
         case njourneysessions = "nJourneySessions"
@@ -37693,6 +37871,47 @@ public class OAuthScopeListing: Codable {
 
 
 
+/** Acknowledgement of an on-demand summary request. */
+
+public class OnDemandEmailSummaryAcceptedResponse: Codable {
+
+
+
+    public enum Status: String, Codable { 
+        case pending = "Pending"
+        case queued = "Queued"
+        case started = "Started"
+        case completed = "Completed"
+        case error = "Error"
+        case processing = "Processing"
+    }
+
+
+
+    /** The id of the summary. */
+    public var _id: String?
+    /** Status of the summary request. */
+    public var status: Status?
+    /** The URI for this object */
+    public var selfUri: String?
+
+    public init(_id: String?, status: Status?, selfUri: String?) {
+        self._id = _id
+        self.status = status
+        self.selfUri = selfUri
+    }
+
+    public enum CodingKeys: String, CodingKey { 
+        case _id = "id"
+        case status
+        case selfUri
+    }
+
+
+}
+
+
+
 
 public class OnDemandSummaryConfig: Codable {
 
@@ -40087,325 +40306,6 @@ public class QueueConversationEventTopicCall: Codable {
 
 
 
-public class QueueConversationEventTopicConversation: Codable {
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    public var _id: String?
-    public var maxParticipants: Int64?
-    public var participants: [QueueConversationEventTopicParticipant]?
-    public var recentTransfers: [QueueConversationEventTopicTransferResponse]?
-    public var recordingState: String?
-    public var address: String?
-    public var externalTag: String?
-    public var utilizationLabelId: String?
-    public var accessAttributes: [String]?
-    public var securePause: Bool?
-    public var inactivityTimeout: Date?
-    public var associatedConversation: QueueConversationEventTopicDomainEntityRef?
-    public var consultationConversations: [QueueConversationEventTopicDomainEntityRef]?
-    public var divisions: [QueueConversationEventTopicConversationDivisionMembership]?
-
-    public init(_id: String?, maxParticipants: Int64?, participants: [QueueConversationEventTopicParticipant]?, recentTransfers: [QueueConversationEventTopicTransferResponse]?, recordingState: String?, address: String?, externalTag: String?, utilizationLabelId: String?, accessAttributes: [String]?, securePause: Bool?, inactivityTimeout: Date?, associatedConversation: QueueConversationEventTopicDomainEntityRef?, consultationConversations: [QueueConversationEventTopicDomainEntityRef]?, divisions: [QueueConversationEventTopicConversationDivisionMembership]?) {
-        self._id = _id
-        self.maxParticipants = maxParticipants
-        self.participants = participants
-        self.recentTransfers = recentTransfers
-        self.recordingState = recordingState
-        self.address = address
-        self.externalTag = externalTag
-        self.utilizationLabelId = utilizationLabelId
-        self.accessAttributes = accessAttributes
-        self.securePause = securePause
-        self.inactivityTimeout = inactivityTimeout
-        self.associatedConversation = associatedConversation
-        self.consultationConversations = consultationConversations
-        self.divisions = divisions
-    }
-
-    public enum CodingKeys: String, CodingKey { 
-        case _id = "id"
-        case maxParticipants
-        case participants
-        case recentTransfers
-        case recordingState
-        case address
-        case externalTag
-        case utilizationLabelId
-        case accessAttributes
-        case securePause
-        case inactivityTimeout
-        case associatedConversation
-        case consultationConversations
-        case divisions
-    }
-
-
-}
-
-
-
-
-public class QueueConversationEventTopicDisconnectReason: Codable {
-
-    public enum ModelType: String, Codable { 
-        case q850 = "q850"
-        case sip = "sip"
-    }
-
-
-
-
-
-
-
-    /** Disconnect reason protocol type. */
-    public var type: ModelType?
-    /** Protocol specific reason code. See the Q.850 and SIP specs. */
-    public var code: Int64?
-    /** Human readable English description of the disconnect reason. */
-    public var phrase: String?
-    /** Final disconnect reason code that triggered the disposition result. */
-    public var reason: String?
-
-    public init(type: ModelType?, code: Int64?, phrase: String?, reason: String?) {
-        self.type = type
-        self.code = code
-        self.phrase = phrase
-        self.reason = reason
-    }
-
-
-}
-
-
-
-/** Answering Machine Detection timeout configuration. */
-
-public class QueueConversationEventTopicDispositionAmdTimeout: Codable {
-
-
-
-
-
-
-
-
-
-    /** Configured AMD timeout value. */
-    public var timeoutMs: Int64?
-    /** Configured option for when to start the AMD timer, such as on line connect or speech start. */
-    public var timerStartEvent: String?
-    /** Timer start time, measured in epoch milliseconds. */
-    public var timerStartTime: Double?
-    /** Timer end time, measured in epoch milliseconds. */
-    public var timerEndTime: Double?
-
-    public init(timeoutMs: Int64?, timerStartEvent: String?, timerStartTime: Double?, timerEndTime: Double?) {
-        self.timeoutMs = timeoutMs
-        self.timerStartEvent = timerStartEvent
-        self.timerStartTime = timerStartTime
-        self.timerEndTime = timerEndTime
-    }
-
-
-}
-
-
-
-
-public class Outcome: Codable {
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    /** ID of the outcome. */
-    public var _id: String?
-    /** Whether or not the outcome is active. */
-    public var isActive: Bool?
-    /** The display name of the outcome. */
-    public var displayName: String?
-    /** The version of the outcome. */
-    public var version: Int?
-    /** A description of the outcome. */
-    public var _description: String?
-    /** Whether or not the outcome is positive. */
-    public var isPositive: Bool?
-    /** The context of the outcome. */
-    public var context: Context?
-    /** The pattern of rules defining the filter of the outcome. */
-    public var journey: Journey?
-    /** The field from the event indicating the associated value. */
-    public var associatedValueField: AssociatedValueField?
-    /** The URI for this object */
-    public var selfUri: String?
-    /** Timestamp indicating when the outcome was created. Date time is represented as an ISO-8601 string. For example: yyyy-MM-ddTHH:mm:ss[.mmm]Z */
-    public var createdDate: Date?
-    /** Timestamp indicating when the outcome was last updated. Date time is represented as an ISO-8601 string. For example: yyyy-MM-ddTHH:mm:ss[.mmm]Z */
-    public var modifiedDate: Date?
-
-    public init(_id: String?, isActive: Bool?, displayName: String?, version: Int?, _description: String?, isPositive: Bool?, context: Context?, journey: Journey?, associatedValueField: AssociatedValueField?, selfUri: String?, createdDate: Date?, modifiedDate: Date?) {
-        self._id = _id
-        self.isActive = isActive
-        self.displayName = displayName
-        self.version = version
-        self._description = _description
-        self.isPositive = isPositive
-        self.context = context
-        self.journey = journey
-        self.associatedValueField = associatedValueField
-        self.selfUri = selfUri
-        self.createdDate = createdDate
-        self.modifiedDate = modifiedDate
-    }
-
-    public enum CodingKeys: String, CodingKey { 
-        case _id = "id"
-        case isActive
-        case displayName
-        case version
-        case _description = "description"
-        case isPositive
-        case context
-        case journey
-        case associatedValueField
-        case selfUri
-        case createdDate
-        case modifiedDate
-    }
-
-
-}
-
-
-
-
-public class OutcomeListing: Codable {
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    public var entities: [Outcome]?
-    public var pageSize: Int?
-    public var pageNumber: Int?
-    public var total: Int64?
-    public var nextUri: String?
-    public var previousUri: String?
-    public var lastUri: String?
-    public var firstUri: String?
-    public var selfUri: String?
-    public var pageCount: Int?
-
-    public init(entities: [Outcome]?, pageSize: Int?, pageNumber: Int?, total: Int64?, nextUri: String?, previousUri: String?, lastUri: String?, firstUri: String?, selfUri: String?, pageCount: Int?) {
-        self.entities = entities
-        self.pageSize = pageSize
-        self.pageNumber = pageNumber
-        self.total = total
-        self.nextUri = nextUri
-        self.previousUri = previousUri
-        self.lastUri = lastUri
-        self.firstUri = firstUri
-        self.selfUri = selfUri
-        self.pageCount = pageCount
-    }
-
-
-}
-
-
-
-
-public class OutcomePercentileCondition: Codable {
-
-
-
-
-
-
-
-    /** The outcome ID. */
-    public var outcomeId: String?
-    /** Percentile value for the selected outcome, at or above which the action map will trigger. */
-    public var maximumPercentile: Float?
-    /** Additional percentile condition, where if set, the action map will trigger if the current outcome percentile is lower or equal to the value. */
-    public var fallbackPercentile: Float?
-
-    public init(outcomeId: String?, maximumPercentile: Float?, fallbackPercentile: Float?) {
-        self.outcomeId = outcomeId
-        self.maximumPercentile = maximumPercentile
-        self.fallbackPercentile = fallbackPercentile
-    }
-
-
-}
-
-
-
-
 public class OutcomePredictor: Codable {
 
 
@@ -40472,42 +40372,13 @@ public class OutcomePredictorRequest: Codable {
 
 
 
-public class OutcomeQuantileCondition: Codable {
-
-
-
-
-
-
-
-    /** The outcome ID. */
-    public var outcomeId: String?
-    /** This Outcome Quantile Condition is met when sessionMaxQuantile of the OutcomeScore is above this value, (unless fallbackQuantile is set). Range 0.00-1.00 */
-    public var maxQuantileThreshold: Float?
-    /** (Optional) If set, this Condition is met when maxQuantileThreshold is met, AND the current quantile of the OutcomeScore is below this fallbackQuantileThreshold. Range 0.00-1.00 */
-    public var fallbackQuantileThreshold: Float?
-
-    public init(outcomeId: String?, maxQuantileThreshold: Float?, fallbackQuantileThreshold: Float?) {
-        self.outcomeId = outcomeId
-        self.maxQuantileThreshold = maxQuantileThreshold
-        self.fallbackQuantileThreshold = fallbackQuantileThreshold
-    }
-
-
-}
-
-
-
-
 public class OutcomeRef: Codable {
 
 
 
 
 
-    /** The globally unique identifier for the object. */
     public var _id: String?
-    /** The URI for this object */
     public var selfUri: String?
 
     public init(_id: String?, selfUri: String?) {
@@ -40539,69 +40410,6 @@ public class OutcomeRefRequest: Codable {
 
     public enum CodingKeys: String, CodingKey { 
         case _id = "id"
-    }
-
-
-}
-
-
-
-
-public class OutcomeRequest: Codable {
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    /** Whether or not the outcome is active. */
-    public var isActive: Bool?
-    /** The display name of the outcome. */
-    public var displayName: String?
-    /** The version of the outcome. */
-    public var version: Int?
-    /** A description of the outcome. */
-    public var _description: String?
-    /** Whether or not the outcome is positive. */
-    public var isPositive: Bool?
-    /** The context of the outcome. */
-    public var context: RequestContext?
-    /** The pattern of rules defining the filter of the outcome. */
-    public var journey: RequestJourney?
-    /** The field from the event indicating the associated value. */
-    public var associatedValueField: AssociatedValueField?
-
-    public init(isActive: Bool?, displayName: String?, version: Int?, _description: String?, isPositive: Bool?, context: RequestContext?, journey: RequestJourney?, associatedValueField: AssociatedValueField?) {
-        self.isActive = isActive
-        self.displayName = displayName
-        self.version = version
-        self._description = _description
-        self.isPositive = isPositive
-        self.context = context
-        self.journey = journey
-        self.associatedValueField = associatedValueField
-    }
-
-    public enum CodingKeys: String, CodingKey { 
-        case isActive
-        case displayName
-        case version
-        case _description = "description"
-        case isPositive
-        case context
-        case journey
-        case associatedValueField
     }
 
 
@@ -43352,6 +43160,159 @@ public class QueueConversationCallbackEventTopicJourneyContext: Codable {
         self.customer = customer
         self.customerSession = customerSession
         self.triggeringAction = triggeringAction
+    }
+
+
+}
+
+
+
+
+public class QueueConversationEventTopicConversation: Codable {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    public var _id: String?
+    public var maxParticipants: Int64?
+    public var participants: [QueueConversationEventTopicParticipant]?
+    public var recentTransfers: [QueueConversationEventTopicTransferResponse]?
+    public var recordingState: String?
+    public var address: String?
+    public var externalTag: String?
+    public var utilizationLabelId: String?
+    public var accessAttributes: [String]?
+    public var securePause: Bool?
+    public var inactivityTimeout: Date?
+    public var associatedConversation: QueueConversationEventTopicDomainEntityRef?
+    public var consultationConversations: [QueueConversationEventTopicDomainEntityRef]?
+    public var divisions: [QueueConversationEventTopicConversationDivisionMembership]?
+
+    public init(_id: String?, maxParticipants: Int64?, participants: [QueueConversationEventTopicParticipant]?, recentTransfers: [QueueConversationEventTopicTransferResponse]?, recordingState: String?, address: String?, externalTag: String?, utilizationLabelId: String?, accessAttributes: [String]?, securePause: Bool?, inactivityTimeout: Date?, associatedConversation: QueueConversationEventTopicDomainEntityRef?, consultationConversations: [QueueConversationEventTopicDomainEntityRef]?, divisions: [QueueConversationEventTopicConversationDivisionMembership]?) {
+        self._id = _id
+        self.maxParticipants = maxParticipants
+        self.participants = participants
+        self.recentTransfers = recentTransfers
+        self.recordingState = recordingState
+        self.address = address
+        self.externalTag = externalTag
+        self.utilizationLabelId = utilizationLabelId
+        self.accessAttributes = accessAttributes
+        self.securePause = securePause
+        self.inactivityTimeout = inactivityTimeout
+        self.associatedConversation = associatedConversation
+        self.consultationConversations = consultationConversations
+        self.divisions = divisions
+    }
+
+    public enum CodingKeys: String, CodingKey { 
+        case _id = "id"
+        case maxParticipants
+        case participants
+        case recentTransfers
+        case recordingState
+        case address
+        case externalTag
+        case utilizationLabelId
+        case accessAttributes
+        case securePause
+        case inactivityTimeout
+        case associatedConversation
+        case consultationConversations
+        case divisions
+    }
+
+
+}
+
+
+
+
+public class QueueConversationEventTopicDisconnectReason: Codable {
+
+    public enum ModelType: String, Codable { 
+        case q850 = "q850"
+        case sip = "sip"
+    }
+
+
+
+
+
+
+
+    /** Disconnect reason protocol type. */
+    public var type: ModelType?
+    /** Protocol specific reason code. See the Q.850 and SIP specs. */
+    public var code: Int64?
+    /** Human readable English description of the disconnect reason. */
+    public var phrase: String?
+    /** Final disconnect reason code that triggered the disposition result. */
+    public var reason: String?
+
+    public init(type: ModelType?, code: Int64?, phrase: String?, reason: String?) {
+        self.type = type
+        self.code = code
+        self.phrase = phrase
+        self.reason = reason
+    }
+
+
+}
+
+
+
+/** Answering Machine Detection timeout configuration. */
+
+public class QueueConversationEventTopicDispositionAmdTimeout: Codable {
+
+
+
+
+
+
+
+
+
+    /** Configured AMD timeout value. */
+    public var timeoutMs: Int64?
+    /** Configured option for when to start the AMD timer, such as on line connect or speech start. */
+    public var timerStartEvent: String?
+    /** Timer start time, measured in epoch milliseconds. */
+    public var timerStartTime: Double?
+    /** Timer end time, measured in epoch milliseconds. */
+    public var timerEndTime: Double?
+
+    public init(timeoutMs: Int64?, timerStartEvent: String?, timerStartTime: Double?, timerEndTime: Double?) {
+        self.timeoutMs = timeoutMs
+        self.timerStartEvent = timerStartEvent
+        self.timerStartTime = timerStartTime
+        self.timerEndTime = timerEndTime
     }
 
 
@@ -47104,6 +47065,79 @@ public class ReportingTurnKnowledge: Codable {
         self.knowledgeBaseId = knowledgeBaseId
         self.feedback = feedback
         self.search = search
+    }
+
+
+}
+
+
+
+
+public class ReprocessInteractionsByJobIdResponse: Codable {
+
+
+
+    public var url: String?
+
+    public init(url: String?) {
+        self.url = url
+    }
+
+
+}
+
+
+
+
+public class ReprocessJobEntityListingResponse: Codable {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    public var entities: [ReprocessJobResponse]?
+    public var pageSize: Int?
+    public var pageNumber: Int?
+    public var total: Int64?
+    /** The total number of queued jobs. */
+    public var queueTotal: Int?
+    public var nextUri: String?
+    public var previousUri: String?
+    public var lastUri: String?
+    public var firstUri: String?
+    public var selfUri: String?
+    public var pageCount: Int?
+
+    public init(entities: [ReprocessJobResponse]?, pageSize: Int?, pageNumber: Int?, total: Int64?, queueTotal: Int?, nextUri: String?, previousUri: String?, lastUri: String?, firstUri: String?, selfUri: String?, pageCount: Int?) {
+        self.entities = entities
+        self.pageSize = pageSize
+        self.pageNumber = pageNumber
+        self.total = total
+        self.queueTotal = queueTotal
+        self.nextUri = nextUri
+        self.previousUri = previousUri
+        self.lastUri = lastUri
+        self.firstUri = firstUri
+        self.selfUri = selfUri
+        self.pageCount = pageCount
     }
 
 
@@ -56610,22 +56644,18 @@ public class V2StaTopicsDetectedRealtimeTopicRealTimeTopicTag: Codable {
 
 
 
-
-
     public var topicId: String?
     public var topicName: String?
     public var participant: String?
     public var topicPhrase: String?
     public var matchedTranscript: String?
-    public var confidence: Int64?
 
-    public init(topicId: String?, topicName: String?, participant: String?, topicPhrase: String?, matchedTranscript: String?, confidence: Int64?) {
+    public init(topicId: String?, topicName: String?, participant: String?, topicPhrase: String?, matchedTranscript: String?) {
         self.topicId = topicId
         self.topicName = topicName
         self.participant = participant
         self.topicPhrase = topicPhrase
         self.matchedTranscript = matchedTranscript
-        self.confidence = confidence
     }
 
 
@@ -57584,7 +57614,7 @@ public class WebEventResponse: Codable {
 
     /** Identifier of the customer in the source of the event. */
     public var customerId: String?
-    /** Represents the action the customer performed. Event types are created for each unique event name and can be faceted on in segment and outcome conditions. A valid event name must only contain alphanumeric characters and underscores. A good event name is typically an object followed by the action performed in past tense, e.g. page_viewed, order_completed, user_registered. */
+    /** Represents the action the customer performed. Event types are created for each unique event name and can be faceted on in segment conditions. A valid event name must only contain alphanumeric characters and underscores. A good event name is typically an object followed by the action performed in past tense, e.g. page_viewed, order_completed, user_registered. */
     public var eventName: String?
     /** Type of identifier for the customer ID (e.g., cookie). */
     public var customerIdType: String?

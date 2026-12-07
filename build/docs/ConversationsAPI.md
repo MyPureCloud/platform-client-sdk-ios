@@ -48,6 +48,7 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**getConversationSuggestion**](ConversationsAPI#getConversationSuggestion) | Get Suggestion. |
 | [**getConversationSuggestions**](ConversationsAPI#getConversationSuggestions) | Get all suggestions for a conversation. |
 | [**getConversationSummaries**](ConversationsAPI#getConversationSummaries) | Get the summaries of the conversation. |
+| [**getConversationSummary**](ConversationsAPI#getConversationSummary) | Get a single conversation summary by ID. |
 | [**getConversations**](ConversationsAPI#getConversations) | Get active conversations for the logged in user |
 | [**getConversationsCall**](ConversationsAPI#getConversationsCall) | Get call conversation |
 | [**getConversationsCallParticipantCommunicationWrapup**](ConversationsAPI#getConversationsCallParticipantCommunicationWrapup) | Get the wrap-up for this conversation communication.  |
@@ -248,6 +249,7 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**postConversationsEmailParticipantCommunicationWrapup**](ConversationsAPI#postConversationsEmailParticipantCommunicationWrapup) | Apply wrap-up for this conversation communication |
 | [**postConversationsEmailParticipantReplace**](ConversationsAPI#postConversationsEmailParticipantReplace) | Replace this participant with the specified user and/or address |
 | [**postConversationsEmailReconnect**](ConversationsAPI#postConversationsEmailReconnect) | Reconnect the user to the most recently disconnected customer on a fully disconnected email conversation |
+| [**postConversationsEmailSummaries**](ConversationsAPI#postConversationsEmailSummaries) | Request an on-demand summary for an email conversation. |
 | [**postConversationsEmails**](ConversationsAPI#postConversationsEmails) | Create an email conversation |
 | [**postConversationsEmailsAgentless**](ConversationsAPI#postConversationsEmailsAgentless) | Create an email conversation, per API |
 | [**postConversationsFaxes**](ConversationsAPI#postConversationsFaxes) | Create Fax Conversation |
@@ -2556,6 +2558,58 @@ ConversationsAPI.getConversationSummaries(conversationId: conversationId) { (res
 ### Return type
 
 [**ConversationSummariesGetResponse**](ConversationSummariesGetResponse)
+
+
+## getConversationSummary
+
+
+
+> [ConversationSummary](ConversationSummary) getConversationSummary(conversationId, summaryId)
+
+Get a single conversation summary by ID.
+
+
+
+Wraps GET /api/v2/conversations/{conversationId}/summaries/{summaryId}  
+
+Requires ALL permissions: 
+
+* conversation:summary:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let conversationId: String = "" // Conversation ID
+let summaryId: String = "" // Summary ID
+
+// Code example
+ConversationsAPI.getConversationSummary(conversationId: conversationId, summaryId: summaryId) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("ConversationsAPI.getConversationSummary was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **conversationId** | **String**| Conversation ID | |
+| **summaryId** | **String**| Summary ID | |
+
+
+### Return type
+
+[**ConversationSummary**](ConversationSummary)
 
 
 ## getConversations
@@ -13041,6 +13095,58 @@ ConversationsAPI.postConversationsEmailReconnect(conversationId: conversationId)
 `nil` (empty response body)
 
 
+## postConversationsEmailSummaries
+
+
+
+> [OnDemandEmailSummaryAcceptedResponse](OnDemandEmailSummaryAcceptedResponse) postConversationsEmailSummaries(conversationId, body)
+
+Request an on-demand summary for an email conversation.
+
+
+
+Wraps POST /api/v2/conversations/emails/{conversationId}/summaries  
+
+Requires ALL permissions: 
+
+* conversation:emailSummary:add
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let conversationId: String = "" // Conversation ID
+let body: OnDemandConversationSummaryRequest = new OnDemandConversationSummaryRequest(...) // On-demand summary request
+
+// Code example
+ConversationsAPI.postConversationsEmailSummaries(conversationId: conversationId, body: body) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("ConversationsAPI.postConversationsEmailSummaries was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **conversationId** | **String**| Conversation ID | |
+| **body** | [**OnDemandConversationSummaryRequest**](OnDemandConversationSummaryRequest)| On-demand summary request | [optional] |
+
+
+### Return type
+
+[**OnDemandEmailSummaryAcceptedResponse**](OnDemandEmailSummaryAcceptedResponse)
+
+
 ## postConversationsEmails
 
 
@@ -16354,4 +16460,4 @@ ConversationsAPI.putConversationsVideoRecordingstate(conversationId: conversatio
 **String**
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

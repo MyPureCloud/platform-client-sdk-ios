@@ -6,7 +6,6 @@
 
 |Name | Type | Description | Notes|
 |------------ | ------------- | ------------- | -------------|
-| **organizationId** | **String** |  | [optional] |
 | **conversationId** | [**UUID**](UUID) |  | [optional] |
 | **communicationId** | [**UUID**](UUID) |  | [optional] |
 | **programId** | [**UUID**](UUID) |  | [optional] |
@@ -15,4 +14,4 @@
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_
