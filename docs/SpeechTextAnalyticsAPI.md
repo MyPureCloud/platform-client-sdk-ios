@@ -7,6 +7,7 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**deleteSpeechandtextanalyticsCategory**](SpeechTextAnalyticsAPI#deleteSpeechandtextanalyticsCategory) | Delete a Speech &amp; Text Analytics category by ID |
 | [**deleteSpeechandtextanalyticsDictionaryfeedbackDictionaryFeedbackId**](SpeechTextAnalyticsAPI#deleteSpeechandtextanalyticsDictionaryfeedbackDictionaryFeedbackId) | Delete a Speech &amp; Text Analytics DictionaryFeedback by Id |
 | [**deleteSpeechandtextanalyticsProgram**](SpeechTextAnalyticsAPI#deleteSpeechandtextanalyticsProgram) | Delete a Speech &amp; Text Analytics program by id |
+| [**deleteSpeechandtextanalyticsReprocessingJob**](SpeechTextAnalyticsAPI#deleteSpeechandtextanalyticsReprocessingJob) | Delete a Speech &amp; Text Analytics Reprocessing job by Id |
 | [**deleteSpeechandtextanalyticsSentimentfeedback**](SpeechTextAnalyticsAPI#deleteSpeechandtextanalyticsSentimentfeedback) | Delete All Speech &amp; Text Analytics SentimentFeedback |
 | [**deleteSpeechandtextanalyticsSentimentfeedbackSentimentFeedbackId**](SpeechTextAnalyticsAPI#deleteSpeechandtextanalyticsSentimentfeedbackSentimentFeedbackId) | Delete a Speech &amp; Text Analytics SentimentFeedback by Id |
 | [**deleteSpeechandtextanalyticsTopic**](SpeechTextAnalyticsAPI#deleteSpeechandtextanalyticsTopic) | Delete a Speech &amp; Text Analytics topic by id |
@@ -35,6 +36,9 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**getSpeechandtextanalyticsProgramsTopiclinksJob**](SpeechTextAnalyticsAPI#getSpeechandtextanalyticsProgramsTopiclinksJob) | Get a Speech &amp; Text Analytics program-topic links job by id |
 | [**getSpeechandtextanalyticsProgramsTranscriptionenginesDialects**](SpeechTextAnalyticsAPI#getSpeechandtextanalyticsProgramsTranscriptionenginesDialects) | Get supported dialects for each transcription engine |
 | [**getSpeechandtextanalyticsProgramsUnpublished**](SpeechTextAnalyticsAPI#getSpeechandtextanalyticsProgramsUnpublished) | Get the list of Speech &amp; Text Analytics unpublished programs |
+| [**getSpeechandtextanalyticsReprocessingJob**](SpeechTextAnalyticsAPI#getSpeechandtextanalyticsReprocessingJob) | Get a Speech &amp; Text Analytics reprocess job by id |
+| [**getSpeechandtextanalyticsReprocessingJobInteractions**](SpeechTextAnalyticsAPI#getSpeechandtextanalyticsReprocessingJobInteractions) | Get a Speech &amp; Text Analytics Reprocessing interactions statuses by job id |
+| [**getSpeechandtextanalyticsReprocessingJobs**](SpeechTextAnalyticsAPI#getSpeechandtextanalyticsReprocessingJobs) | Get the list of Speech &amp; Text Analytics reprocess jobs |
 | [**getSpeechandtextanalyticsSentimentDialects**](SpeechTextAnalyticsAPI#getSpeechandtextanalyticsSentimentDialects) | Get the list of Speech &amp; Text Analytics sentiment supported dialects |
 | [**getSpeechandtextanalyticsSentimentfeedback**](SpeechTextAnalyticsAPI#getSpeechandtextanalyticsSentimentfeedback) | Get the list of Speech &amp; Text Analytics SentimentFeedback |
 | [**getSpeechandtextanalyticsSettings**](SpeechTextAnalyticsAPI#getSpeechandtextanalyticsSettings) | Get Speech And Text Analytics Settings |
@@ -55,6 +59,7 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**postSpeechandtextanalyticsPrograms**](SpeechTextAnalyticsAPI#postSpeechandtextanalyticsPrograms) | Create new Speech &amp; Text Analytics program |
 | [**postSpeechandtextanalyticsProgramsGeneralJobs**](SpeechTextAnalyticsAPI#postSpeechandtextanalyticsProgramsGeneralJobs) | Create new Speech &amp; Text Analytics general program job |
 | [**postSpeechandtextanalyticsProgramsPublishjobs**](SpeechTextAnalyticsAPI#postSpeechandtextanalyticsProgramsPublishjobs) | Create new Speech &amp; Text Analytics publish programs job |
+| [**postSpeechandtextanalyticsReprocessingJobs**](SpeechTextAnalyticsAPI#postSpeechandtextanalyticsReprocessingJobs) | Create a Speech &amp; Text Analytics reprocess job. |
 | [**postSpeechandtextanalyticsSentimentfeedback**](SpeechTextAnalyticsAPI#postSpeechandtextanalyticsSentimentfeedback) | Create a Speech &amp; Text Analytics SentimentFeedback |
 | [**postSpeechandtextanalyticsTopics**](SpeechTextAnalyticsAPI#postSpeechandtextanalyticsTopics) | Create new Speech &amp; Text Analytics topic |
 | [**postSpeechandtextanalyticsTopicsGeneratedphrasesJobs**](SpeechTextAnalyticsAPI#postSpeechandtextanalyticsTopicsGeneratedphrasesJobs) | Create new Speech &amp; Text Analytics GenAI topic phrases generation job |
@@ -220,6 +225,55 @@ SpeechTextAnalyticsAPI.deleteSpeechandtextanalyticsProgram(programId: programId,
 ### Return type
 
 [**DeleteProgramResponse**](DeleteProgramResponse)
+
+
+## deleteSpeechandtextanalyticsReprocessingJob
+
+
+
+> Void deleteSpeechandtextanalyticsReprocessingJob(jobId)
+
+Delete a Speech &amp; Text Analytics Reprocessing job by Id
+
+
+
+Wraps DELETE /api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}  
+
+Requires ALL permissions: 
+
+* speechAndTextAnalytics:reprocessInteractions:delete
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let jobId: String = "" // The Id of the Reprocessing job
+
+// Code example
+SpeechTextAnalyticsAPI.deleteSpeechandtextanalyticsReprocessingJob(jobId: jobId) { (error) in
+    if let error = error {
+        dump(error)
+    } else {
+        print("SpeechTextAnalyticsAPI.deleteSpeechandtextanalyticsReprocessingJob was successful")
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **jobId** | **String**| The Id of the Reprocessing job | |
+
+
+### Return type
+
+`nil` (empty response body)
 
 
 ## deleteSpeechandtextanalyticsSentimentfeedback
@@ -1670,6 +1724,162 @@ SpeechTextAnalyticsAPI.getSpeechandtextanalyticsProgramsUnpublished(nextPage: ne
 [**UnpublishedProgramsEntityListing**](UnpublishedProgramsEntityListing)
 
 
+## getSpeechandtextanalyticsReprocessingJob
+
+
+
+> [ReprocessJobResponse](ReprocessJobResponse) getSpeechandtextanalyticsReprocessingJob(jobId)
+
+Get a Speech &amp; Text Analytics reprocess job by id
+
+
+
+Wraps GET /api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}  
+
+Requires ALL permissions: 
+
+* speechAndTextAnalytics:reprocessInteractions:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let jobId: String = "" // The Id of the Reprocessing job
+
+// Code example
+SpeechTextAnalyticsAPI.getSpeechandtextanalyticsReprocessingJob(jobId: jobId) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("SpeechTextAnalyticsAPI.getSpeechandtextanalyticsReprocessingJob was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **jobId** | **String**| The Id of the Reprocessing job | |
+
+
+### Return type
+
+[**ReprocessJobResponse**](ReprocessJobResponse)
+
+
+## getSpeechandtextanalyticsReprocessingJobInteractions
+
+
+
+> [ReprocessInteractionsByJobIdResponse](ReprocessInteractionsByJobIdResponse) getSpeechandtextanalyticsReprocessingJobInteractions(jobId)
+
+Get a Speech &amp; Text Analytics Reprocessing interactions statuses by job id
+
+
+
+Wraps GET /api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}/interactions  
+
+Requires ALL permissions: 
+
+* speechAndTextAnalytics:reprocessInteractions:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let jobId: String = "" // The Id of the Reprocessing job
+
+// Code example
+SpeechTextAnalyticsAPI.getSpeechandtextanalyticsReprocessingJobInteractions(jobId: jobId) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("SpeechTextAnalyticsAPI.getSpeechandtextanalyticsReprocessingJobInteractions was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **jobId** | **String**| The Id of the Reprocessing job | |
+
+
+### Return type
+
+[**ReprocessInteractionsByJobIdResponse**](ReprocessInteractionsByJobIdResponse)
+
+
+## getSpeechandtextanalyticsReprocessingJobs
+
+
+
+> [ReprocessJobEntityListingResponse](ReprocessJobEntityListingResponse) getSpeechandtextanalyticsReprocessingJobs(pageSize, pageNumber, sortOrder, name)
+
+Get the list of Speech &amp; Text Analytics reprocess jobs
+
+
+
+Wraps GET /api/v2/speechandtextanalytics/reprocessing/jobs  
+
+Requires ALL permissions: 
+
+* speechAndTextAnalytics:reprocessInteractions:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let pageSize: Int = 0 // The page size for the listing. The max that will be returned is 100. Default is 25.
+let pageNumber: Int = 0 // The page number for the listing. Defaults to 1.
+let sortOrder: SpeechTextAnalyticsAPI.SortOrder_getSpeechandtextanalyticsReprocessingJobs = SpeechTextAnalyticsAPI.SortOrder_getSpeechandtextanalyticsReprocessingJobs.enummember // Results are sorted by dateCreated. Please choose the sort order. The default is descending (desc).
+let name: String = "" // Case insensitive partial name to filter by.
+
+// Code example
+SpeechTextAnalyticsAPI.getSpeechandtextanalyticsReprocessingJobs(pageSize: pageSize, pageNumber: pageNumber, sortOrder: sortOrder, name: name) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("SpeechTextAnalyticsAPI.getSpeechandtextanalyticsReprocessingJobs was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **pageSize** | **Int**| The page size for the listing. The max that will be returned is 100. Default is 25. | [optional] |
+| **pageNumber** | **Int**| The page number for the listing. Defaults to 1. | [optional] |
+| **sortOrder** | **String**| Results are sorted by dateCreated. Please choose the sort order. The default is descending (desc). | [optional]<br />**Values**: asc ("asc"), desc ("desc") |
+| **name** | **String**| Case insensitive partial name to filter by. | [optional] |
+
+
+### Return type
+
+[**ReprocessJobEntityListingResponse**](ReprocessJobEntityListingResponse)
+
+
 ## getSpeechandtextanalyticsSentimentDialects
 
 
@@ -2680,6 +2890,56 @@ SpeechTextAnalyticsAPI.postSpeechandtextanalyticsProgramsPublishjobs(body: body)
 [**ProgramJob**](ProgramJob)
 
 
+## postSpeechandtextanalyticsReprocessingJobs
+
+
+
+> [ReprocessJobResponse](ReprocessJobResponse) postSpeechandtextanalyticsReprocessingJobs(body)
+
+Create a Speech &amp; Text Analytics reprocess job.
+
+
+
+Wraps POST /api/v2/speechandtextanalytics/reprocessing/jobs  
+
+Requires ALL permissions: 
+
+* speechAndTextAnalytics:reprocessInteractions:add
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let body: CreateReprocessJobRequest = new CreateReprocessJobRequest(...) // The ReprocessJob to create
+
+// Code example
+SpeechTextAnalyticsAPI.postSpeechandtextanalyticsReprocessingJobs(body: body) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("SpeechTextAnalyticsAPI.postSpeechandtextanalyticsReprocessingJobs was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **body** | [**CreateReprocessJobRequest**](CreateReprocessJobRequest)| The ReprocessJob to create | |
+
+
+### Return type
+
+[**ReprocessJobResponse**](ReprocessJobResponse)
+
+
 ## postSpeechandtextanalyticsSentimentfeedback
 
 
@@ -3399,4 +3659,4 @@ SpeechTextAnalyticsAPI.putSpeechandtextanalyticsTopic(topicId: topicId, body: bo
 [**Topic**](Topic)
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

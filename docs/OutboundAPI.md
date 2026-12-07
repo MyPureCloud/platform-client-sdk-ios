@@ -71,6 +71,7 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**getOutboundContactlistsDivisionviews**](OutboundAPI#getOutboundContactlistsDivisionviews) | Query a list of simplified contact list objects. |
 | [**getOutboundContactlisttemplate**](OutboundAPI#getOutboundContactlisttemplate) | Get Contact List Template |
 | [**getOutboundContactlisttemplates**](OutboundAPI#getOutboundContactlisttemplates) | Query a list of contact list templates |
+| [**getOutboundDiagnosticsCampaignCurrentstate**](OutboundAPI#getOutboundDiagnosticsCampaignCurrentstate) | Get current state for a campaign |
 | [**getOutboundDiagnosticsCampaignSummary**](OutboundAPI#getOutboundDiagnosticsCampaignSummary) | Get diagnostic summary for a single campaign |
 | [**getOutboundDigitalruleset**](OutboundAPI#getOutboundDigitalruleset) | Get an Outbound Digital Rule Set |
 | [**getOutboundDigitalrulesets**](OutboundAPI#getOutboundDigitalrulesets) | Query a list of Outbound Digital Rule Sets |
@@ -132,6 +133,7 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**postOutboundContactlistContactsBulkRemove**](OutboundAPI#postOutboundContactlistContactsBulkRemove) | Start an async job to delete contacts using a filter. |
 | [**postOutboundContactlistContactsBulkUpdate**](OutboundAPI#postOutboundContactlistContactsBulkUpdate) | Start an async job to bulk edit contacts. |
 | [**postOutboundContactlistContactsSearch**](OutboundAPI#postOutboundContactlistContactsSearch) | Query contacts from a contact list. |
+| [**postOutboundContactlistContactsSearchCounts**](OutboundAPI#postOutboundContactlistContactsSearchCounts) | Count contacts from a contact list matching filter criteria. |
 | [**postOutboundContactlistExport**](OutboundAPI#postOutboundContactlistExport) | Initiate the export of a contact list. |
 | [**postOutboundContactlistfilters**](OutboundAPI#postOutboundContactlistfilters) | Create Contact List Filter |
 | [**postOutboundContactlistfiltersBulkRetrieve**](OutboundAPI#postOutboundContactlistfiltersBulkRetrieve) | Retrieve multiple contact list filters |
@@ -143,6 +145,7 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**postOutboundContactlisttemplatesBulkAdd**](OutboundAPI#postOutboundContactlisttemplatesBulkAdd) | Add multiple contact list templates |
 | [**postOutboundContactlisttemplatesBulkRetrieve**](OutboundAPI#postOutboundContactlisttemplatesBulkRetrieve) | Get multiple contact list templates |
 | [**postOutboundConversationDnc**](OutboundAPI#postOutboundConversationDnc) | Add phone numbers to a Dialer DNC list. |
+| [**postOutboundDiagnosticsCampaignsCurrentstateBulk**](OutboundAPI#postOutboundDiagnosticsCampaignsCurrentstateBulk) | Get current state for multiple campaigns |
 | [**postOutboundDigitalrulesets**](OutboundAPI#postOutboundDigitalrulesets) | Create an Outbound Digital Rule Set |
 | [**postOutboundDnclistEmailaddresses**](OutboundAPI#postOutboundDnclistEmailaddresses) | Add email addresses to a DNC list. |
 | [**postOutboundDnclistExport**](OutboundAPI#postOutboundDnclistExport) | Initiate the export of a dnc list. |
@@ -3764,6 +3767,56 @@ OutboundAPI.getOutboundContactlisttemplates(pageSize: pageSize, pageNumber: page
 [**ContactListTemplateEntityListing**](ContactListTemplateEntityListing)
 
 
+## getOutboundDiagnosticsCampaignCurrentstate
+
+
+
+> [CampaignDiagnosticCurrentState](CampaignDiagnosticCurrentState) getOutboundDiagnosticsCampaignCurrentstate(campaignId)
+
+Get current state for a campaign
+
+
+
+Wraps GET /api/v2/outbound/diagnostics/campaigns/{campaignId}/currentstate  
+
+Requires ANY permissions: 
+
+* outbound:campaignDiagnosticCurrentState:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let campaignId: String = "" // Campaign ID
+
+// Code example
+OutboundAPI.getOutboundDiagnosticsCampaignCurrentstate(campaignId: campaignId) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("OutboundAPI.getOutboundDiagnosticsCampaignCurrentstate was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **campaignId** | **String**| Campaign ID | |
+
+
+### Return type
+
+[**CampaignDiagnosticCurrentState**](CampaignDiagnosticCurrentState)
+
+
 ## getOutboundDiagnosticsCampaignSummary
 
 
@@ -7022,6 +7075,58 @@ OutboundAPI.postOutboundContactlistContactsSearch(contactListId: contactListId, 
 [**ContactListingResponse**](ContactListingResponse)
 
 
+## postOutboundContactlistContactsSearchCounts
+
+
+
+> [ContactSearchCountResponse](ContactSearchCountResponse) postOutboundContactlistContactsSearchCounts(contactListId, body)
+
+Count contacts from a contact list matching filter criteria.
+
+
+
+Wraps POST /api/v2/outbound/contactlists/{contactListId}/contacts/search/counts  
+
+Requires ANY permissions: 
+
+* outbound:contact:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let contactListId: String = "" // Contact List ID
+let body: ContactSearchCountRequest = new ContactSearchCountRequest(...) // Contact count parameters.
+
+// Code example
+OutboundAPI.postOutboundContactlistContactsSearchCounts(contactListId: contactListId, body: body) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("OutboundAPI.postOutboundContactlistContactsSearchCounts was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **contactListId** | **String**| Contact List ID | |
+| **body** | [**ContactSearchCountRequest**](ContactSearchCountRequest)| Contact count parameters. | |
+
+
+### Return type
+
+[**ContactSearchCountResponse**](ContactSearchCountResponse)
+
+
 ## postOutboundContactlistExport
 
 
@@ -7576,6 +7681,56 @@ OutboundAPI.postOutboundConversationDnc(conversationId: conversationId) { (error
 ### Return type
 
 `nil` (empty response body)
+
+
+## postOutboundDiagnosticsCampaignsCurrentstateBulk
+
+
+
+> [CampaignDiagnosticCurrentStateEntityListing](CampaignDiagnosticCurrentStateEntityListing) postOutboundDiagnosticsCampaignsCurrentstateBulk(body)
+
+Get current state for multiple campaigns
+
+
+
+Wraps POST /api/v2/outbound/diagnostics/campaigns/currentstate/bulk  
+
+Requires ANY permissions: 
+
+* outbound:campaignDiagnosticCurrentState:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let body: CampaignDiagnosticCurrentStateBulkRetrieveBody = new CampaignDiagnosticCurrentStateBulkRetrieveBody(...) // Campaign IDs to retrieve diagnostic state for.
+
+// Code example
+OutboundAPI.postOutboundDiagnosticsCampaignsCurrentstateBulk(body: body) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("OutboundAPI.postOutboundDiagnosticsCampaignsCurrentstateBulk was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **body** | [**CampaignDiagnosticCurrentStateBulkRetrieveBody**](CampaignDiagnosticCurrentStateBulkRetrieveBody)| Campaign IDs to retrieve diagnostic state for. | |
+
+
+### Return type
+
+[**CampaignDiagnosticCurrentStateEntityListing**](CampaignDiagnosticCurrentStateEntityListing)
 
 
 ## postOutboundDigitalrulesets
@@ -9557,4 +9712,4 @@ OutboundAPI.putOutboundWrapupcodemappings(body: body) { (response, error) in
 [**WrapUpCodeMapping**](WrapUpCodeMapping)
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

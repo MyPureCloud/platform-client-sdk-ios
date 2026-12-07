@@ -13,7 +13,9 @@
 | **adherenceStateCounts** | [**[AgentStateAdherenceStateCount]**]([AgentStateAdherenceStateCount]) | List of count by adherence state | [optional] |
 | **scheduledActivityCategoryCounts** | [**[AgentStateActivityCategoryCount]**]([AgentStateActivityCategoryCount]) | List of count by scheduled activity category | [optional] |
 | **actualActivityCategoryCounts** | [**[AgentStateActivityCategoryCount]**]([AgentStateActivityCategoryCount]) | List of count by actual activity category | [optional] |
+| **workitemStatusCategoryCounts** | [**[AgentStateWorkitemStatusCategoryCount]**]([AgentStateWorkitemStatusCategoryCount]) | List of workitem count by status category | [optional] |
+| **workitemAssignmentStateCounts** | [**[AgentStateWorkitemAssignmentStateCount]**]([AgentStateWorkitemAssignmentStateCount]) | List of workitem count by assignment state | [optional] |
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

@@ -5,11 +5,15 @@ All URIs are relative to *https://api.mypurecloud.com*
 | Method | Description |
 | ------------- | ------------- |
 | [**deleteAgenticVirtualagentJobs**](AIStudioAPI#deleteAgenticVirtualagentJobs) | Start the deletion of a virtualAgent. |
+| [**deleteConversationsEmailsSummariesSetting**](AIStudioAPI#deleteConversationsEmailsSummariesSetting) | Delete an email summary setting. |
 | [**deleteConversationsSummariesSetting**](AIStudioAPI#deleteConversationsSummariesSetting) | Delete a summary setting. |
 | [**deleteGuideJobs**](AIStudioAPI#deleteGuideJobs) | Start the deletion of a guide. |
 | [**getAgenticVirtualagent**](AIStudioAPI#getAgenticVirtualagent) | Get virtual agent. |
 | [**getAgenticVirtualagentJob**](AIStudioAPI#getAgenticVirtualagentJob) | Get a virtualAgent job. |
 | [**getAgenticVirtualagents**](AIStudioAPI#getAgenticVirtualagents) | Get all virtual agents. |
+| [**getConversationsAllSummariesSettings**](AIStudioAPI#getConversationsAllSummariesSettings) | Get all email and live summary settings. |
+| [**getConversationsEmailsSummariesSetting**](AIStudioAPI#getConversationsEmailsSummariesSetting) | Retrieve an email summary setting. |
+| [**getConversationsEmailsSummariesSettings**](AIStudioAPI#getConversationsEmailsSummariesSettings) | Get all email summary settings. |
 | [**getConversationsSummariesSetting**](AIStudioAPI#getConversationsSummariesSetting) | Receive a summary setting. |
 | [**getConversationsSummariesSettings**](AIStudioAPI#getConversationsSummariesSettings) | Get all summary settings. |
 | [**getGuide**](AIStudioAPI#getGuide) | Get guide. |
@@ -25,6 +29,8 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**patchGuideVersion**](AIStudioAPI#patchGuideVersion) | Update a guide version. |
 | [**postAgenticVirtualagentVersionJobs**](AIStudioAPI#postAgenticVirtualagentVersionJobs) | Start the publishing of a virtual agent version. |
 | [**postAgenticVirtualagents**](AIStudioAPI#postAgenticVirtualagents) | Create a virtual agent. |
+| [**postConversationsEmailsSummariesPreview**](AIStudioAPI#postConversationsEmailsSummariesPreview) | Trigger summary preview event generation. |
+| [**postConversationsEmailsSummariesSettings**](AIStudioAPI#postConversationsEmailsSummariesSettings) | Create an email summary setting. |
 | [**postConversationsSummariesPreview**](AIStudioAPI#postConversationsSummariesPreview) | Trigger summary preview event generation. |
 | [**postConversationsSummariesSettings**](AIStudioAPI#postConversationsSummariesSettings) | Create a summary setting. |
 | [**postGuideSessionTurns**](AIStudioAPI#postGuideSessionTurns) | Add a turn to a guide session. |
@@ -35,6 +41,7 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**postGuidesTranscriptsDiscovery**](AIStudioAPI#postGuidesTranscriptsDiscovery) | Create a discovery job. |
 | [**postGuidesTranscriptsSnapshotGenerate**](AIStudioAPI#postGuidesTranscriptsSnapshotGenerate) | Create a guide generation job. |
 | [**postGuidesUploads**](AIStudioAPI#postGuidesUploads) | Generate presigned URL for uploading a file content to generate guide |
+| [**putConversationsEmailsSummariesSetting**](AIStudioAPI#putConversationsEmailsSummariesSetting) | Update an email summary setting. |
 | [**putConversationsSummariesSetting**](AIStudioAPI#putConversationsSummariesSetting) | Update a summary setting. |
 {: class="table-striped"}
 
@@ -87,6 +94,55 @@ AIStudioAPI.deleteAgenticVirtualagentJobs(virtualAgentId: virtualAgentId) { (res
 ### Return type
 
 [**AgenticVirtualAgentJob**](AgenticVirtualAgentJob)
+
+
+## deleteConversationsEmailsSummariesSetting
+
+
+
+> Void deleteConversationsEmailsSummariesSetting(summarySettingId)
+
+Delete an email summary setting.
+
+
+
+Wraps DELETE /api/v2/conversations/emails/summaries/settings/{summarySettingId}  
+
+Requires ALL permissions: 
+
+* aiStudio:summaryConfig:delete
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let summarySettingId: String = "" // Summary setting id
+
+// Code example
+AIStudioAPI.deleteConversationsEmailsSummariesSetting(summarySettingId: summarySettingId) { (error) in
+    if let error = error {
+        dump(error)
+    } else {
+        print("AIStudioAPI.deleteConversationsEmailsSummariesSetting was successful")
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **summarySettingId** | **String**| Summary setting id | |
+
+
+### Return type
+
+`nil` (empty response body)
 
 
 ## deleteConversationsSummariesSetting
@@ -350,6 +406,174 @@ AIStudioAPI.getAgenticVirtualagents(name: name, nameContains: nameContains, stat
 ### Return type
 
 [**AgenticVirtualAgentEntityListing**](AgenticVirtualAgentEntityListing)
+
+
+## getConversationsAllSummariesSettings
+
+
+
+> [SummarySettingsList](SummarySettingsList) getConversationsAllSummariesSettings(pageNumber, pageSize, name, sortOrder, sortBy)
+
+Get all email and live summary settings.
+
+
+
+Wraps GET /api/v2/conversations/all/summaries/settings  
+
+Requires ALL permissions: 
+
+* aiStudio:summaryConfig:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let pageNumber: Int = 0 // Page number.
+let pageSize: Int = 0 // Page size. The maximum page size is 100.
+let name: String = "" // Filter by partially matching name - case insensitive.
+let sortOrder: AIStudioAPI.SortOrder_getConversationsAllSummariesSettings = AIStudioAPI.SortOrder_getConversationsAllSummariesSettings.enummember // Sort Order. Default value desc.
+let sortBy: AIStudioAPI.SortBy_getConversationsAllSummariesSettings = AIStudioAPI.SortBy_getConversationsAllSummariesSettings.enummember // Sort by. Default value dateModified.
+
+// Code example
+AIStudioAPI.getConversationsAllSummariesSettings(pageNumber: pageNumber, pageSize: pageSize, name: name, sortOrder: sortOrder, sortBy: sortBy) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("AIStudioAPI.getConversationsAllSummariesSettings was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **pageNumber** | **Int**| Page number. | [optional] |
+| **pageSize** | **Int**| Page size. The maximum page size is 100. | [optional] |
+| **name** | **String**| Filter by partially matching name - case insensitive. | [optional] |
+| **sortOrder** | **String**| Sort Order. Default value desc. | [optional]<br />**Values**: asc ("asc"), desc ("desc") |
+| **sortBy** | **String**| Sort by. Default value dateModified. | [optional]<br />**Values**: datemodified ("dateModified"), name ("name"), interactiontype ("interactionType") |
+
+
+### Return type
+
+[**SummarySettingsList**](SummarySettingsList)
+
+
+## getConversationsEmailsSummariesSetting
+
+
+
+> [EmailSummarySetting](EmailSummarySetting) getConversationsEmailsSummariesSetting(summarySettingId)
+
+Retrieve an email summary setting.
+
+
+
+Wraps GET /api/v2/conversations/emails/summaries/settings/{summarySettingId}  
+
+Requires ALL permissions: 
+
+* aiStudio:summaryConfig:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let summarySettingId: String = "" // Summary setting id
+
+// Code example
+AIStudioAPI.getConversationsEmailsSummariesSetting(summarySettingId: summarySettingId) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("AIStudioAPI.getConversationsEmailsSummariesSetting was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **summarySettingId** | **String**| Summary setting id | |
+
+
+### Return type
+
+[**EmailSummarySetting**](EmailSummarySetting)
+
+
+## getConversationsEmailsSummariesSettings
+
+
+
+> [EmailSummarySettingEntityListing](EmailSummarySettingEntityListing) getConversationsEmailsSummariesSettings(pageNumber, pageSize, name, sortOrder, language, sortBy)
+
+Get all email summary settings.
+
+
+
+Wraps GET /api/v2/conversations/emails/summaries/settings  
+
+Requires ALL permissions: 
+
+* aiStudio:summaryConfig:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let pageNumber: Int = 0 // Page number.
+let pageSize: Int = 0 // Page size. The maximum page size is 100.
+let name: String = "" // Filter by partially matching name - case insensitive.
+let sortOrder: AIStudioAPI.SortOrder_getConversationsEmailsSummariesSettings = AIStudioAPI.SortOrder_getConversationsEmailsSummariesSettings.enummember // Sort Order. Default value desc.
+let language: String = "" // Filter by matching language - case insensitive.
+let sortBy: AIStudioAPI.SortBy_getConversationsEmailsSummariesSettings = AIStudioAPI.SortBy_getConversationsEmailsSummariesSettings.enummember // Sort by. Default value dateModified.
+
+// Code example
+AIStudioAPI.getConversationsEmailsSummariesSettings(pageNumber: pageNumber, pageSize: pageSize, name: name, sortOrder: sortOrder, language: language, sortBy: sortBy) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("AIStudioAPI.getConversationsEmailsSummariesSettings was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **pageNumber** | **Int**| Page number. | [optional] |
+| **pageSize** | **Int**| Page size. The maximum page size is 100. | [optional] |
+| **name** | **String**| Filter by partially matching name - case insensitive. | [optional] |
+| **sortOrder** | **String**| Sort Order. Default value desc. | [optional]<br />**Values**: asc ("asc"), desc ("desc") |
+| **language** | **String**| Filter by matching language - case insensitive. | [optional] |
+| **sortBy** | **String**| Sort by. Default value dateModified. | [optional]<br />**Values**: datemodified ("dateModified"), name ("name") |
+
+
+### Return type
+
+[**EmailSummarySettingEntityListing**](EmailSummarySettingEntityListing)
 
 
 ## getConversationsSummariesSetting
@@ -1146,6 +1370,105 @@ AIStudioAPI.postAgenticVirtualagents(body: body) { (response, error) in
 [**AgenticVirtualAgent**](AgenticVirtualAgent)
 
 
+## postConversationsEmailsSummariesPreview
+
+
+
+> Void postConversationsEmailsSummariesPreview(body)
+
+Trigger summary preview event generation.
+
+
+
+Wraps POST /api/v2/conversations/emails/summaries/preview  
+
+Requires ALL permissions: 
+
+* aiStudio:summaryPreview:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let body: EmailSummarySettingWithTranscript = new EmailSummarySettingWithTranscript(...) // 
+
+// Code example
+AIStudioAPI.postConversationsEmailsSummariesPreview(body: body) { (error) in
+    if let error = error {
+        dump(error)
+    } else {
+        print("AIStudioAPI.postConversationsEmailsSummariesPreview was successful")
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **body** | [**EmailSummarySettingWithTranscript**](EmailSummarySettingWithTranscript)|  | |
+
+
+### Return type
+
+`nil` (empty response body)
+
+
+## postConversationsEmailsSummariesSettings
+
+
+
+> [EmailSummarySetting](EmailSummarySetting) postConversationsEmailsSummariesSettings(body)
+
+Create an email summary setting.
+
+
+
+Wraps POST /api/v2/conversations/emails/summaries/settings  
+
+Requires ALL permissions: 
+
+* aiStudio:summaryConfig:add
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let body: EmailSummarySetting = new EmailSummarySetting(...) // 
+
+// Code example
+AIStudioAPI.postConversationsEmailsSummariesSettings(body: body) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("AIStudioAPI.postConversationsEmailsSummariesSettings was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **body** | [**EmailSummarySetting**](EmailSummarySetting)|  | |
+
+
+### Return type
+
+[**EmailSummarySetting**](EmailSummarySetting)
+
+
 ## postConversationsSummariesPreview
 
 
@@ -1659,6 +1982,58 @@ AIStudioAPI.postGuidesUploads(body: body) { (response, error) in
 [**UploadUrlResponse**](UploadUrlResponse)
 
 
+## putConversationsEmailsSummariesSetting
+
+
+
+> [EmailSummarySetting](EmailSummarySetting) putConversationsEmailsSummariesSetting(summarySettingId, body)
+
+Update an email summary setting.
+
+
+
+Wraps PUT /api/v2/conversations/emails/summaries/settings/{summarySettingId}  
+
+Requires ALL permissions: 
+
+* aiStudio:summaryConfig:edit
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let summarySettingId: String = "" // Summary setting id
+let body: EmailSummarySetting = new EmailSummarySetting(...) // 
+
+// Code example
+AIStudioAPI.putConversationsEmailsSummariesSetting(summarySettingId: summarySettingId, body: body) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("AIStudioAPI.putConversationsEmailsSummariesSetting was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **summarySettingId** | **String**| Summary setting id | |
+| **body** | [**EmailSummarySetting**](EmailSummarySetting)|  | |
+
+
+### Return type
+
+[**EmailSummarySetting**](EmailSummarySetting)
+
+
 ## putConversationsSummariesSetting
 
 
@@ -1711,4 +2086,4 @@ AIStudioAPI.putConversationsSummariesSetting(summarySettingId: summarySettingId,
 [**SummarySetting**](SummarySetting)
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

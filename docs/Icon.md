@@ -1,14 +1,14 @@
 # Icon
 
 ## Icon
-The icon for the launcher button
+An icon used in messenger configuration
 
 ## Properties
 
 |Name | Type | Description | Notes|
 |------------ | ------------- | ------------- | -------------|
-| **url** | **String** | Icon URL for the launcher button | [optional] |
+| **url** | **String** | URL for the icon image | [optional] |
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

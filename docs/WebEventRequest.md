@@ -7,7 +7,7 @@
 |Name | Type | Description | Notes|
 |------------ | ------------- | ------------- | -------------|
 | **customerCookieId** | **String** | A UUID representing the customer making the request. | |
-| **eventName** | **String** | Represents the action the customer performed. Event types are created for each unique event name and can be faceted on in segment and outcome conditions. A valid event name must only contain alphanumeric characters and underscores. A good event name is typically an object followed by the action performed in past tense, e.g. page_viewed, order_completed, user_registered. | |
+| **eventName** | **String** | Represents the action the customer performed. Event types are created for each unique event name and can be faceted on in segment conditions. A valid event name must only contain alphanumeric characters and underscores. A good event name is typically an object followed by the action performed in past tense, e.g. page_viewed, order_completed, user_registered. | |
 | **page** | [**RequestPage**](RequestPage) | The webpage where the user interaction occurred. | |
 | **userAgentString** | **String** | Override for HTTP User-Agent string from request header (see https://tools.ietf.org/html/rfc1945#section-10.15). | [optional] |
 | **browser** | [**WebEventBrowser**](WebEventBrowser) | Customer&#39;s browser. | [optional] |
@@ -22,4 +22,4 @@
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

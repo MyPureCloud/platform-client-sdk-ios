@@ -9,7 +9,8 @@ Notification settings that handles messenger notifications
 |------------ | ------------- | ------------- | -------------|
 | **enabled** | **Bool** | The toggle to enable or disable notifications. When enabled, PushNotificationTitle and PushNotificationBody localization keys are required. | [optional] |
 | **notificationContentType** | **String** | The notification content type settings for messenger | [optional] |
+| **icon** | [**Icon**](Icon) | The icon for the browser notification | [optional] |
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

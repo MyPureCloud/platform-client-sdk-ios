@@ -10,7 +10,8 @@
 | **conversation** | [**AddressableEntityRef**](AddressableEntityRef) | The id of the conversation that triggered the alert.  Only used for alerts based on instance-based conversation metrics. | [optional] |
 | **metricType** | **String** | The metric type that is monitored. | |
 | **entitiesAreTeamMembers** | **Bool** | Flag that indicated whether or not the alert is for a rule with a condition for all members of a team. | |
+| **anomalyEvent** | [**AnomalyEventSummary**](AnomalyEventSummary) | A summary of the Anomaly event that triggered the alert. | [optional] |
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

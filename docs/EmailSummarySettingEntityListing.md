@@ -1,12 +1,12 @@
-# OutcomeListing
+# EmailSummarySettingEntityListing
 
-## OutcomeListing
+## EmailSummarySettingEntityListing
 
 ## Properties
 
 |Name | Type | Description | Notes|
 |------------ | ------------- | ------------- | -------------|
-| **entities** | [**[Outcome]**]([Outcome]) |  | [optional] |
+| **entities** | [**[EmailSummarySetting]**]([EmailSummarySetting]) |  | [optional] |
 | **pageSize** | **Int** |  | [optional] |
 | **pageNumber** | **Int** |  | [optional] |
 | **total** | **Int64** |  | [optional] |
@@ -19,4 +19,4 @@
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

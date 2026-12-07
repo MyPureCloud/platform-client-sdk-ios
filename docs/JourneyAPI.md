@@ -9,7 +9,6 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**deleteJourneyActiontemplate**](JourneyAPI#deleteJourneyActiontemplate) | Delete a single action template. |
 | [**deleteJourneyExternaleventsConfiguration**](JourneyAPI#deleteJourneyExternaleventsConfiguration) | Delete an external events configuration. |
 | [**deleteJourneyExternaleventsSchema**](JourneyAPI#deleteJourneyExternaleventsSchema) | Delete a schema |
-| [**deleteJourneyOutcome**](JourneyAPI#deleteJourneyOutcome) | Deprecated. Delete an outcome. |
 | [**deleteJourneyOutcomesPredictor**](JourneyAPI#deleteJourneyOutcomesPredictor) | Deprecated. Delete an outcome predictor. |
 | [**deleteJourneySegment**](JourneyAPI#deleteJourneySegment) | Delete a segment. |
 | [**deleteJourneyView**](JourneyAPI#deleteJourneyView) | Delete a Journey View by ID |
@@ -36,8 +35,6 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**getJourneyExternaleventsSchemasCoretype**](JourneyAPI#getJourneyExternaleventsSchemasCoretype) | Get a core type from which all schemas are built |
 | [**getJourneyExternaleventsSchemasCoretypes**](JourneyAPI#getJourneyExternaleventsSchemasCoretypes) | Get the list of core types enabled for a specific namespace. |
 | [**getJourneyExternaleventsSchemasLimits**](JourneyAPI#getJourneyExternaleventsSchemasLimits) | Get quantitative limits on schemas |
-| [**getJourneyOutcome**](JourneyAPI#getJourneyOutcome) | Deprecated. Retrieve a single outcome. |
-| [**getJourneyOutcomes**](JourneyAPI#getJourneyOutcomes) | Deprecated. Retrieve all outcomes. |
 | [**getJourneyOutcomesPredictor**](JourneyAPI#getJourneyOutcomesPredictor) | Deprecated. Retrieve a single outcome predictor. |
 | [**getJourneyOutcomesPredictors**](JourneyAPI#getJourneyOutcomesPredictors) | Deprecated. Retrieve all outcome predictors. |
 | [**getJourneySegment**](JourneyAPI#getJourneySegment) | Retrieve a single segment. |
@@ -56,6 +53,7 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**getJourneyViewVersionJobsLatest**](JourneyAPI#getJourneyViewVersionJobsLatest) | Get the latest job of a journey view version. |
 | [**getJourneyViews**](JourneyAPI#getJourneyViews) | Get a list of Journey Views |
 | [**getJourneyViewsDataDetails**](JourneyAPI#getJourneyViewsDataDetails) | Get details about the data available for journey queries including oldest and newest event dates |
+| [**getJourneyViewsEffortScores**](JourneyAPI#getJourneyViewsEffortScores) | Get effort score data |
 | [**getJourneyViewsEventdefinition**](JourneyAPI#getJourneyViewsEventdefinition) | Get an Event Definition |
 | [**getJourneyViewsEventdefinitions**](JourneyAPI#getJourneyViewsEventdefinitions) | Get a list of Event Definitions |
 | [**getJourneyViewsEventdefinitionsExternal**](JourneyAPI#getJourneyViewsEventdefinitionsExternal) | Get external events for journey views |
@@ -66,7 +64,6 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**patchJourneyActionmap**](JourneyAPI#patchJourneyActionmap) | Update single action map. |
 | [**patchJourneyActiontemplate**](JourneyAPI#patchJourneyActiontemplate) | Update a single action template. |
 | [**patchJourneyExternaleventsConfiguration**](JourneyAPI#patchJourneyExternaleventsConfiguration) | Update an external events configuration. |
-| [**patchJourneyOutcome**](JourneyAPI#patchJourneyOutcome) | Deprecated. Update an outcome. |
 | [**patchJourneySegment**](JourneyAPI#patchJourneySegment) | Update a segment. |
 | [**patchJourneyViewVersionJob**](JourneyAPI#patchJourneyViewVersionJob) | Update the job for a journey view version. Only the status can be changed and only to Cancelled |
 | [**postAnalyticsJourneysAggregatesJobs**](JourneyAPI#postAnalyticsJourneysAggregatesJobs) | Query for journey aggregates asynchronously |
@@ -82,7 +79,6 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**postJourneyExternaleventsConfigurations**](JourneyAPI#postJourneyExternaleventsConfigurations) | Create an external events configuration. |
 | [**postJourneyExternaleventsSchemas**](JourneyAPI#postJourneyExternaleventsSchemas) | Create a schema |
 | [**postJourneyFlowsPathsQuery**](JourneyAPI#postJourneyFlowsPathsQuery) | Query for flow paths. |
-| [**postJourneyOutcomes**](JourneyAPI#postJourneyOutcomes) | Deprecated. Create an outcome. |
 | [**postJourneyOutcomesPredictors**](JourneyAPI#postJourneyOutcomesPredictors) | Deprecated. Create an outcome predictor. |
 | [**postJourneySegments**](JourneyAPI#postJourneySegments) | Create a segment. |
 | [**postJourneyViewSchedules**](JourneyAPI#postJourneyViewSchedules) | Add a new Schedule to a JourneyView |
@@ -338,57 +334,6 @@ JourneyAPI.deleteJourneyExternaleventsSchema(schemaId: schemaId) { (error) in
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
 | **schemaId** | **String**| Schema ID | |
-
-
-### Return type
-
-`nil` (empty response body)
-
-
-## deleteJourneyOutcome
-
-
-
-> Void deleteJourneyOutcome(outcomeId)
-
-Deprecated. Delete an outcome.
-
-Journey Outcomes is being removed. See https://help.genesys.cloud/announcements/genesys-cloud/deprecation-journey-outcomes/
-
-
-
-Wraps DELETE /api/v2/journey/outcomes/{outcomeId}  
-
-Requires ANY permissions: 
-
-* journey:outcome:delete
-
-### Example
-
-```{"language":"swift"}
-import PureCloudPlatformClientV2
-
-PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
-PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
-
-let outcomeId: String = "" // ID of the outcome.
-
-// Code example
-JourneyAPI.deleteJourneyOutcome(outcomeId: outcomeId) { (error) in
-    if let error = error {
-        dump(error)
-    } else {
-        print("JourneyAPI.deleteJourneyOutcome was successful")
-    }
-}
-```
-
-### Parameters
-
-
-| Name | Type | Description  | Notes |
-| ------------- | ------------- | ------------- | ------------- |
-| **outcomeId** | **String**| ID of the outcome. | |
 
 
 ### Return type
@@ -1752,120 +1697,6 @@ This endpoint does not require any parameters.
 [**SchemaQuantityLimits**](SchemaQuantityLimits)
 
 
-## getJourneyOutcome
-
-
-
-> [Outcome](Outcome) getJourneyOutcome(outcomeId)
-
-Deprecated. Retrieve a single outcome.
-
-Journey Outcomes is being removed. See https://help.genesys.cloud/announcements/genesys-cloud/deprecation-journey-outcomes/
-
-
-
-Wraps GET /api/v2/journey/outcomes/{outcomeId}  
-
-Requires ANY permissions: 
-
-* journey:outcome:view
-
-### Example
-
-```{"language":"swift"}
-import PureCloudPlatformClientV2
-
-PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
-PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
-
-let outcomeId: String = "" // ID of the outcome.
-
-// Code example
-JourneyAPI.getJourneyOutcome(outcomeId: outcomeId) { (response, error) in
-    if let error = error {
-        dump(error)
-    } else if let response = response {
-        print("JourneyAPI.getJourneyOutcome was successful")
-        dump(response)
-    }
-}
-```
-
-### Parameters
-
-
-| Name | Type | Description  | Notes |
-| ------------- | ------------- | ------------- | ------------- |
-| **outcomeId** | **String**| ID of the outcome. | |
-
-
-### Return type
-
-[**Outcome**](Outcome)
-
-
-## getJourneyOutcomes
-
-
-
-> [OutcomeListing](OutcomeListing) getJourneyOutcomes(pageNumber, pageSize, sortBy, outcomeIds, queryFields, queryValue)
-
-Deprecated. Retrieve all outcomes.
-
-Journey Outcomes is being removed. See https://help.genesys.cloud/announcements/genesys-cloud/deprecation-journey-outcomes/
-
-
-
-Wraps GET /api/v2/journey/outcomes  
-
-Requires ANY permissions: 
-
-* journey:outcome:view
-
-### Example
-
-```{"language":"swift"}
-import PureCloudPlatformClientV2
-
-PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
-PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
-
-let pageNumber: Int = 0 // Page number
-let pageSize: Int = 0 // Page size
-let sortBy: String = "" // Field(s) to sort by. The response can be sorted by any first level property on the Outcome response. Prefix with '-' for descending (e.g. sortBy=displayName,-createdDate).
-let outcomeIds: [String] = [""] // IDs of outcomes to return. Use of this parameter is not compatible with pagination, sorting or querying. A maximum of 20 outcomes are allowed per request.
-let queryFields: [String] = [""] // Outcome field(s) to query on. Requires 'queryValue' to also be set.
-let queryValue: String = "" // Value to query on using fuzzy matching. Requires 'queryFields' to also be set.
-
-// Code example
-JourneyAPI.getJourneyOutcomes(pageNumber: pageNumber, pageSize: pageSize, sortBy: sortBy, outcomeIds: outcomeIds, queryFields: queryFields, queryValue: queryValue) { (response, error) in
-    if let error = error {
-        dump(error)
-    } else if let response = response {
-        print("JourneyAPI.getJourneyOutcomes was successful")
-        dump(response)
-    }
-}
-```
-
-### Parameters
-
-
-| Name | Type | Description  | Notes |
-| ------------- | ------------- | ------------- | ------------- |
-| **pageNumber** | **Int**| Page number | [optional] |
-| **pageSize** | **Int**| Page size | [optional] |
-| **sortBy** | **String**| Field(s) to sort by. The response can be sorted by any first level property on the Outcome response. Prefix with '-' for descending (e.g. sortBy=displayName,-createdDate). | [optional] |
-| **outcomeIds** | [**[String]**](String)| IDs of outcomes to return. Use of this parameter is not compatible with pagination, sorting or querying. A maximum of 20 outcomes are allowed per request. | [optional] |
-| **queryFields** | [**[String]**](String)| Outcome field(s) to query on. Requires 'queryValue' to also be set. | [optional] |
-| **queryValue** | **String**| Value to query on using fuzzy matching. Requires 'queryFields' to also be set. | [optional] |
-
-
-### Return type
-
-[**OutcomeListing**](OutcomeListing)
-
-
 ## getJourneyOutcomesPredictor
 
 
@@ -2040,7 +1871,7 @@ import PureCloudPlatformClientV2
 PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
 PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
 
-let sortBy: String = "" // Field(s) to sort by. The response can be sorted by any first level property on the Outcome response. Prefix with '-' for descending (e.g. sortBy=displayName,-createdDate).
+let sortBy: String = "" // Field(s) to sort by. The response can be sorted by any first level property on the Segment response. Prefix with '-' for descending (e.g. sortBy=displayName,-createdDate).
 let pageSize: Int = 0 // Page size
 let pageNumber: Int = 0 // Page number
 let isActive: Bool = true // Determines whether or not to show only active segments.
@@ -2065,7 +1896,7 @@ JourneyAPI.getJourneySegments(sortBy: sortBy, pageSize: pageSize, pageNumber: pa
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **sortBy** | **String**| Field(s) to sort by. The response can be sorted by any first level property on the Outcome response. Prefix with '-' for descending (e.g. sortBy=displayName,-createdDate). | [optional] |
+| **sortBy** | **String**| Field(s) to sort by. The response can be sorted by any first level property on the Segment response. Prefix with '-' for descending (e.g. sortBy=displayName,-createdDate). | [optional] |
 | **pageSize** | **Int**| Page size | [optional] |
 | **pageNumber** | **Int**| Page number | [optional] |
 | **isActive** | **Bool**| Determines whether or not to show only active segments. | [optional] |
@@ -2825,6 +2656,58 @@ This endpoint does not require any parameters.
 [**DataRange**](DataRange)
 
 
+## getJourneyViewsEffortScores
+
+
+
+> [EffortScoreResponse](EffortScoreResponse) getJourneyViewsEffortScores(days, band)
+
+Get effort score data
+
+
+
+Wraps GET /api/v2/journey/views/effort/scores  
+
+Requires ALL permissions: 
+
+* journey:viewsEffort:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let days: JourneyAPI.Days_getJourneyViewsEffortScores = JourneyAPI.Days_getJourneyViewsEffortScores.enummember // Trailing window length, in days (window always includes today)
+let band: JourneyAPI.Band_getJourneyViewsEffortScores = JourneyAPI.Band_getJourneyViewsEffortScores.enummember // Effort score band to filter by
+
+// Code example
+JourneyAPI.getJourneyViewsEffortScores(days: days, band: band) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("JourneyAPI.getJourneyViewsEffortScores was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **days** | **Int**| Trailing window length, in days (window always includes today) | [optional]<br />**Values**: _7 ("7"), _14 ("14"), _30 ("30"), _45 ("45") |
+| **band** | **String**| Effort score band to filter by | [optional]<br />**Values**: veryLow ("VeryLow"), low ("Low"), high ("High"), veryHigh ("VeryHigh"), all ("All") |
+
+
+### Return type
+
+[**EffortScoreResponse**](EffortScoreResponse)
+
+
 ## getJourneyViewsEventdefinition
 
 
@@ -3331,60 +3214,6 @@ JourneyAPI.patchJourneyExternaleventsConfiguration(configId: configId, body: bod
 ### Return type
 
 [**ExternalEventsConfiguration**](ExternalEventsConfiguration)
-
-
-## patchJourneyOutcome
-
-
-
-> [Outcome](Outcome) patchJourneyOutcome(outcomeId, body)
-
-Deprecated. Update an outcome.
-
-Journey Outcomes is being removed. See https://help.genesys.cloud/announcements/genesys-cloud/deprecation-journey-outcomes/
-
-
-
-Wraps PATCH /api/v2/journey/outcomes/{outcomeId}  
-
-Requires ANY permissions: 
-
-* journey:outcome:edit
-
-### Example
-
-```{"language":"swift"}
-import PureCloudPlatformClientV2
-
-PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
-PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
-
-let outcomeId: String = "" // ID of the outcome.
-let body: PatchOutcome = new PatchOutcome(...) // 
-
-// Code example
-JourneyAPI.patchJourneyOutcome(outcomeId: outcomeId, body: body) { (response, error) in
-    if let error = error {
-        dump(error)
-    } else if let response = response {
-        print("JourneyAPI.patchJourneyOutcome was successful")
-        dump(response)
-    }
-}
-```
-
-### Parameters
-
-
-| Name | Type | Description  | Notes |
-| ------------- | ------------- | ------------- | ------------- |
-| **outcomeId** | **String**| ID of the outcome. | |
-| **body** | [**PatchOutcome**](PatchOutcome)|  | [optional] |
-
-
-### Return type
-
-[**Outcome**](Outcome)
 
 
 ## patchJourneySegment
@@ -4154,58 +3983,6 @@ JourneyAPI.postJourneyFlowsPathsQuery(body: body) { (response, error) in
 [**FlowPaths**](FlowPaths)
 
 
-## postJourneyOutcomes
-
-
-
-> [Outcome](Outcome) postJourneyOutcomes(body)
-
-Deprecated. Create an outcome.
-
-Journey Outcomes is being removed. See https://help.genesys.cloud/announcements/genesys-cloud/deprecation-journey-outcomes/
-
-
-
-Wraps POST /api/v2/journey/outcomes  
-
-Requires ANY permissions: 
-
-* journey:outcome:add
-
-### Example
-
-```{"language":"swift"}
-import PureCloudPlatformClientV2
-
-PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
-PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
-
-let body: OutcomeRequest = new OutcomeRequest(...) // 
-
-// Code example
-JourneyAPI.postJourneyOutcomes(body: body) { (response, error) in
-    if let error = error {
-        dump(error)
-    } else if let response = response {
-        print("JourneyAPI.postJourneyOutcomes was successful")
-        dump(response)
-    }
-}
-```
-
-### Parameters
-
-
-| Name | Type | Description  | Notes |
-| ------------- | ------------- | ------------- | ------------- |
-| **body** | [**OutcomeRequest**](OutcomeRequest)|  | [optional] |
-
-
-### Return type
-
-[**Outcome**](Outcome)
-
-
 ## postJourneyOutcomesPredictors
 
 
@@ -4832,4 +4609,4 @@ JourneyAPI.putJourneyViewsEventdefinitionActivate(eventDefinitionId: eventDefini
 [**ActivateExternalEventResponse**](ActivateExternalEventResponse)
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

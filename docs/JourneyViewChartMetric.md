@@ -12,7 +12,8 @@ A metric to measure within the chart
 | **aggregate** | **String** | How to aggregate the given element, defaults to CustomerCount | [optional] |
 | **displayLabel** | **String** | A display label for the metric | [optional] |
 | **attribute** | **String** | Attribute name | [optional] |
+| **isSecondaryAxis** | **Bool** | If true, this metric is plotted on the secondary (right) Y-axis | [optional] |
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_

@@ -16,7 +16,8 @@
 | **comments** | **String** | Comments from the evaluator specific to this question | [optional] |
 | **aiAnswer** | [**AiAnswer**](AiAnswer) | Suggested AI answer | [optional] |
 | **multipleSelectQuestionOptionScores** | [**[EvaluationQuestionScore]**]([EvaluationQuestionScore]) | Only applicable to Multiple Select questions. Scores corresponding to the options of Multiple Select questions. | [optional] |
+| **automatedAnswer** | [**AutomatedAnswer**](AutomatedAnswer) | Automated answer selected by the system | [optional] |
 
 
 
-_PureCloudPlatformClientV2@209.0.0_
+_PureCloudPlatformClientV2@210.0.0_
