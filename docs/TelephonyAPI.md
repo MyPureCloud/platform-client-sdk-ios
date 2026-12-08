@@ -4,9 +4,13 @@ All URIs are relative to *https://api.mypurecloud.com*
 
 | Method | Description |
 | ------------- | ------------- |
+| [**deleteTelephonyCalleridgroup**](TelephonyAPI#deleteTelephonyCalleridgroup) | Deletes a caller id group. |
 | [**deleteTelephonyOrganizationLinkTargetOrganizationId**](TelephonyAPI#deleteTelephonyOrganizationLinkTargetOrganizationId) | Delete a link |
 | [**getTelephonyAgentGreetings**](TelephonyAPI#getTelephonyAgentGreetings) | Get an agent&#39;s greetings. |
 | [**getTelephonyAgentsGreetingsMe**](TelephonyAPI#getTelephonyAgentsGreetingsMe) | Get the agent&#39;s own greetings. |
+| [**getTelephonyCalleridgroup**](TelephonyAPI#getTelephonyCalleridgroup) | Gets a caller id group. |
+| [**getTelephonyCalleridgroups**](TelephonyAPI#getTelephonyCalleridgroups) | Lists caller id groups. |
+| [**getTelephonyCalleridgroupsEffectiveMe**](TelephonyAPI#getTelephonyCalleridgroupsEffectiveMe) | Gets current user&#39;s effective list of caller ids. |
 | [**getTelephonyCallsMetrics**](TelephonyAPI#getTelephonyCallsMetrics) | Get the concurrent call metrics for a given organization. |
 | [**getTelephonyMediaregions**](TelephonyAPI#getTelephonyMediaregions) | Retrieve the list of AWS regions media can stream through. |
 | [**getTelephonyNumbersRouting**](TelephonyAPI#getTelephonyNumbersRouting) | Get Number Routings by organizationId |
@@ -20,6 +24,8 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**getTelephonySiptraces**](TelephonyAPI#getTelephonySiptraces) | Fetch SIP metadata |
 | [**getTelephonySiptracesDownloadDownloadId**](TelephonyAPI#getTelephonySiptracesDownloadDownloadId) | Get signed S3 URL for a pcap download |
 | [**patchTelephonyOrganizationLinkApproveRequestingOrganizationId**](TelephonyAPI#patchTelephonyOrganizationLinkApproveRequestingOrganizationId) | Approving a requested link |
+| [**postTelephonyCalleridgroups**](TelephonyAPI#postTelephonyCalleridgroups) | Creates a caller id group. |
+| [**postTelephonyCalleridgroupsSearch**](TelephonyAPI#postTelephonyCalleridgroupsSearch) | Searches caller id groups. |
 | [**postTelephonyNumbersRouting**](TelephonyAPI#postTelephonyNumbersRouting) | Update the routing of numbers for one or multiple organizations |
 | [**postTelephonyNumbersRoutingAll**](TelephonyAPI#postTelephonyNumbersRoutingAll) | Re-route all numbers on an organization |
 | [**postTelephonyNumbersRoutingReset**](TelephonyAPI#postTelephonyNumbersRoutingReset) | Reset routing for organization |
@@ -28,8 +34,58 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**postTelephonySiptracesDownload**](TelephonyAPI#postTelephonySiptracesDownload) | Request a download of a pcap file to S3 |
 | [**putTelephonyAgentGreetings**](TelephonyAPI#putTelephonyAgentGreetings) | Updates an agent&#39;s greetings. |
 | [**putTelephonyAgentsGreetingsMe**](TelephonyAPI#putTelephonyAgentsGreetingsMe) | Updates the agent&#39;s own greetings. |
+| [**putTelephonyCalleridgroup**](TelephonyAPI#putTelephonyCalleridgroup) | Updates a caller id group. |
 | [**putTelephonySettings**](TelephonyAPI#putTelephonySettings) | Update the global telephony configuration. |
 {: class="table-striped"}
+
+
+## deleteTelephonyCalleridgroup
+
+
+
+> Void deleteTelephonyCalleridgroup(callerIdGroupId)
+
+Deletes a caller id group.
+
+
+
+Wraps DELETE /api/v2/telephony/calleridgroups/{callerIdGroupId}  
+
+Requires ANY permissions: 
+
+* telephony:callerIdGroup:delete
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let callerIdGroupId: String = "" // caller id group id
+
+// Code example
+TelephonyAPI.deleteTelephonyCalleridgroup(callerIdGroupId: callerIdGroupId) { (error) in
+    if let error = error {
+        dump(error)
+    } else {
+        print("TelephonyAPI.deleteTelephonyCalleridgroup was successful")
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **callerIdGroupId** | **String**| caller id group id | |
+
+
+### Return type
+
+`nil` (empty response body)
 
 
 ## deleteTelephonyOrganizationLinkTargetOrganizationId
@@ -175,6 +231,164 @@ This endpoint does not require any parameters.
 ### Return type
 
 [**SelfAgentGreeting**](SelfAgentGreeting)
+
+
+## getTelephonyCalleridgroup
+
+
+
+> [CallerIdGroup](CallerIdGroup) getTelephonyCalleridgroup(callerIdGroupId)
+
+Gets a caller id group.
+
+
+
+Wraps GET /api/v2/telephony/calleridgroups/{callerIdGroupId}  
+
+Requires ANY permissions: 
+
+* telephony:callerIdGroup:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let callerIdGroupId: String = "" // caller id group id
+
+// Code example
+TelephonyAPI.getTelephonyCalleridgroup(callerIdGroupId: callerIdGroupId) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("TelephonyAPI.getTelephonyCalleridgroup was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **callerIdGroupId** | **String**| caller id group id | |
+
+
+### Return type
+
+[**CallerIdGroup**](CallerIdGroup)
+
+
+## getTelephonyCalleridgroups
+
+
+
+> [CallerIdGroupEntityListing](CallerIdGroupEntityListing) getTelephonyCalleridgroups(pageSize, pageNumber, divisionId)
+
+Lists caller id groups.
+
+
+
+Wraps GET /api/v2/telephony/calleridgroups  
+
+Requires ANY permissions: 
+
+* telephony:callerIdGroup:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let pageSize: Int = 0 // Page size
+let pageNumber: Int = 0 // Page number
+let divisionId: [String] = [""] // List of divisionIds on which to filter.
+
+// Code example
+TelephonyAPI.getTelephonyCalleridgroups(pageSize: pageSize, pageNumber: pageNumber, divisionId: divisionId) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("TelephonyAPI.getTelephonyCalleridgroups was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **pageSize** | **Int**| Page size | [optional] |
+| **pageNumber** | **Int**| Page number | [optional] |
+| **divisionId** | [**[String]**](String)| List of divisionIds on which to filter. | [optional] |
+
+
+### Return type
+
+[**CallerIdGroupEntityListing**](CallerIdGroupEntityListing)
+
+
+## getTelephonyCalleridgroupsEffectiveMe
+
+
+
+> [OwnedCallerIdPagedEntityListing](OwnedCallerIdPagedEntityListing) getTelephonyCalleridgroupsEffectiveMe(pageSize, pageNumber)
+
+Gets current user&#39;s effective list of caller ids.
+
+Caller IDs are aggregated from all assigned caller ID groups, DIDs, and extensions, as well as all directory groups the user is a member of that have the &#39;includeGroupNumberInUserCallerIdLists&#39; property set to true
+
+
+
+Wraps GET /api/v2/telephony/calleridgroups/effective/me  
+
+Requires ANY permissions: 
+
+* telephony:selfCallerIdGroup:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let pageSize: Int = 0 // Page size
+let pageNumber: Int = 0 // Page number
+
+// Code example
+TelephonyAPI.getTelephonyCalleridgroupsEffectiveMe(pageSize: pageSize, pageNumber: pageNumber) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("TelephonyAPI.getTelephonyCalleridgroupsEffectiveMe was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **pageSize** | **Int**| Page size | [optional] |
+| **pageNumber** | **Int**| Page number | [optional] |
+
+
+### Return type
+
+[**OwnedCallerIdPagedEntityListing**](OwnedCallerIdPagedEntityListing)
 
 
 ## getTelephonyCallsMetrics
@@ -850,6 +1064,108 @@ TelephonyAPI.patchTelephonyOrganizationLinkApproveRequestingOrganizationId(reque
 `nil` (empty response body)
 
 
+## postTelephonyCalleridgroups
+
+
+
+> [CallerIdGroup](CallerIdGroup) postTelephonyCalleridgroups(body)
+
+Creates a caller id group.
+
+
+
+Wraps POST /api/v2/telephony/calleridgroups  
+
+Requires ANY permissions: 
+
+* telephony:callerIdGroup:add
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let body: CallerIdGroup = new CallerIdGroup(...) // Caller ID Group
+
+// Code example
+TelephonyAPI.postTelephonyCalleridgroups(body: body) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("TelephonyAPI.postTelephonyCalleridgroups was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **body** | [**CallerIdGroup**](CallerIdGroup)| Caller ID Group | |
+
+
+### Return type
+
+[**CallerIdGroup**](CallerIdGroup)
+
+
+## postTelephonyCalleridgroupsSearch
+
+
+
+> [CallerIdGroupsSearchResponse](CallerIdGroupsSearchResponse) postTelephonyCalleridgroupsSearch(body, divisionId)
+
+Searches caller id groups.
+
+
+
+Wraps POST /api/v2/telephony/calleridgroups/search  
+
+Requires ANY permissions: 
+
+* telephony:callerIdGroup:view
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let body: CallerIdGroupSearchRequest = new CallerIdGroupSearchRequest(...) // Search request options
+let divisionId: [String] = [""] // List of divisionIds on which to filter.
+
+// Code example
+TelephonyAPI.postTelephonyCalleridgroupsSearch(body: body, divisionId: divisionId) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("TelephonyAPI.postTelephonyCalleridgroupsSearch was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **body** | [**CallerIdGroupSearchRequest**](CallerIdGroupSearchRequest)| Search request options | |
+| **divisionId** | [**[String]**](String)| List of divisionIds on which to filter. | [optional] |
+
+
+### Return type
+
+[**CallerIdGroupsSearchResponse**](CallerIdGroupsSearchResponse)
+
+
 ## postTelephonyNumbersRouting
 
 
@@ -1249,6 +1565,58 @@ TelephonyAPI.putTelephonyAgentsGreetingsMe(body: body) { (response, error) in
 [**SelfAgentGreeting**](SelfAgentGreeting)
 
 
+## putTelephonyCalleridgroup
+
+
+
+> [CallerIdGroup](CallerIdGroup) putTelephonyCalleridgroup(callerIdGroupId, body)
+
+Updates a caller id group.
+
+
+
+Wraps PUT /api/v2/telephony/calleridgroups/{callerIdGroupId}  
+
+Requires ALL permissions: 
+
+* telephony:callerIdGroup:edit
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let callerIdGroupId: String = "" // caller id group id
+let body: CallerIdGroup = new CallerIdGroup(...) // Caller ID Group
+
+// Code example
+TelephonyAPI.putTelephonyCalleridgroup(callerIdGroupId: callerIdGroupId, body: body) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("TelephonyAPI.putTelephonyCalleridgroup was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **callerIdGroupId** | **String**| caller id group id | |
+| **body** | [**CallerIdGroup**](CallerIdGroup)| Caller ID Group | |
+
+
+### Return type
+
+[**CallerIdGroup**](CallerIdGroup)
+
+
 ## putTelephonySettings
 
 
@@ -1299,4 +1667,4 @@ TelephonyAPI.putTelephonySettings(body: body) { (response, error) in
 [**TelephonySettings**](TelephonySettings)
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

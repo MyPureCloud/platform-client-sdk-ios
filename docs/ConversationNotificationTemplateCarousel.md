@@ -11,4 +11,4 @@ Template carousel object.
 
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

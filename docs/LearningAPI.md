@@ -1334,6 +1334,7 @@ Wraps POST /api/v2/learning/assignments
 Requires ANY permissions: 
 
 * learning:assignment:add
+* learning:assignmentOnSchedule:add
 
 ### Example
 
@@ -2047,4 +2048,4 @@ LearningAPI.putLearningModuleRule(moduleId: moduleId, body: body, assign: assign
 [**LearningModuleRule**](LearningModuleRule)
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

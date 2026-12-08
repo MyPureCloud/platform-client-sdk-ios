@@ -16,4 +16,4 @@ Survey invite content directing the customer to a Quality Management survey.
 
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

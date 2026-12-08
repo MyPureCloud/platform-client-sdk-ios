@@ -14,4 +14,4 @@ Settings for a next-action of disconnecting, including the reason code for the d
 
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

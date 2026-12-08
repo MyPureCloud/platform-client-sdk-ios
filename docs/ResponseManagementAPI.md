@@ -18,6 +18,7 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**getResponsemanagementResponsesDivisionview**](ResponseManagementAPI#getResponsemanagementResponsesDivisionview) | Get details about an existing response. |
 | [**postResponsemanagementLibraries**](ResponseManagementAPI#postResponsemanagementLibraries) | Create a response library. |
 | [**postResponsemanagementLibrariesBulk**](ResponseManagementAPI#postResponsemanagementLibrariesBulk) | Get response libraries. |
+| [**postResponsemanagementLibrariesDivisionviewsQuery**](ResponseManagementAPI#postResponsemanagementLibrariesDivisionviewsQuery) | Query libraries using criteria. |
 | [**postResponsemanagementLibrariesQuery**](ResponseManagementAPI#postResponsemanagementLibrariesQuery) | Query libraries using criteria. Users can set DivisionId parameter as &#39;*&#39; to fetch libraries that aren&#39;t associated with any divisions. |
 | [**postResponsemanagementResponseassetsBulk**](ResponseManagementAPI#postResponsemanagementResponseassetsBulk) | Get response assets. |
 | [**postResponsemanagementResponseassetsSearch**](ResponseManagementAPI#postResponsemanagementResponseassetsSearch) | Search response assets |
@@ -752,6 +753,60 @@ ResponseManagementAPI.postResponsemanagementLibrariesBulk(body: body) { (respons
 [**LibraryEntityListing**](LibraryEntityListing)
 
 
+## postResponsemanagementLibrariesDivisionviewsQuery
+
+
+
+> [LibraryDivisionViewEntityListing](LibraryDivisionViewEntityListing) postResponsemanagementLibrariesDivisionviewsQuery(body, pageNumber, pageSize)
+
+Query libraries using criteria.
+
+
+
+Wraps POST /api/v2/responsemanagement/libraries/divisionviews/query  
+
+Requires ANY permissions: 
+
+* responses:library:search
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let body: QueryCriteriaQuery = new QueryCriteriaQuery(...) // Query libraries.
+let pageNumber: Int = 0 // Page number
+let pageSize: Int = 0 // Page size
+
+// Code example
+ResponseManagementAPI.postResponsemanagementLibrariesDivisionviewsQuery(body: body, pageNumber: pageNumber, pageSize: pageSize) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("ResponseManagementAPI.postResponsemanagementLibrariesDivisionviewsQuery was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **body** | [**QueryCriteriaQuery**](QueryCriteriaQuery)| Query libraries. | |
+| **pageNumber** | **Int**| Page number | [optional] |
+| **pageSize** | **Int**| Page size | [optional] |
+
+
+### Return type
+
+[**LibraryDivisionViewEntityListing**](LibraryDivisionViewEntityListing)
+
+
 ## postResponsemanagementLibrariesQuery
 
 
@@ -1272,4 +1327,4 @@ ResponseManagementAPI.putResponsemanagementResponseasset(responseAssetId: respon
 [**ResponseAsset**](ResponseAsset)
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

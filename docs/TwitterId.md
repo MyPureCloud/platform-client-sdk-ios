@@ -15,4 +15,4 @@ User information for a twitter account. Either id OR screenName (or both) must b
 
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_
