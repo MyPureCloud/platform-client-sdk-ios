@@ -13,6 +13,51 @@ open class TelephonyAPI {
     
     
     /**
+     Deletes a caller id group.
+     
+     - parameter callerIdGroupId: (path) caller id group id 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func deleteTelephonyCalleridgroup(callerIdGroupId: String, completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
+        let requestBuilder = deleteTelephonyCalleridgroupWithRequestBuilder(callerIdGroupId: callerIdGroupId)
+        requestBuilder.execute { (response: Response<Void>?, error) -> Void in
+            if error == nil {
+                completion((), error)
+            } else {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Deletes a caller id group.
+     - DELETE /api/v2/telephony/calleridgroups/{callerIdGroupId}
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     
+     - parameter callerIdGroupId: (path) caller id group id 
+
+     - returns: RequestBuilder<Void> 
+     */
+    open class func deleteTelephonyCalleridgroupWithRequestBuilder(callerIdGroupId: String) -> RequestBuilder<Void> {        
+        var path = "/api/v2/telephony/calleridgroups/{callerIdGroupId}"
+        let callerIdGroupIdPreEscape = "\(callerIdGroupId)"
+        let callerIdGroupIdPostEscape = callerIdGroupIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{callerIdGroupId}", with: callerIdGroupIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<Void>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "DELETE", url: requestUrl!, body: body)
+    }
+
+    
+    
+    /**
      Delete a link
      
      - parameter targetOrganizationId: (path) targetOrganizationId 
@@ -163,6 +208,313 @@ open class TelephonyAPI {
         let requestUrl = URLComponents(string: URLString)
 
         let requestBuilder: RequestBuilder<SelfAgentGreeting>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
+    }
+
+    
+    
+    /**
+     Gets a caller id group.
+     
+     - parameter callerIdGroupId: (path) caller id group id 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getTelephonyCalleridgroup(callerIdGroupId: String, completion: @escaping ((_ data: CallerIdGroup?,_ error: Error?) -> Void)) {
+        let requestBuilder = getTelephonyCalleridgroupWithRequestBuilder(callerIdGroupId: callerIdGroupId)
+        requestBuilder.execute { (response: Response<CallerIdGroup>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Gets a caller id group.
+     - GET /api/v2/telephony/calleridgroups/{callerIdGroupId}
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "selfUri" : "https://openapi-generator.tech",
+  "description" : "description",
+  "dateModified" : "2000-01-23T04:56:07.000+00:00",
+  "createdByApp" : "createdByApp",
+  "version" : 0,
+  "users" : [ {
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "id" : "id"
+  }, {
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "id" : "id"
+  } ],
+  "division" : "{}",
+  "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+  "callerIds" : [ {
+    "customNumber" : "customNumber"
+  }, {
+    "customNumber" : "customNumber"
+  } ],
+  "createdBy" : "createdBy",
+  "name" : "name",
+  "modifiedByApp" : "modifiedByApp",
+  "modifiedBy" : "modifiedBy",
+  "directoryGroups" : [ {
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "id" : "id"
+  }, {
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "id" : "id"
+  } ],
+  "id" : "id"
+}, statusCode=200}]
+     
+     - parameter callerIdGroupId: (path) caller id group id 
+
+     - returns: RequestBuilder<CallerIdGroup> 
+     */
+    open class func getTelephonyCalleridgroupWithRequestBuilder(callerIdGroupId: String) -> RequestBuilder<CallerIdGroup> {        
+        var path = "/api/v2/telephony/calleridgroups/{callerIdGroupId}"
+        let callerIdGroupIdPreEscape = "\(callerIdGroupId)"
+        let callerIdGroupIdPostEscape = callerIdGroupIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{callerIdGroupId}", with: callerIdGroupIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<CallerIdGroup>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
+    }
+
+    
+    
+    
+    
+    
+    
+    /**
+     Lists caller id groups.
+     
+     - parameter pageSize: (query) Page size (optional)
+     - parameter pageNumber: (query) Page number (optional)
+     - parameter divisionId: (query) List of divisionIds on which to filter. (optional)
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getTelephonyCalleridgroups(pageSize: Int? = nil, pageNumber: Int? = nil, divisionId: [String]? = nil, completion: @escaping ((_ data: CallerIdGroupEntityListing?,_ error: Error?) -> Void)) {
+        let requestBuilder = getTelephonyCalleridgroupsWithRequestBuilder(pageSize: pageSize, pageNumber: pageNumber, divisionId: divisionId)
+        requestBuilder.execute { (response: Response<CallerIdGroupEntityListing>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Lists caller id groups.
+     - GET /api/v2/telephony/calleridgroups
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "total" : 1,
+  "pageCount" : 5,
+  "pageNumber" : 6,
+  "entities" : [ {
+    "selfUri" : "https://openapi-generator.tech",
+    "description" : "description",
+    "dateModified" : "2000-01-23T04:56:07.000+00:00",
+    "createdByApp" : "createdByApp",
+    "version" : 0,
+    "users" : [ {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    }, {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    } ],
+    "division" : "{}",
+    "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+    "callerIds" : [ {
+      "customNumber" : "customNumber"
+    }, {
+      "customNumber" : "customNumber"
+    } ],
+    "createdBy" : "createdBy",
+    "name" : "name",
+    "modifiedByApp" : "modifiedByApp",
+    "modifiedBy" : "modifiedBy",
+    "directoryGroups" : [ {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    }, {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    } ],
+    "id" : "id"
+  }, {
+    "selfUri" : "https://openapi-generator.tech",
+    "description" : "description",
+    "dateModified" : "2000-01-23T04:56:07.000+00:00",
+    "createdByApp" : "createdByApp",
+    "version" : 0,
+    "users" : [ {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    }, {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    } ],
+    "division" : "{}",
+    "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+    "callerIds" : [ {
+      "customNumber" : "customNumber"
+    }, {
+      "customNumber" : "customNumber"
+    } ],
+    "createdBy" : "createdBy",
+    "name" : "name",
+    "modifiedByApp" : "modifiedByApp",
+    "modifiedBy" : "modifiedBy",
+    "directoryGroups" : [ {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    }, {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    } ],
+    "id" : "id"
+  } ],
+  "firstUri" : "https://openapi-generator.tech",
+  "selfUri" : "https://openapi-generator.tech",
+  "lastUri" : "https://openapi-generator.tech",
+  "pageSize" : 0,
+  "nextUri" : "https://openapi-generator.tech",
+  "previousUri" : "https://openapi-generator.tech",
+  "totalNumberOfEntities" : 5
+}, statusCode=200}]
+     
+     - parameter pageSize: (query) Page size (optional)
+     - parameter pageNumber: (query) Page number (optional)
+     - parameter divisionId: (query) List of divisionIds on which to filter. (optional)
+
+     - returns: RequestBuilder<CallerIdGroupEntityListing> 
+     */
+    open class func getTelephonyCalleridgroupsWithRequestBuilder(pageSize: Int? = nil, pageNumber: Int? = nil, divisionId: [String]? = nil) -> RequestBuilder<CallerIdGroupEntityListing> {        
+        let path = "/api/v2/telephony/calleridgroups"
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        var requestUrl = URLComponents(string: URLString)
+        requestUrl?.queryItems = APIHelper.mapValuesToQueryItems([
+            "pageSize": pageSize?.encodeToJSON(), 
+            "pageNumber": pageNumber?.encodeToJSON(), 
+            "divisionId": divisionId
+        ])
+
+        let requestBuilder: RequestBuilder<CallerIdGroupEntityListing>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
+    }
+
+    
+    
+    
+    
+    /**
+     Gets current user's effective list of caller ids.
+     
+     - parameter pageSize: (query) Page size (optional)
+     - parameter pageNumber: (query) Page number (optional)
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getTelephonyCalleridgroupsEffectiveMe(pageSize: Int? = nil, pageNumber: Int? = nil, completion: @escaping ((_ data: OwnedCallerIdPagedEntityListing?,_ error: Error?) -> Void)) {
+        let requestBuilder = getTelephonyCalleridgroupsEffectiveMeWithRequestBuilder(pageSize: pageSize, pageNumber: pageNumber)
+        requestBuilder.execute { (response: Response<OwnedCallerIdPagedEntityListing>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Gets current user's effective list of caller ids.
+     - GET /api/v2/telephony/calleridgroups/effective/me
+     - Caller IDs are aggregated from all assigned caller ID groups, DIDs, and extensions, as well as all directory groups the user is a member of that have the 'includeGroupNumberInUserCallerIdLists' property set to true
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "total" : 1,
+  "pageCount" : 5,
+  "pageNumber" : 6,
+  "entities" : [ {
+    "owner" : "{}",
+    "customNumber" : "customNumber"
+  }, {
+    "owner" : "{}",
+    "customNumber" : "customNumber"
+  } ],
+  "pageSize" : 0
+}, statusCode=200}]
+     
+     - parameter pageSize: (query) Page size (optional)
+     - parameter pageNumber: (query) Page number (optional)
+
+     - returns: RequestBuilder<OwnedCallerIdPagedEntityListing> 
+     */
+    open class func getTelephonyCalleridgroupsEffectiveMeWithRequestBuilder(pageSize: Int? = nil, pageNumber: Int? = nil) -> RequestBuilder<OwnedCallerIdPagedEntityListing> {        
+        let path = "/api/v2/telephony/calleridgroups/effective/me"
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        var requestUrl = URLComponents(string: URLString)
+        requestUrl?.queryItems = APIHelper.mapValuesToQueryItems([
+            "pageSize": pageSize?.encodeToJSON(), 
+            "pageNumber": pageNumber?.encodeToJSON()
+        ])
+
+        let requestBuilder: RequestBuilder<OwnedCallerIdPagedEntityListing>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
 
         return requestBuilder.init(method: "GET", url: requestUrl!, body: body)
     }
@@ -1120,6 +1472,231 @@ open class TelephonyAPI {
     
     
     /**
+     Creates a caller id group.
+     
+     - parameter body: (body) Caller ID Group 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func postTelephonyCalleridgroups(body: CallerIdGroup, completion: @escaping ((_ data: CallerIdGroup?,_ error: Error?) -> Void)) {
+        let requestBuilder = postTelephonyCalleridgroupsWithRequestBuilder(body: body)
+        requestBuilder.execute { (response: Response<CallerIdGroup>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Creates a caller id group.
+     - POST /api/v2/telephony/calleridgroups
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "selfUri" : "https://openapi-generator.tech",
+  "description" : "description",
+  "dateModified" : "2000-01-23T04:56:07.000+00:00",
+  "createdByApp" : "createdByApp",
+  "version" : 0,
+  "users" : [ {
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "id" : "id"
+  }, {
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "id" : "id"
+  } ],
+  "division" : "{}",
+  "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+  "callerIds" : [ {
+    "customNumber" : "customNumber"
+  }, {
+    "customNumber" : "customNumber"
+  } ],
+  "createdBy" : "createdBy",
+  "name" : "name",
+  "modifiedByApp" : "modifiedByApp",
+  "modifiedBy" : "modifiedBy",
+  "directoryGroups" : [ {
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "id" : "id"
+  }, {
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "id" : "id"
+  } ],
+  "id" : "id"
+}, statusCode=200}]
+     
+     - parameter body: (body) Caller ID Group 
+
+     - returns: RequestBuilder<CallerIdGroup> 
+     */
+    open class func postTelephonyCalleridgroupsWithRequestBuilder(body: CallerIdGroup) -> RequestBuilder<CallerIdGroup> {        
+        let path = "/api/v2/telephony/calleridgroups"
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
+
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<CallerIdGroup>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
+    }
+
+    
+    
+    
+    
+    /**
+     Searches caller id groups.
+     
+     - parameter body: (body) Search request options 
+     - parameter divisionId: (query) List of divisionIds on which to filter. (optional)
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func postTelephonyCalleridgroupsSearch(body: CallerIdGroupSearchRequest, divisionId: [String]? = nil, completion: @escaping ((_ data: CallerIdGroupsSearchResponse?,_ error: Error?) -> Void)) {
+        let requestBuilder = postTelephonyCalleridgroupsSearchWithRequestBuilder(body: body, divisionId: divisionId)
+        requestBuilder.execute { (response: Response<CallerIdGroupsSearchResponse>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Searches caller id groups.
+     - POST /api/v2/telephony/calleridgroups/search
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "total" : 0,
+  "pageCount" : 6,
+  "types" : [ "types", "types" ],
+  "pageNumber" : 5,
+  "previousPage" : "previousPage",
+  "nextPage" : "nextPage",
+  "pageSize" : 1,
+  "currentPage" : "currentPage",
+  "results" : [ {
+    "selfUri" : "https://openapi-generator.tech",
+    "description" : "description",
+    "dateModified" : "2000-01-23T04:56:07.000+00:00",
+    "createdByApp" : "createdByApp",
+    "version" : 0,
+    "users" : [ {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    }, {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    } ],
+    "division" : "{}",
+    "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+    "callerIds" : [ {
+      "customNumber" : "customNumber"
+    }, {
+      "customNumber" : "customNumber"
+    } ],
+    "createdBy" : "createdBy",
+    "name" : "name",
+    "modifiedByApp" : "modifiedByApp",
+    "modifiedBy" : "modifiedBy",
+    "directoryGroups" : [ {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    }, {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    } ],
+    "id" : "id"
+  }, {
+    "selfUri" : "https://openapi-generator.tech",
+    "description" : "description",
+    "dateModified" : "2000-01-23T04:56:07.000+00:00",
+    "createdByApp" : "createdByApp",
+    "version" : 0,
+    "users" : [ {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    }, {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    } ],
+    "division" : "{}",
+    "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+    "callerIds" : [ {
+      "customNumber" : "customNumber"
+    }, {
+      "customNumber" : "customNumber"
+    } ],
+    "createdBy" : "createdBy",
+    "name" : "name",
+    "modifiedByApp" : "modifiedByApp",
+    "modifiedBy" : "modifiedBy",
+    "directoryGroups" : [ {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    }, {
+      "selfUri" : "https://openapi-generator.tech",
+      "name" : "name",
+      "id" : "id"
+    } ],
+    "id" : "id"
+  } ]
+}, statusCode=200}]
+     
+     - parameter body: (body) Search request options 
+     - parameter divisionId: (query) List of divisionIds on which to filter. (optional)
+
+     - returns: RequestBuilder<CallerIdGroupsSearchResponse> 
+     */
+    open class func postTelephonyCalleridgroupsSearchWithRequestBuilder(body: CallerIdGroupSearchRequest, divisionId: [String]? = nil) -> RequestBuilder<CallerIdGroupsSearchResponse> {        
+        let path = "/api/v2/telephony/calleridgroups/search"
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
+
+        var requestUrl = URLComponents(string: URLString)
+        requestUrl?.queryItems = APIHelper.mapValuesToQueryItems([
+            "divisionId": divisionId
+        ])
+
+        let requestBuilder: RequestBuilder<CallerIdGroupsSearchResponse>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
+    }
+
+    
+    
+    /**
      Update the routing of numbers for one or multiple organizations
      
      - parameter body: (body) drRoutingList 
@@ -1535,6 +2112,99 @@ open class TelephonyAPI {
         let requestUrl = URLComponents(string: URLString)
 
         let requestBuilder: RequestBuilder<SelfAgentGreeting>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "PUT", url: requestUrl!, body: body)
+    }
+
+    
+    
+    
+    
+    /**
+     Updates a caller id group.
+     
+     - parameter callerIdGroupId: (path) caller id group id 
+     - parameter body: (body) Caller ID Group 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func putTelephonyCalleridgroup(callerIdGroupId: String, body: CallerIdGroup, completion: @escaping ((_ data: CallerIdGroup?,_ error: Error?) -> Void)) {
+        let requestBuilder = putTelephonyCalleridgroupWithRequestBuilder(callerIdGroupId: callerIdGroupId, body: body)
+        requestBuilder.execute { (response: Response<CallerIdGroup>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Updates a caller id group.
+     - PUT /api/v2/telephony/calleridgroups/{callerIdGroupId}
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "selfUri" : "https://openapi-generator.tech",
+  "description" : "description",
+  "dateModified" : "2000-01-23T04:56:07.000+00:00",
+  "createdByApp" : "createdByApp",
+  "version" : 0,
+  "users" : [ {
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "id" : "id"
+  }, {
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "id" : "id"
+  } ],
+  "division" : "{}",
+  "dateCreated" : "2000-01-23T04:56:07.000+00:00",
+  "callerIds" : [ {
+    "customNumber" : "customNumber"
+  }, {
+    "customNumber" : "customNumber"
+  } ],
+  "createdBy" : "createdBy",
+  "name" : "name",
+  "modifiedByApp" : "modifiedByApp",
+  "modifiedBy" : "modifiedBy",
+  "directoryGroups" : [ {
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "id" : "id"
+  }, {
+    "selfUri" : "https://openapi-generator.tech",
+    "name" : "name",
+    "id" : "id"
+  } ],
+  "id" : "id"
+}, statusCode=200}]
+     
+     - parameter callerIdGroupId: (path) caller id group id 
+     - parameter body: (body) Caller ID Group 
+
+     - returns: RequestBuilder<CallerIdGroup> 
+     */
+    open class func putTelephonyCalleridgroupWithRequestBuilder(callerIdGroupId: String, body: CallerIdGroup) -> RequestBuilder<CallerIdGroup> {        
+        var path = "/api/v2/telephony/calleridgroups/{callerIdGroupId}"
+        let callerIdGroupIdPreEscape = "\(callerIdGroupId)"
+        let callerIdGroupIdPostEscape = callerIdGroupIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{callerIdGroupId}", with: callerIdGroupIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
+
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<CallerIdGroup>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
 
         return requestBuilder.init(method: "PUT", url: requestUrl!, body: body)
     }

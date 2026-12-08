@@ -1413,8 +1413,8 @@ open class ExternalContactsAPI {
     "createDate" : "2000-01-23T04:56:07.000+00:00"
   } ],
   "firstUri" : "https://openapi-generator.tech",
-  "lastUri" : "https://openapi-generator.tech",
   "selfUri" : "https://openapi-generator.tech",
+  "lastUri" : "https://openapi-generator.tech",
   "pageSize" : 0,
   "nextUri" : "https://openapi-generator.tech",
   "previousUri" : "https://openapi-generator.tech",
@@ -2357,7 +2357,7 @@ open class ExternalContactsAPI {
     /**
      List contact exports for organization
      
-     - parameter divisionIds: (query) Division IDs of entities (optional)
+     - parameter divisionIds: (query) Division IDs of entities. If omitted or empty, the caller&#39;s divisions are used. * means the Unassigned division (optional)
      - parameter after: (query) The cursor that points to the end of the set of entities (optional)
      - parameter pageSize: (query) Number of entities to return (optional)
      - parameter completion: completion handler to receive the data and the error objects
@@ -2415,7 +2415,7 @@ open class ExternalContactsAPI {
   "previousUri" : "previousUri"
 }, statusCode=200}]
      
-     - parameter divisionIds: (query) Division IDs of entities (optional)
+     - parameter divisionIds: (query) Division IDs of entities. If omitted or empty, the caller&#39;s divisions are used. * means the Unassigned division (optional)
      - parameter after: (query) The cursor that points to the end of the set of entities (optional)
      - parameter pageSize: (query) Number of entities to return (optional)
 
@@ -4353,7 +4353,7 @@ open class ExternalContactsAPI {
     /**
      List note exports for organization
      
-     - parameter divisionIds: (query) Division IDs of entities (optional)
+     - parameter divisionIds: (query) Division IDs of entities. If omitted or empty, the caller&#39;s divisions are used. * means the Unassigned division (optional)
      - parameter after: (query) The cursor that points to the end of the set of entities (optional)
      - parameter pageSize: (query) Number of entities to return (optional)
      - parameter completion: completion handler to receive the data and the error objects
@@ -4411,7 +4411,7 @@ open class ExternalContactsAPI {
   "previousUri" : "previousUri"
 }, statusCode=200}]
      
-     - parameter divisionIds: (query) Division IDs of entities (optional)
+     - parameter divisionIds: (query) Division IDs of entities. If omitted or empty, the caller&#39;s divisions are used. * means the Unassigned division (optional)
      - parameter after: (query) The cursor that points to the end of the set of entities (optional)
      - parameter pageSize: (query) Number of entities to return (optional)
 
@@ -5393,8 +5393,8 @@ open class ExternalContactsAPI {
     "createDate" : "2000-01-23T04:56:07.000+00:00"
   } ],
   "firstUri" : "https://openapi-generator.tech",
-  "lastUri" : "https://openapi-generator.tech",
   "selfUri" : "https://openapi-generator.tech",
+  "lastUri" : "https://openapi-generator.tech",
   "pageSize" : 0,
   "nextUri" : "https://openapi-generator.tech",
   "previousUri" : "https://openapi-generator.tech",
@@ -5513,8 +5513,8 @@ open class ExternalContactsAPI {
     "externalOrganization" : "{}"
   } ],
   "firstUri" : "https://openapi-generator.tech",
-  "lastUri" : "https://openapi-generator.tech",
   "selfUri" : "https://openapi-generator.tech",
+  "lastUri" : "https://openapi-generator.tech",
   "pageSize" : 0,
   "nextUri" : "https://openapi-generator.tech",
   "previousUri" : "https://openapi-generator.tech",
@@ -5804,8 +5804,8 @@ open class ExternalContactsAPI {
     "createDate" : "2000-01-23T04:56:07.000+00:00"
   } ],
   "firstUri" : "https://openapi-generator.tech",
-  "lastUri" : "https://openapi-generator.tech",
   "selfUri" : "https://openapi-generator.tech",
+  "lastUri" : "https://openapi-generator.tech",
   "pageSize" : 0,
   "nextUri" : "https://openapi-generator.tech",
   "previousUri" : "https://openapi-generator.tech",
@@ -5918,7 +5918,7 @@ open class ExternalContactsAPI {
     /**
      List organization exports for organization
      
-     - parameter divisionIds: (query) Division IDs of entities (optional)
+     - parameter divisionIds: (query) Division IDs of entities. If omitted or empty, the caller&#39;s divisions are used. * means the Unassigned division (optional)
      - parameter after: (query) The cursor that points to the end of the set of entities (optional)
      - parameter pageSize: (query) Number of entities to return (optional)
      - parameter completion: completion handler to receive the data and the error objects
@@ -5976,7 +5976,7 @@ open class ExternalContactsAPI {
   "previousUri" : "previousUri"
 }, statusCode=200}]
      
-     - parameter divisionIds: (query) Division IDs of entities (optional)
+     - parameter divisionIds: (query) Division IDs of entities. If omitted or empty, the caller&#39;s divisions are used. * means the Unassigned division (optional)
      - parameter after: (query) The cursor that points to the end of the set of entities (optional)
      - parameter pageSize: (query) Number of entities to return (optional)
 
@@ -6630,7 +6630,7 @@ open class ExternalContactsAPI {
     /**
      List relationship exports for organization
      
-     - parameter divisionIds: (query) Division IDs of entities (optional)
+     - parameter divisionIds: (query) Division IDs of entities. If omitted or empty, the caller&#39;s divisions are used. * means the Unassigned division (optional)
      - parameter after: (query) The cursor that points to the end of the set of entities (optional)
      - parameter pageSize: (query) Number of entities to return (optional)
      - parameter completion: completion handler to receive the data and the error objects
@@ -6688,7 +6688,7 @@ open class ExternalContactsAPI {
   "previousUri" : "previousUri"
 }, statusCode=200}]
      
-     - parameter divisionIds: (query) Division IDs of entities (optional)
+     - parameter divisionIds: (query) Division IDs of entities. If omitted or empty, the caller&#39;s divisions are used. * means the Unassigned division (optional)
      - parameter after: (query) The cursor that points to the end of the set of entities (optional)
      - parameter pageSize: (query) Number of entities to return (optional)
 

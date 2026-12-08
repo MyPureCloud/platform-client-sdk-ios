@@ -1,0 +1,17 @@
+# OwnedCallerIdPagedEntityListing
+
+## OwnedCallerIdPagedEntityListing
+
+## Properties
+
+|Name | Type | Description | Notes|
+|------------ | ------------- | ------------- | -------------|
+| **entities** | [**[OwnedCallerId]**]([OwnedCallerId]) |  | [optional] |
+| **pageSize** | **Int** |  | [optional] |
+| **pageNumber** | **Int** |  | [optional] |
+| **total** | **Int64** |  | [optional] |
+| **pageCount** | **Int** |  | [optional] |
+
+
+
+_PureCloudPlatformClientV2@210.1.0_

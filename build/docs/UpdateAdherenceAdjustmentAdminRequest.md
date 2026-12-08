@@ -11,8 +11,9 @@
 | **lengthMinutes** | **Int** | The length of the adherence adjustment in minutes | [optional] |
 | **metadata** | [**WfmVersionedEntityMetadata**](WfmVersionedEntityMetadata) | Version metadata for the adherence adjustment | |
 | **reviewerNotes** | **String** | Notes provided by the reviewer for this adherence adjustment | [optional] |
+| **submitterNotes** | **String** | Notes provided by the submitter for this adherence adjustment | [optional] |
 | **status** | **String** | The new status for the adherence adjustment | [optional] |
 
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

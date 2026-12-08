@@ -5,8 +5,10 @@ All URIs are relative to *https://api.mypurecloud.com*
 | Method | Description |
 | ------------- | ------------- |
 | [**deleteWorkforcemanagementAdherenceAdjustment**](WorkforceManagementAPI#deleteWorkforcemanagementAdherenceAdjustment) | Delete an adherence adjustment for the current user |
+| [**deleteWorkforcemanagementAgentAdherenceAdjustment**](WorkforceManagementAPI#deleteWorkforcemanagementAgentAdherenceAdjustment) | Delete an adherence adjustment for the requested agent |
 | [**deleteWorkforcemanagementBusinessunit**](WorkforceManagementAPI#deleteWorkforcemanagementBusinessunit) | Delete business unit |
 | [**deleteWorkforcemanagementBusinessunitActivitycode**](WorkforceManagementAPI#deleteWorkforcemanagementBusinessunitActivitycode) | Deletes an activity code |
+| [**deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsBulk**](WorkforceManagementAPI#deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsBulk) | Delete adherence adjustments in bulk for a business unit |
 | [**deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsReasoncode**](WorkforceManagementAPI#deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsReasoncode) | Delete an adherence adjustment reason code for a business unit |
 | [**deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsReasoncodesBulk**](WorkforceManagementAPI#deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsReasoncodesBulk) | Delete adherence adjustment reason codes in bulk for a business unit |
 | [**deleteWorkforcemanagementBusinessunitCapacityplanStaffinggroupallocationshistory**](WorkforceManagementAPI#deleteWorkforcemanagementBusinessunitCapacityplanStaffinggroupallocationshistory) | Delete staffing group allocations history created for a capacity plan before the given date |
@@ -249,6 +251,7 @@ All URIs are relative to *https://api.mypurecloud.com*
 | [**postWorkforcemanagementAdherenceExplanations**](WorkforceManagementAPI#postWorkforcemanagementAdherenceExplanations) | Submit an adherence explanation for the current user |
 | [**postWorkforcemanagementAdherenceExplanationsQuery**](WorkforceManagementAPI#postWorkforcemanagementAdherenceExplanationsQuery) | Query adherence explanations for the current user |
 | [**postWorkforcemanagementAdherenceHistoricalBulk**](WorkforceManagementAPI#postWorkforcemanagementAdherenceHistoricalBulk) | Request a historical adherence report in bulk |
+| [**postWorkforcemanagementAgentAdherenceAdjustments**](WorkforceManagementAPI#postWorkforcemanagementAgentAdherenceAdjustments) | Submit an adherence adjustment on behalf of the requested agent |
 | [**postWorkforcemanagementAgentAdherenceAdjustmentsQuery**](WorkforceManagementAPI#postWorkforcemanagementAgentAdherenceAdjustmentsQuery) | Query adherence adjustments for the requested agent |
 | [**postWorkforcemanagementAgentAdherenceExplanations**](WorkforceManagementAPI#postWorkforcemanagementAgentAdherenceExplanations) | Add an adherence explanation for the requested user |
 | [**postWorkforcemanagementAgentAdherenceExplanationsQuery**](WorkforceManagementAPI#postWorkforcemanagementAgentAdherenceExplanationsQuery) | Query adherence explanations for the given agent across a specified range |
@@ -450,6 +453,57 @@ WorkforceManagementAPI.deleteWorkforcemanagementAdherenceAdjustment(adjustmentId
 `nil` (empty response body)
 
 
+## deleteWorkforcemanagementAgentAdherenceAdjustment
+
+
+
+> Void deleteWorkforcemanagementAgentAdherenceAdjustment(agentId, adjustmentId)
+
+Delete an adherence adjustment for the requested agent
+
+
+
+Wraps DELETE /api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments/{adjustmentId}  
+
+Requires ANY permissions: 
+
+* wfm:adherenceAdjustments:delete
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let agentId: String = "" // The ID of the agent
+let adjustmentId: String = "" // The ID of the adherence adjustment
+
+// Code example
+WorkforceManagementAPI.deleteWorkforcemanagementAgentAdherenceAdjustment(agentId: agentId, adjustmentId: adjustmentId) { (error) in
+    if let error = error {
+        dump(error)
+    } else {
+        print("WorkforceManagementAPI.deleteWorkforcemanagementAgentAdherenceAdjustment was successful")
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **agentId** | **String**| The ID of the agent | |
+| **adjustmentId** | **String**| The ID of the adherence adjustment | |
+
+
+### Return type
+
+`nil` (empty response body)
+
+
 ## deleteWorkforcemanagementBusinessunit
 
 
@@ -545,6 +599,57 @@ WorkforceManagementAPI.deleteWorkforcemanagementBusinessunitActivitycode(busines
 | ------------- | ------------- | ------------- | ------------- |
 | **businessUnitId** | **String**| The ID of the business unit, or 'mine' for the business unit of the logged-in user. | |
 | **activityCodeId** | **String**| The ID of the activity code to delete | |
+
+
+### Return type
+
+`nil` (empty response body)
+
+
+## deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsBulk
+
+
+
+> Void deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsBulk(businessUnitId, adjustmentIds)
+
+Delete adherence adjustments in bulk for a business unit
+
+
+
+Wraps DELETE /api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/bulk  
+
+Requires ANY permissions: 
+
+* wfm:adherenceAdjustments:delete
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let businessUnitId: String = "" // The ID of the business unit
+let adjustmentIds: [String] = [""] // The IDs of the adherence adjustments to delete
+
+// Code example
+WorkforceManagementAPI.deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsBulk(businessUnitId: businessUnitId, adjustmentIds: adjustmentIds) { (error) in
+    if let error = error {
+        dump(error)
+    } else {
+        print("WorkforceManagementAPI.deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsBulk was successful")
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **businessUnitId** | **String**| The ID of the business unit | |
+| **adjustmentIds** | [**[String]**](String)| The IDs of the adherence adjustments to delete | |
 
 
 ### Return type
@@ -4694,7 +4799,7 @@ WorkforceManagementAPI.getWorkforcemanagementBusinessunitManagementunits(busines
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
 | **businessUnitId** | **String**| The ID of the business unit, or 'mine' for the business unit of the logged-in user. | |
-| **feature** | **String**| If specified, the list of management units for which the user is authorized to use the requested feature will be returned | [optional]<br />**Values**: agentHistoricalAdherence ("AgentHistoricalAdherence"), agentHistoricalAdherenceConformance ("AgentHistoricalAdherenceConformance"), agentSchedule ("AgentSchedule"), agentAdherenceAdjustments ("AgentAdherenceAdjustments"), agentTimeOffRequest ("AgentTimeOffRequest"), agentWorkPlanBid ("AgentWorkPlanBid"), agentScheduleBid ("AgentScheduleBid"), agentScheduleChangeConstraint ("AgentScheduleChangeConstraint"), agentShiftActivityRule ("AgentShiftActivityRule"), agentShiftTrade ("AgentShiftTrade"), alternativeShift ("AlternativeShift"), coaching ("Coaching"), learning ("Learning"), agentUnavailableTimes ("AgentUnavailableTimes"), agentSelfScheduleJob ("AgentSelfScheduleJob"), agentSelfScheduleOffers ("AgentSelfScheduleOffers"), agentSelfScheduleQuery ("AgentSelfScheduleQuery"), agentSelfScheduleActivityMove ("AgentSelfScheduleActivityMove"), selfScheduleSettings ("SelfScheduleSettings"), agentSelfScheduleSettings ("AgentSelfScheduleSettings"), agentOpportunitiesQuery ("AgentOpportunitiesQuery"), agentOpportunitiesEnrollments ("AgentOpportunitiesEnrollments"), agentOpportunitiesEnrollmentsStatuses ("AgentOpportunitiesEnrollmentsStatuses"), agentOpportunitySettings ("AgentOpportunitySettings"), agentSchedulingPreferencesQuery ("AgentSchedulingPreferencesQuery"), agentSchedulingPreferences ("AgentSchedulingPreferences"), agentSchedulingPreferencesSettings ("AgentSchedulingPreferencesSettings"), activityCodes ("ActivityCodes"), activityPlans ("ActivityPlans"), adherenceAdjustmentsSettings ("AdherenceAdjustmentsSettings"), adherenceAdjustmentsReasonCodes ("AdherenceAdjustmentsReasonCodes"), adherenceAdjustments ("AdherenceAdjustments"), unavailableTimes ("UnavailableTimes"), agents ("Agents"), buActivityCodes ("BuActivityCodes"), businessUnits ("BusinessUnits"), capacityPlan ("CapacityPlan"), capacityPlanForecast ("CapacityPlanForecast"), capacityPlanForecastInputs ("CapacityPlanForecastInputs"), capacityPlanPerformancePrediction ("CapacityPlanPerformancePrediction"), continuousForecast ("ContinuousForecast"), mainForecastDiagnostics ("MainForecastDiagnostics"), predictionsForecastingScenarioJobs ("PredictionsForecastingScenarioJobs"), predictionsForecastingScenarios ("PredictionsForecastingScenarios"), historicalAdherence ("HistoricalAdherence"), historicalShrinkage ("HistoricalShrinkage"), intradayMonitoring ("IntradayMonitoring"), buIntradayMonitoring ("BuIntradayMonitoring"), managementUnits ("ManagementUnits"), realTimeAdherence ("RealTimeAdherence"), schedules ("Schedules"), buSchedules ("BuSchedules"), serviceGoalTemplates ("ServiceGoalTemplates"), planningGroups ("PlanningGroups"), planningGroupsRoutePathsActuals ("PlanningGroupsRoutePathsActuals"), longTermStaffing ("LongTermStaffing"), shiftTrading ("ShiftTrading"), shortTermForecasts ("ShortTermForecasts"), buShortTermForecasts ("BuShortTermForecasts"), staffingGroups ("StaffingGroups"), timeOffPlans ("TimeOffPlans"), timeOffRequests ("TimeOffRequests"), timeOffLimits ("TimeOffLimits"), workPlanBids ("WorkPlanBids"), workPlanBidGroups ("WorkPlanBidGroups"), workPlanRotations ("WorkPlanRotations"), workPlans ("WorkPlans"), scheduleBid ("ScheduleBid"), scheduleBidGroup ("ScheduleBidGroup"), scheduleChangeConstraint ("ScheduleChangeConstraint"), scheduleChangeConstraintBulk ("ScheduleChangeConstraintBulk"), scheduleChangeConstraintListing ("ScheduleChangeConstraintListing"), scheduleChangeConstraintWorkPlans ("ScheduleChangeConstraintWorkPlans"), shiftActivityRule ("ShiftActivityRule"), shiftActivityRuleBulk ("ShiftActivityRuleBulk"), shiftActivityRuleListing ("ShiftActivityRuleListing"), shiftActivityRuleWorkPlans ("ShiftActivityRuleWorkPlans"), opportunities ("Opportunities"), opportunitySettings ("OpportunitySettings"), opportunitiesQuery ("OpportunitiesQuery"), opportunitiesEnrollmentsQuery ("OpportunitiesEnrollmentsQuery"), opportunitiesExternalActivitiesQuery ("OpportunitiesExternalActivitiesQuery"), opportunitiesStatuses ("OpportunitiesStatuses"), opportunitiesEnrollmentsStatuses ("OpportunitiesEnrollmentsStatuses"), schedulingPreferencesQuery ("SchedulingPreferencesQuery"), schedulingPreferencesSettings ("SchedulingPreferencesSettings"), schedulingPreferencesSchedulesQuery ("SchedulingPreferencesSchedulesQuery"), schedulingPreferencesSettingsQuery ("SchedulingPreferencesSettingsQuery"), decisionMetrics ("DecisionMetrics") |
+| **feature** | **String**| If specified, the list of management units for which the user is authorized to use the requested feature will be returned | [optional]<br />**Values**: agentHistoricalAdherence ("AgentHistoricalAdherence"), agentHistoricalAdherenceConformance ("AgentHistoricalAdherenceConformance"), agentSchedule ("AgentSchedule"), agentAdherenceAdjustments ("AgentAdherenceAdjustments"), agentTimeOffRequest ("AgentTimeOffRequest"), agentWorkPlanBid ("AgentWorkPlanBid"), agentScheduleBid ("AgentScheduleBid"), agentScheduleChangeConstraint ("AgentScheduleChangeConstraint"), agentShiftActivityRule ("AgentShiftActivityRule"), agentShiftTrade ("AgentShiftTrade"), alternativeShift ("AlternativeShift"), coaching ("Coaching"), learning ("Learning"), agentUnavailableTimes ("AgentUnavailableTimes"), agentSelfScheduleJob ("AgentSelfScheduleJob"), agentSelfScheduleOffers ("AgentSelfScheduleOffers"), agentSelfScheduleQuery ("AgentSelfScheduleQuery"), agentSelfScheduleActivityMove ("AgentSelfScheduleActivityMove"), selfScheduleSettings ("SelfScheduleSettings"), agentSelfScheduleSettings ("AgentSelfScheduleSettings"), agentOpportunitiesQuery ("AgentOpportunitiesQuery"), agentOpportunitiesEnrollments ("AgentOpportunitiesEnrollments"), agentOpportunitiesEnrollmentsStatuses ("AgentOpportunitiesEnrollmentsStatuses"), agentOpportunitySettings ("AgentOpportunitySettings"), agentSchedulingPreferencesQuery ("AgentSchedulingPreferencesQuery"), agentSchedulingPreferences ("AgentSchedulingPreferences"), agentSchedulingPreferencesSettings ("AgentSchedulingPreferencesSettings"), activityCodes ("ActivityCodes"), activityPlans ("ActivityPlans"), activityPlanDeletionJob ("ActivityPlanDeletionJob"), activityPlanOccurrenceDeletionJob ("ActivityPlanOccurrenceDeletionJob"), activityPlanOccurrenceRunJob ("ActivityPlanOccurrenceRunJob"), activityPlanOccurrenceSessionDeletionJob ("ActivityPlanOccurrenceSessionDeletionJob"), activityPlanOccurrenceSessionUsersDeletionJob ("ActivityPlanOccurrenceSessionUsersDeletionJob"), activityPlanSessionCreateJob ("ActivityPlanSessionCreateJob"), activityPlanSessionEditJob ("ActivityPlanSessionEditJob"), activityPlanSummary ("ActivityPlanSummary"), activityPlanRuleQuery ("ActivityPlanRuleQuery"), activityPlanRunJob ("ActivityPlanRunJob"), adherenceAdjustmentsSettings ("AdherenceAdjustmentsSettings"), adherenceAdjustmentsReasonCodes ("AdherenceAdjustmentsReasonCodes"), adherenceAdjustments ("AdherenceAdjustments"), unavailableTimes ("UnavailableTimes"), agents ("Agents"), buActivityCodes ("BuActivityCodes"), businessUnits ("BusinessUnits"), capacityPlan ("CapacityPlan"), capacityPlanForecast ("CapacityPlanForecast"), capacityPlanForecastInputs ("CapacityPlanForecastInputs"), capacityPlanPerformancePrediction ("CapacityPlanPerformancePrediction"), continuousForecast ("ContinuousForecast"), mainForecastDiagnostics ("MainForecastDiagnostics"), predictionsForecastingScenarioJobs ("PredictionsForecastingScenarioJobs"), predictionsForecastingScenarios ("PredictionsForecastingScenarios"), historicalAdherence ("HistoricalAdherence"), historicalShrinkage ("HistoricalShrinkage"), intradayMonitoring ("IntradayMonitoring"), buIntradayMonitoring ("BuIntradayMonitoring"), managementUnits ("ManagementUnits"), realTimeAdherence ("RealTimeAdherence"), schedules ("Schedules"), buSchedules ("BuSchedules"), serviceGoalTemplates ("ServiceGoalTemplates"), planningGroups ("PlanningGroups"), planningGroupsRoutePathsActuals ("PlanningGroupsRoutePathsActuals"), longTermStaffing ("LongTermStaffing"), shiftTrading ("ShiftTrading"), shortTermForecasts ("ShortTermForecasts"), buShortTermForecasts ("BuShortTermForecasts"), staffingGroups ("StaffingGroups"), timeOffPlans ("TimeOffPlans"), timeOffRequests ("TimeOffRequests"), timeOffLimits ("TimeOffLimits"), workPlanBids ("WorkPlanBids"), workPlanBidGroups ("WorkPlanBidGroups"), workPlanRotations ("WorkPlanRotations"), workPlans ("WorkPlans"), scheduleBid ("ScheduleBid"), scheduleBidGroup ("ScheduleBidGroup"), scheduleChangeConstraint ("ScheduleChangeConstraint"), scheduleChangeConstraintBulk ("ScheduleChangeConstraintBulk"), scheduleChangeConstraintListing ("ScheduleChangeConstraintListing"), scheduleChangeConstraintWorkPlans ("ScheduleChangeConstraintWorkPlans"), shiftActivityRule ("ShiftActivityRule"), shiftActivityRuleBulk ("ShiftActivityRuleBulk"), shiftActivityRuleListing ("ShiftActivityRuleListing"), shiftActivityRuleWorkPlans ("ShiftActivityRuleWorkPlans"), opportunities ("Opportunities"), opportunitySettings ("OpportunitySettings"), opportunitiesQuery ("OpportunitiesQuery"), opportunitiesEnrollmentsQuery ("OpportunitiesEnrollmentsQuery"), opportunitiesExternalActivitiesQuery ("OpportunitiesExternalActivitiesQuery"), opportunitiesStatuses ("OpportunitiesStatuses"), opportunitiesEnrollmentsStatuses ("OpportunitiesEnrollmentsStatuses"), schedulingPreferencesQuery ("SchedulingPreferencesQuery"), schedulingPreferencesSettings ("SchedulingPreferencesSettings"), schedulingPreferencesSchedulesQuery ("SchedulingPreferencesSchedulesQuery"), schedulingPreferencesSettingsQuery ("SchedulingPreferencesSettingsQuery"), decisionMetrics ("DecisionMetrics") |
 | **divisionId** | **String**| If specified, the list of management units belonging to the specified division will be returned | [optional] |
 
 
@@ -7355,7 +7460,7 @@ WorkforceManagementAPI.getWorkforcemanagementBusinessunits(feature: feature, div
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **feature** | **String**| If specified, the list of business units for which the user is authorized to use the requested feature will be returned | [optional]<br />**Values**: agentHistoricalAdherence ("AgentHistoricalAdherence"), agentHistoricalAdherenceConformance ("AgentHistoricalAdherenceConformance"), agentSchedule ("AgentSchedule"), agentAdherenceAdjustments ("AgentAdherenceAdjustments"), agentTimeOffRequest ("AgentTimeOffRequest"), agentWorkPlanBid ("AgentWorkPlanBid"), agentScheduleBid ("AgentScheduleBid"), agentScheduleChangeConstraint ("AgentScheduleChangeConstraint"), agentShiftActivityRule ("AgentShiftActivityRule"), agentShiftTrade ("AgentShiftTrade"), alternativeShift ("AlternativeShift"), coaching ("Coaching"), learning ("Learning"), agentUnavailableTimes ("AgentUnavailableTimes"), agentSelfScheduleJob ("AgentSelfScheduleJob"), agentSelfScheduleOffers ("AgentSelfScheduleOffers"), agentSelfScheduleQuery ("AgentSelfScheduleQuery"), agentSelfScheduleActivityMove ("AgentSelfScheduleActivityMove"), selfScheduleSettings ("SelfScheduleSettings"), agentSelfScheduleSettings ("AgentSelfScheduleSettings"), agentOpportunitiesQuery ("AgentOpportunitiesQuery"), agentOpportunitiesEnrollments ("AgentOpportunitiesEnrollments"), agentOpportunitiesEnrollmentsStatuses ("AgentOpportunitiesEnrollmentsStatuses"), agentOpportunitySettings ("AgentOpportunitySettings"), agentSchedulingPreferencesQuery ("AgentSchedulingPreferencesQuery"), agentSchedulingPreferences ("AgentSchedulingPreferences"), agentSchedulingPreferencesSettings ("AgentSchedulingPreferencesSettings"), activityCodes ("ActivityCodes"), activityPlans ("ActivityPlans"), adherenceAdjustmentsSettings ("AdherenceAdjustmentsSettings"), adherenceAdjustmentsReasonCodes ("AdherenceAdjustmentsReasonCodes"), adherenceAdjustments ("AdherenceAdjustments"), unavailableTimes ("UnavailableTimes"), agents ("Agents"), buActivityCodes ("BuActivityCodes"), businessUnits ("BusinessUnits"), capacityPlan ("CapacityPlan"), capacityPlanForecast ("CapacityPlanForecast"), capacityPlanForecastInputs ("CapacityPlanForecastInputs"), capacityPlanPerformancePrediction ("CapacityPlanPerformancePrediction"), continuousForecast ("ContinuousForecast"), mainForecastDiagnostics ("MainForecastDiagnostics"), predictionsForecastingScenarioJobs ("PredictionsForecastingScenarioJobs"), predictionsForecastingScenarios ("PredictionsForecastingScenarios"), historicalAdherence ("HistoricalAdherence"), historicalShrinkage ("HistoricalShrinkage"), intradayMonitoring ("IntradayMonitoring"), buIntradayMonitoring ("BuIntradayMonitoring"), managementUnits ("ManagementUnits"), realTimeAdherence ("RealTimeAdherence"), schedules ("Schedules"), buSchedules ("BuSchedules"), serviceGoalTemplates ("ServiceGoalTemplates"), planningGroups ("PlanningGroups"), planningGroupsRoutePathsActuals ("PlanningGroupsRoutePathsActuals"), longTermStaffing ("LongTermStaffing"), shiftTrading ("ShiftTrading"), shortTermForecasts ("ShortTermForecasts"), buShortTermForecasts ("BuShortTermForecasts"), staffingGroups ("StaffingGroups"), timeOffPlans ("TimeOffPlans"), timeOffRequests ("TimeOffRequests"), timeOffLimits ("TimeOffLimits"), workPlanBids ("WorkPlanBids"), workPlanBidGroups ("WorkPlanBidGroups"), workPlanRotations ("WorkPlanRotations"), workPlans ("WorkPlans"), scheduleBid ("ScheduleBid"), scheduleBidGroup ("ScheduleBidGroup"), scheduleChangeConstraint ("ScheduleChangeConstraint"), scheduleChangeConstraintBulk ("ScheduleChangeConstraintBulk"), scheduleChangeConstraintListing ("ScheduleChangeConstraintListing"), scheduleChangeConstraintWorkPlans ("ScheduleChangeConstraintWorkPlans"), shiftActivityRule ("ShiftActivityRule"), shiftActivityRuleBulk ("ShiftActivityRuleBulk"), shiftActivityRuleListing ("ShiftActivityRuleListing"), shiftActivityRuleWorkPlans ("ShiftActivityRuleWorkPlans"), opportunities ("Opportunities"), opportunitySettings ("OpportunitySettings"), opportunitiesQuery ("OpportunitiesQuery"), opportunitiesEnrollmentsQuery ("OpportunitiesEnrollmentsQuery"), opportunitiesExternalActivitiesQuery ("OpportunitiesExternalActivitiesQuery"), opportunitiesStatuses ("OpportunitiesStatuses"), opportunitiesEnrollmentsStatuses ("OpportunitiesEnrollmentsStatuses"), schedulingPreferencesQuery ("SchedulingPreferencesQuery"), schedulingPreferencesSettings ("SchedulingPreferencesSettings"), schedulingPreferencesSchedulesQuery ("SchedulingPreferencesSchedulesQuery"), schedulingPreferencesSettingsQuery ("SchedulingPreferencesSettingsQuery"), decisionMetrics ("DecisionMetrics") |
+| **feature** | **String**| If specified, the list of business units for which the user is authorized to use the requested feature will be returned | [optional]<br />**Values**: agentHistoricalAdherence ("AgentHistoricalAdherence"), agentHistoricalAdherenceConformance ("AgentHistoricalAdherenceConformance"), agentSchedule ("AgentSchedule"), agentAdherenceAdjustments ("AgentAdherenceAdjustments"), agentTimeOffRequest ("AgentTimeOffRequest"), agentWorkPlanBid ("AgentWorkPlanBid"), agentScheduleBid ("AgentScheduleBid"), agentScheduleChangeConstraint ("AgentScheduleChangeConstraint"), agentShiftActivityRule ("AgentShiftActivityRule"), agentShiftTrade ("AgentShiftTrade"), alternativeShift ("AlternativeShift"), coaching ("Coaching"), learning ("Learning"), agentUnavailableTimes ("AgentUnavailableTimes"), agentSelfScheduleJob ("AgentSelfScheduleJob"), agentSelfScheduleOffers ("AgentSelfScheduleOffers"), agentSelfScheduleQuery ("AgentSelfScheduleQuery"), agentSelfScheduleActivityMove ("AgentSelfScheduleActivityMove"), selfScheduleSettings ("SelfScheduleSettings"), agentSelfScheduleSettings ("AgentSelfScheduleSettings"), agentOpportunitiesQuery ("AgentOpportunitiesQuery"), agentOpportunitiesEnrollments ("AgentOpportunitiesEnrollments"), agentOpportunitiesEnrollmentsStatuses ("AgentOpportunitiesEnrollmentsStatuses"), agentOpportunitySettings ("AgentOpportunitySettings"), agentSchedulingPreferencesQuery ("AgentSchedulingPreferencesQuery"), agentSchedulingPreferences ("AgentSchedulingPreferences"), agentSchedulingPreferencesSettings ("AgentSchedulingPreferencesSettings"), activityCodes ("ActivityCodes"), activityPlans ("ActivityPlans"), activityPlanDeletionJob ("ActivityPlanDeletionJob"), activityPlanOccurrenceDeletionJob ("ActivityPlanOccurrenceDeletionJob"), activityPlanOccurrenceRunJob ("ActivityPlanOccurrenceRunJob"), activityPlanOccurrenceSessionDeletionJob ("ActivityPlanOccurrenceSessionDeletionJob"), activityPlanOccurrenceSessionUsersDeletionJob ("ActivityPlanOccurrenceSessionUsersDeletionJob"), activityPlanSessionCreateJob ("ActivityPlanSessionCreateJob"), activityPlanSessionEditJob ("ActivityPlanSessionEditJob"), activityPlanSummary ("ActivityPlanSummary"), activityPlanRuleQuery ("ActivityPlanRuleQuery"), activityPlanRunJob ("ActivityPlanRunJob"), adherenceAdjustmentsSettings ("AdherenceAdjustmentsSettings"), adherenceAdjustmentsReasonCodes ("AdherenceAdjustmentsReasonCodes"), adherenceAdjustments ("AdherenceAdjustments"), unavailableTimes ("UnavailableTimes"), agents ("Agents"), buActivityCodes ("BuActivityCodes"), businessUnits ("BusinessUnits"), capacityPlan ("CapacityPlan"), capacityPlanForecast ("CapacityPlanForecast"), capacityPlanForecastInputs ("CapacityPlanForecastInputs"), capacityPlanPerformancePrediction ("CapacityPlanPerformancePrediction"), continuousForecast ("ContinuousForecast"), mainForecastDiagnostics ("MainForecastDiagnostics"), predictionsForecastingScenarioJobs ("PredictionsForecastingScenarioJobs"), predictionsForecastingScenarios ("PredictionsForecastingScenarios"), historicalAdherence ("HistoricalAdherence"), historicalShrinkage ("HistoricalShrinkage"), intradayMonitoring ("IntradayMonitoring"), buIntradayMonitoring ("BuIntradayMonitoring"), managementUnits ("ManagementUnits"), realTimeAdherence ("RealTimeAdherence"), schedules ("Schedules"), buSchedules ("BuSchedules"), serviceGoalTemplates ("ServiceGoalTemplates"), planningGroups ("PlanningGroups"), planningGroupsRoutePathsActuals ("PlanningGroupsRoutePathsActuals"), longTermStaffing ("LongTermStaffing"), shiftTrading ("ShiftTrading"), shortTermForecasts ("ShortTermForecasts"), buShortTermForecasts ("BuShortTermForecasts"), staffingGroups ("StaffingGroups"), timeOffPlans ("TimeOffPlans"), timeOffRequests ("TimeOffRequests"), timeOffLimits ("TimeOffLimits"), workPlanBids ("WorkPlanBids"), workPlanBidGroups ("WorkPlanBidGroups"), workPlanRotations ("WorkPlanRotations"), workPlans ("WorkPlans"), scheduleBid ("ScheduleBid"), scheduleBidGroup ("ScheduleBidGroup"), scheduleChangeConstraint ("ScheduleChangeConstraint"), scheduleChangeConstraintBulk ("ScheduleChangeConstraintBulk"), scheduleChangeConstraintListing ("ScheduleChangeConstraintListing"), scheduleChangeConstraintWorkPlans ("ScheduleChangeConstraintWorkPlans"), shiftActivityRule ("ShiftActivityRule"), shiftActivityRuleBulk ("ShiftActivityRuleBulk"), shiftActivityRuleListing ("ShiftActivityRuleListing"), shiftActivityRuleWorkPlans ("ShiftActivityRuleWorkPlans"), opportunities ("Opportunities"), opportunitySettings ("OpportunitySettings"), opportunitiesQuery ("OpportunitiesQuery"), opportunitiesEnrollmentsQuery ("OpportunitiesEnrollmentsQuery"), opportunitiesExternalActivitiesQuery ("OpportunitiesExternalActivitiesQuery"), opportunitiesStatuses ("OpportunitiesStatuses"), opportunitiesEnrollmentsStatuses ("OpportunitiesEnrollmentsStatuses"), schedulingPreferencesQuery ("SchedulingPreferencesQuery"), schedulingPreferencesSettings ("SchedulingPreferencesSettings"), schedulingPreferencesSchedulesQuery ("SchedulingPreferencesSchedulesQuery"), schedulingPreferencesSettingsQuery ("SchedulingPreferencesSettingsQuery"), decisionMetrics ("DecisionMetrics") |
 | **divisionId** | **String**| If specified, the list of business units belonging to the specified division will be returned | [optional] |
 
 
@@ -9264,7 +9369,7 @@ WorkforceManagementAPI.getWorkforcemanagementManagementunits(pageSize: pageSize,
 | **pageSize** | **Int**| Deprecated, paging is not supported | [optional] |
 | **pageNumber** | **Int**| Deprecated, paging is not supported | [optional] |
 | **expand** | **String**| Deprecated, expand settings on the single MU route | [optional]<br />**Values**: details ("details") |
-| **feature** | **String**| If specified, the list of management units for which the user is authorized to use the requested feature will be returned | [optional]<br />**Values**: agentHistoricalAdherence ("AgentHistoricalAdherence"), agentHistoricalAdherenceConformance ("AgentHistoricalAdherenceConformance"), agentSchedule ("AgentSchedule"), agentAdherenceAdjustments ("AgentAdherenceAdjustments"), agentTimeOffRequest ("AgentTimeOffRequest"), agentWorkPlanBid ("AgentWorkPlanBid"), agentScheduleBid ("AgentScheduleBid"), agentScheduleChangeConstraint ("AgentScheduleChangeConstraint"), agentShiftActivityRule ("AgentShiftActivityRule"), agentShiftTrade ("AgentShiftTrade"), alternativeShift ("AlternativeShift"), coaching ("Coaching"), learning ("Learning"), agentUnavailableTimes ("AgentUnavailableTimes"), agentSelfScheduleJob ("AgentSelfScheduleJob"), agentSelfScheduleOffers ("AgentSelfScheduleOffers"), agentSelfScheduleQuery ("AgentSelfScheduleQuery"), agentSelfScheduleActivityMove ("AgentSelfScheduleActivityMove"), selfScheduleSettings ("SelfScheduleSettings"), agentSelfScheduleSettings ("AgentSelfScheduleSettings"), agentOpportunitiesQuery ("AgentOpportunitiesQuery"), agentOpportunitiesEnrollments ("AgentOpportunitiesEnrollments"), agentOpportunitiesEnrollmentsStatuses ("AgentOpportunitiesEnrollmentsStatuses"), agentOpportunitySettings ("AgentOpportunitySettings"), agentSchedulingPreferencesQuery ("AgentSchedulingPreferencesQuery"), agentSchedulingPreferences ("AgentSchedulingPreferences"), agentSchedulingPreferencesSettings ("AgentSchedulingPreferencesSettings"), activityCodes ("ActivityCodes"), activityPlans ("ActivityPlans"), adherenceAdjustmentsSettings ("AdherenceAdjustmentsSettings"), adherenceAdjustmentsReasonCodes ("AdherenceAdjustmentsReasonCodes"), adherenceAdjustments ("AdherenceAdjustments"), unavailableTimes ("UnavailableTimes"), agents ("Agents"), buActivityCodes ("BuActivityCodes"), businessUnits ("BusinessUnits"), capacityPlan ("CapacityPlan"), capacityPlanForecast ("CapacityPlanForecast"), capacityPlanForecastInputs ("CapacityPlanForecastInputs"), capacityPlanPerformancePrediction ("CapacityPlanPerformancePrediction"), continuousForecast ("ContinuousForecast"), mainForecastDiagnostics ("MainForecastDiagnostics"), predictionsForecastingScenarioJobs ("PredictionsForecastingScenarioJobs"), predictionsForecastingScenarios ("PredictionsForecastingScenarios"), historicalAdherence ("HistoricalAdherence"), historicalShrinkage ("HistoricalShrinkage"), intradayMonitoring ("IntradayMonitoring"), buIntradayMonitoring ("BuIntradayMonitoring"), managementUnits ("ManagementUnits"), realTimeAdherence ("RealTimeAdherence"), schedules ("Schedules"), buSchedules ("BuSchedules"), serviceGoalTemplates ("ServiceGoalTemplates"), planningGroups ("PlanningGroups"), planningGroupsRoutePathsActuals ("PlanningGroupsRoutePathsActuals"), longTermStaffing ("LongTermStaffing"), shiftTrading ("ShiftTrading"), shortTermForecasts ("ShortTermForecasts"), buShortTermForecasts ("BuShortTermForecasts"), staffingGroups ("StaffingGroups"), timeOffPlans ("TimeOffPlans"), timeOffRequests ("TimeOffRequests"), timeOffLimits ("TimeOffLimits"), workPlanBids ("WorkPlanBids"), workPlanBidGroups ("WorkPlanBidGroups"), workPlanRotations ("WorkPlanRotations"), workPlans ("WorkPlans"), scheduleBid ("ScheduleBid"), scheduleBidGroup ("ScheduleBidGroup"), scheduleChangeConstraint ("ScheduleChangeConstraint"), scheduleChangeConstraintBulk ("ScheduleChangeConstraintBulk"), scheduleChangeConstraintListing ("ScheduleChangeConstraintListing"), scheduleChangeConstraintWorkPlans ("ScheduleChangeConstraintWorkPlans"), shiftActivityRule ("ShiftActivityRule"), shiftActivityRuleBulk ("ShiftActivityRuleBulk"), shiftActivityRuleListing ("ShiftActivityRuleListing"), shiftActivityRuleWorkPlans ("ShiftActivityRuleWorkPlans"), opportunities ("Opportunities"), opportunitySettings ("OpportunitySettings"), opportunitiesQuery ("OpportunitiesQuery"), opportunitiesEnrollmentsQuery ("OpportunitiesEnrollmentsQuery"), opportunitiesExternalActivitiesQuery ("OpportunitiesExternalActivitiesQuery"), opportunitiesStatuses ("OpportunitiesStatuses"), opportunitiesEnrollmentsStatuses ("OpportunitiesEnrollmentsStatuses"), schedulingPreferencesQuery ("SchedulingPreferencesQuery"), schedulingPreferencesSettings ("SchedulingPreferencesSettings"), schedulingPreferencesSchedulesQuery ("SchedulingPreferencesSchedulesQuery"), schedulingPreferencesSettingsQuery ("SchedulingPreferencesSettingsQuery"), decisionMetrics ("DecisionMetrics") |
+| **feature** | **String**| If specified, the list of management units for which the user is authorized to use the requested feature will be returned | [optional]<br />**Values**: agentHistoricalAdherence ("AgentHistoricalAdherence"), agentHistoricalAdherenceConformance ("AgentHistoricalAdherenceConformance"), agentSchedule ("AgentSchedule"), agentAdherenceAdjustments ("AgentAdherenceAdjustments"), agentTimeOffRequest ("AgentTimeOffRequest"), agentWorkPlanBid ("AgentWorkPlanBid"), agentScheduleBid ("AgentScheduleBid"), agentScheduleChangeConstraint ("AgentScheduleChangeConstraint"), agentShiftActivityRule ("AgentShiftActivityRule"), agentShiftTrade ("AgentShiftTrade"), alternativeShift ("AlternativeShift"), coaching ("Coaching"), learning ("Learning"), agentUnavailableTimes ("AgentUnavailableTimes"), agentSelfScheduleJob ("AgentSelfScheduleJob"), agentSelfScheduleOffers ("AgentSelfScheduleOffers"), agentSelfScheduleQuery ("AgentSelfScheduleQuery"), agentSelfScheduleActivityMove ("AgentSelfScheduleActivityMove"), selfScheduleSettings ("SelfScheduleSettings"), agentSelfScheduleSettings ("AgentSelfScheduleSettings"), agentOpportunitiesQuery ("AgentOpportunitiesQuery"), agentOpportunitiesEnrollments ("AgentOpportunitiesEnrollments"), agentOpportunitiesEnrollmentsStatuses ("AgentOpportunitiesEnrollmentsStatuses"), agentOpportunitySettings ("AgentOpportunitySettings"), agentSchedulingPreferencesQuery ("AgentSchedulingPreferencesQuery"), agentSchedulingPreferences ("AgentSchedulingPreferences"), agentSchedulingPreferencesSettings ("AgentSchedulingPreferencesSettings"), activityCodes ("ActivityCodes"), activityPlans ("ActivityPlans"), activityPlanDeletionJob ("ActivityPlanDeletionJob"), activityPlanOccurrenceDeletionJob ("ActivityPlanOccurrenceDeletionJob"), activityPlanOccurrenceRunJob ("ActivityPlanOccurrenceRunJob"), activityPlanOccurrenceSessionDeletionJob ("ActivityPlanOccurrenceSessionDeletionJob"), activityPlanOccurrenceSessionUsersDeletionJob ("ActivityPlanOccurrenceSessionUsersDeletionJob"), activityPlanSessionCreateJob ("ActivityPlanSessionCreateJob"), activityPlanSessionEditJob ("ActivityPlanSessionEditJob"), activityPlanSummary ("ActivityPlanSummary"), activityPlanRuleQuery ("ActivityPlanRuleQuery"), activityPlanRunJob ("ActivityPlanRunJob"), adherenceAdjustmentsSettings ("AdherenceAdjustmentsSettings"), adherenceAdjustmentsReasonCodes ("AdherenceAdjustmentsReasonCodes"), adherenceAdjustments ("AdherenceAdjustments"), unavailableTimes ("UnavailableTimes"), agents ("Agents"), buActivityCodes ("BuActivityCodes"), businessUnits ("BusinessUnits"), capacityPlan ("CapacityPlan"), capacityPlanForecast ("CapacityPlanForecast"), capacityPlanForecastInputs ("CapacityPlanForecastInputs"), capacityPlanPerformancePrediction ("CapacityPlanPerformancePrediction"), continuousForecast ("ContinuousForecast"), mainForecastDiagnostics ("MainForecastDiagnostics"), predictionsForecastingScenarioJobs ("PredictionsForecastingScenarioJobs"), predictionsForecastingScenarios ("PredictionsForecastingScenarios"), historicalAdherence ("HistoricalAdherence"), historicalShrinkage ("HistoricalShrinkage"), intradayMonitoring ("IntradayMonitoring"), buIntradayMonitoring ("BuIntradayMonitoring"), managementUnits ("ManagementUnits"), realTimeAdherence ("RealTimeAdherence"), schedules ("Schedules"), buSchedules ("BuSchedules"), serviceGoalTemplates ("ServiceGoalTemplates"), planningGroups ("PlanningGroups"), planningGroupsRoutePathsActuals ("PlanningGroupsRoutePathsActuals"), longTermStaffing ("LongTermStaffing"), shiftTrading ("ShiftTrading"), shortTermForecasts ("ShortTermForecasts"), buShortTermForecasts ("BuShortTermForecasts"), staffingGroups ("StaffingGroups"), timeOffPlans ("TimeOffPlans"), timeOffRequests ("TimeOffRequests"), timeOffLimits ("TimeOffLimits"), workPlanBids ("WorkPlanBids"), workPlanBidGroups ("WorkPlanBidGroups"), workPlanRotations ("WorkPlanRotations"), workPlans ("WorkPlans"), scheduleBid ("ScheduleBid"), scheduleBidGroup ("ScheduleBidGroup"), scheduleChangeConstraint ("ScheduleChangeConstraint"), scheduleChangeConstraintBulk ("ScheduleChangeConstraintBulk"), scheduleChangeConstraintListing ("ScheduleChangeConstraintListing"), scheduleChangeConstraintWorkPlans ("ScheduleChangeConstraintWorkPlans"), shiftActivityRule ("ShiftActivityRule"), shiftActivityRuleBulk ("ShiftActivityRuleBulk"), shiftActivityRuleListing ("ShiftActivityRuleListing"), shiftActivityRuleWorkPlans ("ShiftActivityRuleWorkPlans"), opportunities ("Opportunities"), opportunitySettings ("OpportunitySettings"), opportunitiesQuery ("OpportunitiesQuery"), opportunitiesEnrollmentsQuery ("OpportunitiesEnrollmentsQuery"), opportunitiesExternalActivitiesQuery ("OpportunitiesExternalActivitiesQuery"), opportunitiesStatuses ("OpportunitiesStatuses"), opportunitiesEnrollmentsStatuses ("OpportunitiesEnrollmentsStatuses"), schedulingPreferencesQuery ("SchedulingPreferencesQuery"), schedulingPreferencesSettings ("SchedulingPreferencesSettings"), schedulingPreferencesSchedulesQuery ("SchedulingPreferencesSchedulesQuery"), schedulingPreferencesSettingsQuery ("SchedulingPreferencesSettingsQuery"), decisionMetrics ("DecisionMetrics") |
 | **divisionId** | **String**| If specified, the list of management units belonging to the specified division will be returned | [optional] |
 
 
@@ -13595,6 +13700,58 @@ WorkforceManagementAPI.postWorkforcemanagementAdherenceHistoricalBulk(body: body
 ### Return type
 
 [**WfmHistoricalAdherenceBulkResponse**](WfmHistoricalAdherenceBulkResponse)
+
+
+## postWorkforcemanagementAgentAdherenceAdjustments
+
+
+
+> [AdherenceAdjustment](AdherenceAdjustment) postWorkforcemanagementAgentAdherenceAdjustments(agentId, body)
+
+Submit an adherence adjustment on behalf of the requested agent
+
+
+
+Wraps POST /api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments  
+
+Requires ANY permissions: 
+
+* wfm:adherenceAdjustments:add
+
+### Example
+
+```{"language":"swift"}
+import PureCloudPlatformClientV2
+
+PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
+PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
+
+let agentId: String = "" // The ID of the agent
+let body: AddAdherenceAdjustmentAdminRequest = new AddAdherenceAdjustmentAdminRequest(...) // body
+
+// Code example
+WorkforceManagementAPI.postWorkforcemanagementAgentAdherenceAdjustments(agentId: agentId, body: body) { (response, error) in
+    if let error = error {
+        dump(error)
+    } else if let response = response {
+        print("WorkforceManagementAPI.postWorkforcemanagementAgentAdherenceAdjustments was successful")
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **agentId** | **String**| The ID of the agent | |
+| **body** | [**AddAdherenceAdjustmentAdminRequest**](AddAdherenceAdjustmentAdminRequest)| body | |
+
+
+### Return type
+
+[**AdherenceAdjustment**](AdherenceAdjustment)
 
 
 ## postWorkforcemanagementAgentAdherenceAdjustmentsQuery
@@ -21585,4 +21742,4 @@ WorkforceManagementAPI.putWorkforcemanagementSchedulebidPreference(bidId: bidId,
 [**AgentScheduleBiddingPreferenceResponse**](AgentScheduleBiddingPreferenceResponse)
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

@@ -12,12 +12,12 @@ Query result list
 | **pageNumber** | **Int** |  | [optional] |
 | **total** | **Int64** |  | [optional] |
 | **pageCount** | **Int** | Total number of pages | [optional] |
+| **firstUri** | **String** |  | [optional] |
+| **selfUri** | **String** |  | [optional] |
 | **nextUri** | **String** |  | [optional] |
 | **previousUri** | **String** |  | [optional] |
 | **lastUri** | **String** |  | [optional] |
-| **firstUri** | **String** |  | [optional] |
-| **selfUri** | **String** |  | [optional] |
 
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

@@ -16,4 +16,4 @@ A metric to measure within the chart
 
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

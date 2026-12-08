@@ -57,6 +57,58 @@ open class WorkforceManagementAPI {
 
     
     
+    
+    
+    /**
+     Delete an adherence adjustment for the requested agent
+     
+     - parameter agentId: (path) The ID of the agent 
+     - parameter adjustmentId: (path) The ID of the adherence adjustment 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func deleteWorkforcemanagementAgentAdherenceAdjustment(agentId: String, adjustmentId: String, completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
+        let requestBuilder = deleteWorkforcemanagementAgentAdherenceAdjustmentWithRequestBuilder(agentId: agentId, adjustmentId: adjustmentId)
+        requestBuilder.execute { (response: Response<Void>?, error) -> Void in
+            if error == nil {
+                completion((), error)
+            } else {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Delete an adherence adjustment for the requested agent
+     - DELETE /api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments/{adjustmentId}
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     
+     - parameter agentId: (path) The ID of the agent 
+     - parameter adjustmentId: (path) The ID of the adherence adjustment 
+
+     - returns: RequestBuilder<Void> 
+     */
+    open class func deleteWorkforcemanagementAgentAdherenceAdjustmentWithRequestBuilder(agentId: String, adjustmentId: String) -> RequestBuilder<Void> {        
+        var path = "/api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments/{adjustmentId}"
+        let agentIdPreEscape = "\(agentId)"
+        let agentIdPostEscape = agentIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{agentId}", with: agentIdPostEscape, options: .literal, range: nil)
+        let adjustmentIdPreEscape = "\(adjustmentId)"
+        let adjustmentIdPostEscape = adjustmentIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{adjustmentId}", with: adjustmentIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<Void>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "DELETE", url: requestUrl!, body: body)
+    }
+
+    
+    
     /**
      Delete business unit
      
@@ -147,6 +199,58 @@ open class WorkforceManagementAPI {
         let body: Data? = nil
         
         let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<Void>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "DELETE", url: requestUrl!, body: body)
+    }
+
+    
+    
+    
+    
+    /**
+     Delete adherence adjustments in bulk for a business unit
+     
+     - parameter businessUnitId: (path) The ID of the business unit 
+     - parameter adjustmentIds: (query) The IDs of the adherence adjustments to delete 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsBulk(businessUnitId: String, adjustmentIds: [String], completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
+        let requestBuilder = deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsBulkWithRequestBuilder(businessUnitId: businessUnitId, adjustmentIds: adjustmentIds)
+        requestBuilder.execute { (response: Response<Void>?, error) -> Void in
+            if error == nil {
+                completion((), error)
+            } else {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Delete adherence adjustments in bulk for a business unit
+     - DELETE /api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/bulk
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     
+     - parameter businessUnitId: (path) The ID of the business unit 
+     - parameter adjustmentIds: (query) The IDs of the adherence adjustments to delete 
+
+     - returns: RequestBuilder<Void> 
+     */
+    open class func deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsBulkWithRequestBuilder(businessUnitId: String, adjustmentIds: [String]) -> RequestBuilder<Void> {        
+        var path = "/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/bulk"
+        let businessUnitIdPreEscape = "\(businessUnitId)"
+        let businessUnitIdPostEscape = businessUnitIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{businessUnitId}", with: businessUnitIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body: Data? = nil
+        
+        var requestUrl = URLComponents(string: URLString)
+        requestUrl?.queryItems = APIHelper.mapValuesToQueryItems([
+            "adjustmentIds": adjustmentIds
+        ])
 
         let requestBuilder: RequestBuilder<Void>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
 
@@ -3198,13 +3302,13 @@ open class WorkforceManagementAPI {
     "id" : "id",
     "published" : true,
     "weekDate" : "2000-01-23",
-    "weekCount" : 2
+    "weekCount" : 0
   }, {
     "selfUri" : "https://openapi-generator.tech",
     "id" : "id",
     "published" : true,
     "weekDate" : "2000-01-23",
-    "weekCount" : 2
+    "weekCount" : 0
   } ],
   "edited" : true,
   "createdBy" : "{}",
@@ -3633,13 +3737,13 @@ open class WorkforceManagementAPI {
     "id" : "id",
     "published" : true,
     "weekDate" : "2000-01-23",
-    "weekCount" : 2
+    "weekCount" : 0
   }, {
     "selfUri" : "https://openapi-generator.tech",
     "id" : "id",
     "published" : true,
     "weekDate" : "2000-01-23",
-    "weekCount" : 2
+    "weekCount" : 0
   } ]
 }, statusCode=200}]
      
@@ -5755,6 +5859,16 @@ open class WorkforceManagementAPI {
         case agentSchedulingPreferencesSettings = "AgentSchedulingPreferencesSettings"
         case activityCodes = "ActivityCodes"
         case activityPlans = "ActivityPlans"
+        case activityPlanDeletionJob = "ActivityPlanDeletionJob"
+        case activityPlanOccurrenceDeletionJob = "ActivityPlanOccurrenceDeletionJob"
+        case activityPlanOccurrenceRunJob = "ActivityPlanOccurrenceRunJob"
+        case activityPlanOccurrenceSessionDeletionJob = "ActivityPlanOccurrenceSessionDeletionJob"
+        case activityPlanOccurrenceSessionUsersDeletionJob = "ActivityPlanOccurrenceSessionUsersDeletionJob"
+        case activityPlanSessionCreateJob = "ActivityPlanSessionCreateJob"
+        case activityPlanSessionEditJob = "ActivityPlanSessionEditJob"
+        case activityPlanSummary = "ActivityPlanSummary"
+        case activityPlanRuleQuery = "ActivityPlanRuleQuery"
+        case activityPlanRunJob = "ActivityPlanRunJob"
         case adherenceAdjustmentsSettings = "AdherenceAdjustmentsSettings"
         case adherenceAdjustmentsReasonCodes = "AdherenceAdjustmentsReasonCodes"
         case adherenceAdjustments = "AdherenceAdjustments"
@@ -10352,6 +10466,16 @@ open class WorkforceManagementAPI {
         case agentSchedulingPreferencesSettings = "AgentSchedulingPreferencesSettings"
         case activityCodes = "ActivityCodes"
         case activityPlans = "ActivityPlans"
+        case activityPlanDeletionJob = "ActivityPlanDeletionJob"
+        case activityPlanOccurrenceDeletionJob = "ActivityPlanOccurrenceDeletionJob"
+        case activityPlanOccurrenceRunJob = "ActivityPlanOccurrenceRunJob"
+        case activityPlanOccurrenceSessionDeletionJob = "ActivityPlanOccurrenceSessionDeletionJob"
+        case activityPlanOccurrenceSessionUsersDeletionJob = "ActivityPlanOccurrenceSessionUsersDeletionJob"
+        case activityPlanSessionCreateJob = "ActivityPlanSessionCreateJob"
+        case activityPlanSessionEditJob = "ActivityPlanSessionEditJob"
+        case activityPlanSummary = "ActivityPlanSummary"
+        case activityPlanRuleQuery = "ActivityPlanRuleQuery"
+        case activityPlanRunJob = "ActivityPlanRunJob"
         case adherenceAdjustmentsSettings = "AdherenceAdjustmentsSettings"
         case adherenceAdjustmentsReasonCodes = "AdherenceAdjustmentsReasonCodes"
         case adherenceAdjustments = "AdherenceAdjustments"
@@ -13610,6 +13734,16 @@ open class WorkforceManagementAPI {
         case agentSchedulingPreferencesSettings = "AgentSchedulingPreferencesSettings"
         case activityCodes = "ActivityCodes"
         case activityPlans = "ActivityPlans"
+        case activityPlanDeletionJob = "ActivityPlanDeletionJob"
+        case activityPlanOccurrenceDeletionJob = "ActivityPlanOccurrenceDeletionJob"
+        case activityPlanOccurrenceRunJob = "ActivityPlanOccurrenceRunJob"
+        case activityPlanOccurrenceSessionDeletionJob = "ActivityPlanOccurrenceSessionDeletionJob"
+        case activityPlanOccurrenceSessionUsersDeletionJob = "ActivityPlanOccurrenceSessionUsersDeletionJob"
+        case activityPlanSessionCreateJob = "ActivityPlanSessionCreateJob"
+        case activityPlanSessionEditJob = "ActivityPlanSessionEditJob"
+        case activityPlanSummary = "ActivityPlanSummary"
+        case activityPlanRuleQuery = "ActivityPlanRuleQuery"
+        case activityPlanRunJob = "ActivityPlanRunJob"
         case adherenceAdjustmentsSettings = "AdherenceAdjustmentsSettings"
         case adherenceAdjustmentsReasonCodes = "AdherenceAdjustmentsReasonCodes"
         case adherenceAdjustments = "AdherenceAdjustments"
@@ -20195,6 +20329,79 @@ open class WorkforceManagementAPI {
         let requestUrl = URLComponents(string: URLString)
 
         let requestBuilder: RequestBuilder<WfmHistoricalAdherenceBulkResponse>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
+    }
+
+    
+    
+    
+    
+    /**
+     Submit an adherence adjustment on behalf of the requested agent
+     
+     - parameter agentId: (path) The ID of the agent 
+     - parameter body: (body) body 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func postWorkforcemanagementAgentAdherenceAdjustments(agentId: String, body: AddAdherenceAdjustmentAdminRequest, completion: @escaping ((_ data: AdherenceAdjustment?,_ error: Error?) -> Void)) {
+        let requestBuilder = postWorkforcemanagementAgentAdherenceAdjustmentsWithRequestBuilder(agentId: agentId, body: body)
+        requestBuilder.execute { (response: Response<AdherenceAdjustment>?, error) -> Void in
+            do {
+                if let e = error {
+                    completion(nil, e)
+                } else if let r = response {
+                    try requestBuilder.decode(r)
+                    completion(response?.body, error)
+                } else {
+                    completion(nil, error)
+                }
+            } catch {
+                completion(nil, error)
+            }
+        }
+    }
+
+    /**
+     Submit an adherence adjustment on behalf of the requested agent
+     - POST /api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments
+     - OAuth:
+       - type: oauth2
+       - name: PureCloud OAuth
+     - examples: [{contentType=application/json, example={
+  "agent" : "{}",
+  "metadata" : "{}",
+  "businessUnit" : "{}",
+  "lengthMinutes" : 0,
+  "selfUri" : "https://openapi-generator.tech",
+  "reviewedBy" : "{}",
+  "expired" : true,
+  "submitterNotes" : "submitterNotes",
+  "managementUnit" : "{}",
+  "id" : "id",
+  "reasonCode" : "{}",
+  "reviewedDate" : "2000-01-23T04:56:07.000+00:00",
+  "reviewerNotes" : "reviewerNotes",
+  "startDate" : "2000-01-23T04:56:07.000+00:00",
+  "status" : "Approved"
+}, statusCode=200}]
+     
+     - parameter agentId: (path) The ID of the agent 
+     - parameter body: (body) body 
+
+     - returns: RequestBuilder<AdherenceAdjustment> 
+     */
+    open class func postWorkforcemanagementAgentAdherenceAdjustmentsWithRequestBuilder(agentId: String, body: AddAdherenceAdjustmentAdminRequest) -> RequestBuilder<AdherenceAdjustment> {        
+        var path = "/api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments"
+        let agentIdPreEscape = "\(agentId)"
+        let agentIdPostEscape = agentIdPreEscape.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ""
+        path = path.replacingOccurrences(of: "{agentId}", with: agentIdPostEscape, options: .literal, range: nil)
+        let URLString = PureCloudPlatformClientV2API.basePath + path
+        let body = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
+
+        let requestUrl = URLComponents(string: URLString)
+
+        let requestBuilder: RequestBuilder<AdherenceAdjustment>.Type = PureCloudPlatformClientV2API.requestBuilderFactory.getBuilder()
 
         return requestBuilder.init(method: "POST", url: requestUrl!, body: body)
     }

@@ -15,4 +15,4 @@ Display attributes for the chart, such as type, labels and legends
 
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

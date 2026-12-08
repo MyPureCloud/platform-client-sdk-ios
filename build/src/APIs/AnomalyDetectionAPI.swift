@@ -344,8 +344,8 @@ open class AnomalyDetectionAPI {
     "id" : "id"
   } ],
   "firstUri" : "https://openapi-generator.tech",
-  "lastUri" : "https://openapi-generator.tech",
   "selfUri" : "https://openapi-generator.tech",
+  "lastUri" : "https://openapi-generator.tech",
   "pageSize" : 6,
   "nextUri" : "https://openapi-generator.tech",
   "previousUri" : "https://openapi-generator.tech"
@@ -727,8 +727,8 @@ open class AnomalyDetectionAPI {
        - name: PureCloud OAuth
      - examples: [{contentType=application/json, example={
   "total" : 1,
-  "pageCount" : 5,
-  "pageNumber" : 6,
+  "pageCount" : 1,
+  "pageNumber" : 7,
   "entities" : [ {
     "anomalyScorePercent" : 5.637376656633329,
     "consensusAnalyses" : [ {
@@ -799,9 +799,9 @@ open class AnomalyDetectionAPI {
     "queue" : "{}"
   } ],
   "firstUri" : "https://openapi-generator.tech",
-  "lastUri" : "https://openapi-generator.tech",
   "selfUri" : "https://openapi-generator.tech",
-  "pageSize" : 0,
+  "lastUri" : "https://openapi-generator.tech",
+  "pageSize" : 4,
   "timeZone" : "timeZone",
   "interval" : "interval",
   "nextUri" : "https://openapi-generator.tech",

@@ -9,10 +9,10 @@
 | **entities** | [**[Program]**]([Program]) |  | [optional] |
 | **pageSize** | **Int** |  | [optional] |
 | **total** | **Int** |  | [optional] |
+| **selfUri** | **String** |  | [optional] |
 | **pageCount** | **Int** |  | [optional] |
 | **nextUri** | **String** |  | [optional] |
-| **selfUri** | **String** |  | [optional] |
 
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

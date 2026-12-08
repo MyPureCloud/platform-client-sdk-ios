@@ -15,4 +15,4 @@ The representation of a case association on a journey session.
 
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_

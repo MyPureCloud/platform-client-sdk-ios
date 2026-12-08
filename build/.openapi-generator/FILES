@@ -93,6 +93,7 @@ docs/ActivityPlanUnscheduledAttendee.md
 docs/ActivityPlanViolationDetails.md
 docs/AcwDetailEventTopicAfterCallWorkEvent.md
 docs/AcwSettings.md
+docs/AddAdherenceAdjustmentAdminRequest.md
 docs/AddAdherenceAdjustmentAgentRequest.md
 docs/AddAdherenceExplanationAdminRequest.md
 docs/AddAdherenceExplanationAgentRequest.md
@@ -933,6 +934,13 @@ docs/CallbackDisconnectIdentifier.md
 docs/CallbackIdentifier.md
 docs/CallbackMediaParticipant.md
 docs/CallbackMediaSettings.md
+docs/CallerId.md
+docs/CallerIdGroup.md
+docs/CallerIdGroupEntityListing.md
+docs/CallerIdGroupSearchCriteria.md
+docs/CallerIdGroupSearchRequest.md
+docs/CallerIdGroupsSearchResponse.md
+docs/CallerIdOwnerDomainEntityRef.md
 docs/Callheader.md
 docs/Callmessage.md
 docs/Campaign.md
@@ -3598,6 +3606,7 @@ docs/KnowledgeSearchDocumentResponse.md
 docs/KnowledgeSearchPreviewRequest.md
 docs/KnowledgeSearchPreviewResponse.md
 docs/KnowledgeSearchResult.md
+docs/KnowledgeSearchSetting.md
 docs/KnowledgeSetting.md
 docs/KnowledgeSettingDynamicFilter.md
 docs/KnowledgeSettingListing.md
@@ -4167,6 +4176,8 @@ docs/OpportunityEnrollmentCounts.md
 docs/OpportunityReference.md
 docs/OpportunityResult.md
 docs/OpportunityResultWithAgentIds.md
+docs/OpportunityScheduleChangeConstraintEvaluation.md
+docs/OpportunityShiftActivityRuleEvaluation.md
 docs/OptInSettings.md
 docs/OrgAuthSettings.md
 docs/OrgOAuthClient.md
@@ -4308,6 +4319,8 @@ docs/OverallBestPoints.md
 docs/OverallBestPointsItem.md
 docs/OverrideDate.md
 docs/OverrideEscalationTarget.md
+docs/OwnedCallerId.md
+docs/OwnedCallerIdPagedEntityListing.md
 docs/PINConfiguration.md
 docs/Page.md
 docs/PagedNamespaceListing.md
@@ -7299,6 +7312,7 @@ docs/deleteTaskmanagementWorktypeFlowsOncreateRule-example.txt
 docs/deleteTaskmanagementWorktypeStatus-example.txt
 docs/deleteTeam-example.txt
 docs/deleteTeamMembers-example.txt
+docs/deleteTelephonyCalleridgroup-example.txt
 docs/deleteTelephonyOrganizationLinkTargetOrganizationId-example.txt
 docs/deleteTelephonyProvidersEdge-example.txt
 docs/deleteTelephonyProvidersEdgeLogicalinterface-example.txt
@@ -7341,8 +7355,10 @@ docs/deleteWebdeploymentsDeploymentCobrowseSessionId-example.txt
 docs/deleteWebdeploymentsTokenRevoke-example.txt
 docs/deleteWebmessagingDeploymentPushdevice-example.txt
 docs/deleteWorkforcemanagementAdherenceAdjustment-example.txt
+docs/deleteWorkforcemanagementAgentAdherenceAdjustment-example.txt
 docs/deleteWorkforcemanagementBusinessunit-example.txt
 docs/deleteWorkforcemanagementBusinessunitActivitycode-example.txt
+docs/deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsBulk-example.txt
 docs/deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsReasoncode-example.txt
 docs/deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsReasoncodesBulk-example.txt
 docs/deleteWorkforcemanagementBusinessunitCapacityplanStaffinggroupallocationshistory-example.txt
@@ -8629,6 +8645,9 @@ docs/getTeamMembers-example.txt
 docs/getTeams-example.txt
 docs/getTelephonyAgentGreetings-example.txt
 docs/getTelephonyAgentsGreetingsMe-example.txt
+docs/getTelephonyCalleridgroup-example.txt
+docs/getTelephonyCalleridgroups-example.txt
+docs/getTelephonyCalleridgroupsEffectiveMe-example.txt
 docs/getTelephonyCallsMetrics-example.txt
 docs/getTelephonyMediaregions-example.txt
 docs/getTelephonyNumbersRouting-example.txt
@@ -9889,6 +9908,7 @@ docs/postRecordingsScreensessionsAcknowledge-example.txt
 docs/postRecordingsScreensessionsMetadata-example.txt
 docs/postResponsemanagementLibraries-example.txt
 docs/postResponsemanagementLibrariesBulk-example.txt
+docs/postResponsemanagementLibrariesDivisionviewsQuery-example.txt
 docs/postResponsemanagementLibrariesQuery-example.txt
 docs/postResponsemanagementResponseassetsBulk-example.txt
 docs/postResponsemanagementResponseassetsSearch-example.txt
@@ -9983,6 +10003,8 @@ docs/postTeamMembers-example.txt
 docs/postTeams-example.txt
 docs/postTeamsSearch-example.txt
 docs/postTeamsSearch-example.txt
+docs/postTelephonyCalleridgroups-example.txt
+docs/postTelephonyCalleridgroupsSearch-example.txt
 docs/postTelephonyNumbersRouting-example.txt
 docs/postTelephonyNumbersRoutingAll-example.txt
 docs/postTelephonyNumbersRoutingReset-example.txt
@@ -10068,6 +10090,7 @@ docs/postWorkforcemanagementAdherenceAdjustmentsQuery-example.txt
 docs/postWorkforcemanagementAdherenceExplanations-example.txt
 docs/postWorkforcemanagementAdherenceExplanationsQuery-example.txt
 docs/postWorkforcemanagementAdherenceHistoricalBulk-example.txt
+docs/postWorkforcemanagementAgentAdherenceAdjustments-example.txt
 docs/postWorkforcemanagementAgentAdherenceAdjustmentsQuery-example.txt
 docs/postWorkforcemanagementAgentAdherenceExplanations-example.txt
 docs/postWorkforcemanagementAgentAdherenceExplanationsQuery-example.txt
@@ -10447,6 +10470,7 @@ docs/putSpeechandtextanalyticsTopic-example.txt
 docs/putTaskmanagementWorkitemsSchema-example.txt
 docs/putTelephonyAgentGreetings-example.txt
 docs/putTelephonyAgentsGreetingsMe-example.txt
+docs/putTelephonyCalleridgroup-example.txt
 docs/putTelephonyProvidersEdge-example.txt
 docs/putTelephonyProvidersEdgeLogicalinterface-example.txt
 docs/putTelephonyProvidersEdgesAlertablepresences-example.txt
@@ -10677,6 +10701,7 @@ src/Models/ActivityPlanUnscheduledAttendee.swift
 src/Models/ActivityPlanViolationDetails.swift
 src/Models/AcwDetailEventTopicAfterCallWorkEvent.swift
 src/Models/AcwSettings.swift
+src/Models/AddAdherenceAdjustmentAdminRequest.swift
 src/Models/AddAdherenceAdjustmentAgentRequest.swift
 src/Models/AddAdherenceExplanationAdminRequest.swift
 src/Models/AddAdherenceExplanationAgentRequest.swift
@@ -11491,6 +11516,13 @@ src/Models/CallbackDisconnectIdentifier.swift
 src/Models/CallbackIdentifier.swift
 src/Models/CallbackMediaParticipant.swift
 src/Models/CallbackMediaSettings.swift
+src/Models/CallerId.swift
+src/Models/CallerIdGroup.swift
+src/Models/CallerIdGroupEntityListing.swift
+src/Models/CallerIdGroupSearchCriteria.swift
+src/Models/CallerIdGroupSearchRequest.swift
+src/Models/CallerIdGroupsSearchResponse.swift
+src/Models/CallerIdOwnerDomainEntityRef.swift
 src/Models/Callheader.swift
 src/Models/Callmessage.swift
 src/Models/Campaign.swift
@@ -14102,6 +14134,7 @@ src/Models/KnowledgeSearchDocumentResponse.swift
 src/Models/KnowledgeSearchPreviewRequest.swift
 src/Models/KnowledgeSearchPreviewResponse.swift
 src/Models/KnowledgeSearchResult.swift
+src/Models/KnowledgeSearchSetting.swift
 src/Models/KnowledgeSetting.swift
 src/Models/KnowledgeSettingDynamicFilter.swift
 src/Models/KnowledgeSettingListing.swift
@@ -14652,6 +14685,8 @@ src/Models/OpportunityEnrollmentCounts.swift
 src/Models/OpportunityReference.swift
 src/Models/OpportunityResult.swift
 src/Models/OpportunityResultWithAgentIds.swift
+src/Models/OpportunityScheduleChangeConstraintEvaluation.swift
+src/Models/OpportunityShiftActivityRuleEvaluation.swift
 src/Models/OptInSettings.swift
 src/Models/OrgAuthSettings.swift
 src/Models/OrgOAuthClient.swift
@@ -14787,6 +14822,8 @@ src/Models/OverallBestPoints.swift
 src/Models/OverallBestPointsItem.swift
 src/Models/OverrideDate.swift
 src/Models/OverrideEscalationTarget.swift
+src/Models/OwnedCallerId.swift
+src/Models/OwnedCallerIdPagedEntityListing.swift
 src/Models/PINConfiguration.swift
 src/Models/Page.swift
 src/Models/PagedNamespaceListing.swift

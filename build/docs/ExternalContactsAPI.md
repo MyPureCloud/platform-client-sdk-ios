@@ -1177,7 +1177,7 @@ import PureCloudPlatformClientV2
 PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
 PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
 
-let divisionIds: [String] = [""] // Division IDs of entities
+let divisionIds: [String] = [""] // Division IDs of entities. If omitted or empty, the caller's divisions are used. * means the Unassigned division
 let after: String = "" // The cursor that points to the end of the set of entities
 let pageSize: Int = 0 // Number of entities to return
 
@@ -1197,7 +1197,7 @@ ExternalContactsAPI.getExternalcontactsContactsExports(divisionIds: divisionIds,
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **divisionIds** | [**[String]**](String)| Division IDs of entities | [optional] |
+| **divisionIds** | [**[String]**](String)| Division IDs of entities. If omitted or empty, the caller's divisions are used. * means the Unassigned division | [optional] |
 | **after** | **String**| The cursor that points to the end of the set of entities | [optional] |
 | **pageSize** | **Int**| Number of entities to return | [optional] |
 
@@ -2563,7 +2563,7 @@ import PureCloudPlatformClientV2
 PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
 PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
 
-let divisionIds: [String] = [""] // Division IDs of entities
+let divisionIds: [String] = [""] // Division IDs of entities. If omitted or empty, the caller's divisions are used. * means the Unassigned division
 let after: String = "" // The cursor that points to the end of the set of entities
 let pageSize: Int = 0 // Number of entities to return
 
@@ -2583,7 +2583,7 @@ ExternalContactsAPI.getExternalcontactsNotesExports(divisionIds: divisionIds, af
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **divisionIds** | [**[String]**](String)| Division IDs of entities | [optional] |
+| **divisionIds** | [**[String]**](String)| Division IDs of entities. If omitted or empty, the caller's divisions are used. * means the Unassigned division | [optional] |
 | **after** | **String**| The cursor that points to the end of the set of entities | [optional] |
 | **pageSize** | **Int**| Number of entities to return | [optional] |
 
@@ -3073,7 +3073,7 @@ import PureCloudPlatformClientV2
 PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
 PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
 
-let divisionIds: [String] = [""] // Division IDs of entities
+let divisionIds: [String] = [""] // Division IDs of entities. If omitted or empty, the caller's divisions are used. * means the Unassigned division
 let after: String = "" // The cursor that points to the end of the set of entities
 let pageSize: Int = 0 // Number of entities to return
 
@@ -3093,7 +3093,7 @@ ExternalContactsAPI.getExternalcontactsOrganizationsExports(divisionIds: divisio
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **divisionIds** | [**[String]**](String)| Division IDs of entities | [optional] |
+| **divisionIds** | [**[String]**](String)| Division IDs of entities. If omitted or empty, the caller's divisions are used. * means the Unassigned division | [optional] |
 | **after** | **String**| The cursor that points to the end of the set of entities | [optional] |
 | **pageSize** | **Int**| Number of entities to return | [optional] |
 
@@ -3572,7 +3572,7 @@ import PureCloudPlatformClientV2
 PureCloudPlatformClientV2API.basePath = "https://api.mypurecloud.com"
 PureCloudPlatformClientV2API.accessToken = "YOUR_ACCESS_TOKEN"
 
-let divisionIds: [String] = [""] // Division IDs of entities
+let divisionIds: [String] = [""] // Division IDs of entities. If omitted or empty, the caller's divisions are used. * means the Unassigned division
 let after: String = "" // The cursor that points to the end of the set of entities
 let pageSize: Int = 0 // Number of entities to return
 
@@ -3592,7 +3592,7 @@ ExternalContactsAPI.getExternalcontactsRelationshipsExports(divisionIds: divisio
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **divisionIds** | [**[String]**](String)| Division IDs of entities | [optional] |
+| **divisionIds** | [**[String]**](String)| Division IDs of entities. If omitted or empty, the caller's divisions are used. * means the Unassigned division | [optional] |
 | **after** | **String**| The cursor that points to the end of the set of entities | [optional] |
 | **pageSize** | **Int**| Number of entities to return | [optional] |
 
@@ -7699,4 +7699,4 @@ ExternalContactsAPI.putExternalcontactsRelationship(relationshipId: relationship
 [**Relationship**](Relationship)
 
 
-_PureCloudPlatformClientV2@210.0.0_
+_PureCloudPlatformClientV2@210.1.0_
