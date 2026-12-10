@@ -10,6 +10,7 @@
 | **conversation** | [**V2MobiusAlertsTopicAddressableEntityRef**](V2MobiusAlertsTopicAddressableEntityRef) |  | [optional] |
 | **metricType** | **String** |  | [optional] |
 | **isTeamMemberRuleSummary** | **Bool** |  | [optional] |
+| **anomalyEvent** | [**V2MobiusAlertsTopicHawkAnomalyEventSummary**](V2MobiusAlertsTopicHawkAnomalyEventSummary) |  | [optional] |
 | **teamMemberRuleSummary** | **Bool** |  | [optional] |
 
 

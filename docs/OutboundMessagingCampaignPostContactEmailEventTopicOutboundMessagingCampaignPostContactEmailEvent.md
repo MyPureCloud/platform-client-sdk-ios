@@ -17,6 +17,7 @@
 | **outboundContactListId** | [**UUID**](UUID) |  | [optional] |
 | **outboundContactId** | **String** |  | [optional] |
 | **isCampaignAlwaysRunning** | **Bool** |  | [optional] |
+| **dynamicReplyToColumn** | **String** |  | [optional] |
 
 
 
